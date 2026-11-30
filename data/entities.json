@@ -1,0 +1,2304 @@
+{
+ "meta": {
+  "as_of": "2026-11-30",
+  "research": "docs/research/nvidia-saga-research-2026-11-30.md",
+  "evidence_types": {
+   "list": "BIS Entity List / Federal Register",
+   "registry": "Company registers (ACRA, SSM, ASIC, China SAIC) as served by Sayari",
+   "filing": "Official corporate disclosures (HKEX, SEC, Bursa)",
+   "trade": "Customs records in Sayari (Malaysia and South Korea, Jan 2025–Feb 2026)",
+   "reported": "Press, NGO or government statements, incl. charging documents"
+  }
+ },
+ "clusters": [
+  {
+   "id": "oem",
+   "label": "OEMs & Nvidia partners"
+  },
+  {
+   "id": "supply",
+   "label": "Suppliers, partners & RiCloud layer"
+  },
+  {
+   "id": "listed",
+   "label": "Listed Megaspeed group & holding companies"
+  },
+  {
+   "id": "doj",
+   "label": "DOJ fronts"
+  },
+  {
+   "id": "shanghai",
+   "label": "Shanghai Yangtze River Delta site"
+  },
+  {
+   "id": "aperia",
+   "label": "Singapore Aperia prosecutions"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "nvidia",
+   "label": "NVIDIA Corporation",
+   "short": "NVIDIA",
+   "country": "US",
+   "group": "oem",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [
+    "NASDAQ: NVDA"
+   ],
+   "sayari": [
+    "iJawlPiLiOXM3i57Q5wQpw"
+   ],
+   "status": [],
+   "note": "Chip designer. Megaspeed was an Nvidia Cloud Partner from Nov 2023; Nvidia put it on its \"no sell\" list in June 2025 (DOJ/Commerce statement). Board opened an independent investigation on 8 Nov 2026; Jensen Huang's resignation was accepted 11 Nov and announced 12 Nov (Kress interim CEO); the board voted to reinstate him on 22 Nov (announced 23 Nov), citing \"input from senior levels of the United States government\". Q3 FY27 results guide zero China data-centre compute. The Sayari link is NVIDIA International Inc, the trade counterparty.",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+    "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+    "https://graph.sayari.com/resource/entity/iJawlPiLiOXM3i57Q5wQpw"
+   ]
+  },
+  {
+   "id": "supermicro",
+   "label": "Super Micro Computer (Supermicro)",
+   "short": "Supermicro",
+   "country": "US",
+   "group": "oem",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not charged",
+    "denies"
+   ],
+   "note": "Bloomberg's Shanghai pledge filings list 52 Supermicro servers; Supermicro denies any connection to the facility. Not a defendant in the SDNY \"Supermicro-linked\" case (grand jury subpoena June 2026); co-founder Wally Liaw, charged in that case, pleaded not guilty and resigned from Supermicro.",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html",
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+    "https://chipsmugglingtracker.org/cases/CS-004"
+   ]
+  },
+  {
+   "id": "dell",
+   "label": "Dell Technologies",
+   "short": "Dell",
+   "country": "US",
+   "group": "oem",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Sold 22 H800 servers to Aperia that ended up in the Shanghai pledge (Bloomberg). Says it cut off Aperia in Feb 2025 over diversion concerns. Not accused.",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
+   ]
+  },
+  {
+   "id": "gigabyte",
+   "label": "Gigabyte Technology",
+   "short": "Gigabyte",
+   "country": "TW",
+   "group": "oem",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [
+    "TWSE 2376"
+   ],
+   "sayari": [],
+   "status": [
+    "denies"
+   ],
+   "note": "Parent of Giga Computing. Built the GB300 NVL72 rack found at the Shanghai site; says it was a licensed sample shipped to an unnamed Malaysian customer, and that it did not introduce Huang Le to Jensen Huang.",
+   "sources": [
+    "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen",
+    "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
+   ]
+  },
+  {
+   "id": "giga_computing",
+   "label": "Giga Computing Technology",
+   "short": "Giga Computing",
+   "country": "TW",
+   "group": "oem",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [],
+   "sayari": [
+    "uS70FSscYjnSmIHjz_I0rA"
+   ],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Gigabyte's server unit. 181 Sayari shipment records to Speedmatrix, incl. H200 GPU modules (some RMA), latest Feb 2026. Trades in both directions with PT Megaspeed Indonesia. No allegation.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/uS70FSscYjnSmIHjz_I0rA",
+    "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+   ]
+  },
+  {
+   "id": "aivres",
+   "label": "Aivres Systems Inc",
+   "short": "Aivres",
+   "country": "",
+   "group": "oem",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [
+    "formerly Inspur Systems, Inc."
+   ],
+   "sayari": [
+    "AyIzhROGRdxVhVGRWL0WnQ",
+    "p9aA1h4SjcNJk2MekYFu_g"
+   ],
+   "status": [
+    "not listed",
+    "no allegation"
+   ],
+   "note": "Renamed from Inspur Systems, Inc. on 1 May 2023 (per HPE complaint). An Nvidia \"elite\" partner; not on the Entity List and not accused of wrongdoing. Speedmatrix's largest supplier: 1,422 receiver-side Sayari records across two name variants (1,294 + 128), incl. NVL72 NVLink switch trays in Dec 2025. NYT counted at least $5.6B of Aivres exports to Southeast Asia (Apr 2024–Feb 2026), ~$3B of it Blackwell. Inspur reportedly holds ~33% (WSJ), below the Affiliates rule's 50% line. The shipments are legal exports into Malaysia.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/AyIzhROGRdxVhVGRWL0WnQ",
+    "https://graph.sayari.com/resource/entity/p9aA1h4SjcNJk2MekYFu_g",
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
+    "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/",
+    "https://gpusmith.com/articles/en/kaytus-inspur-aivres-entity-list"
+   ]
+  },
+  {
+   "id": "inspur",
+   "label": "Inspur Group",
+   "short": "Inspur Group",
+   "country": "CN",
+   "group": "parent",
+   "cluster": "oem",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "listed"
+   ],
+   "note": "Added to the Entity List in Mar 2023; six more Inspur subsidiaries were added in Mar 2025 (Aivres not named). Reportedly holds ~33% of Aivres (WSJ).",
+   "sources": [
+    "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/",
+    "https://gpusmith.com/articles/en/kaytus-inspur-aivres-entity-list"
+   ]
+  },
+  {
+   "id": "kaytus",
+   "label": "Kaytus Systems Pte Ltd",
+   "short": "Kaytus",
+   "country": "SG",
+   "group": "oem",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [
+    "UEN 202237717R"
+   ],
+   "sayari": [
+    "q158R1cgWtlBAwff5ewTKw"
+   ],
+   "status": [
+    "not listed"
+   ],
+   "note": "Server maker spun out of Inspur. Appears in Sayari as a Speedmatrix supplier (record count not pulled). Not listed.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/q158R1cgWtlBAwff5ewTKw",
+    "https://gpusmith.com/articles/en/kaytus-inspur-aivres-entity-list"
+   ]
+  },
+  {
+   "id": "xiamen_yuanchou",
+   "label": "Xiamen Yuanchou Intelligent",
+   "short": "Xiamen Yuanchou",
+   "country": "CN",
+   "group": "oem",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "6iQfmoYweZee137YJkw4UQ"
+   ],
+   "status": [
+    "no allegation"
+   ],
+   "note": "110 Sayari shipment records of complete servers (HS 847150) to Speedmatrix. No allegation.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/6iQfmoYweZee137YJkw4UQ"
+   ]
+  },
+  {
+   "id": "h3c",
+   "label": "H3C Technologies",
+   "short": "H3C",
+   "country": "CN",
+   "group": "oem",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "9KViECJu7rCSg7ZNIYDtmg"
+   ],
+   "status": [
+    "no allegation"
+   ],
+   "note": "80 Sayari records of networking gear (HS 851762) to Speedmatrix. No allegation.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/9KViECJu7rCSg7ZNIYDtmg"
+   ]
+  },
+  {
+   "id": "vfo_intl",
+   "label": "VFO International Group",
+   "short": "VFO International",
+   "country": "HK",
+   "group": "intermediary",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not listed",
+    "not charged"
+   ],
+   "note": "HK01 reports it is Huang Le's Hong Kong company. Ships to Speedmatrix (10 Sayari records, latest 6 Jun 2025) and trades with PT Megaspeed Indonesia. Not listed or charged. Sayari ID not set: four same-name records exist and could not be told apart.",
+   "sources": [
+    "https://global.hk01.com/01%E4%BE%A6%E6%9F%A5/60410841/"
+   ]
+  },
+  {
+   "id": "aolani",
+   "label": "Aolani Cloud Sdn Bhd",
+   "short": "Aolani Cloud",
+   "country": "MY",
+   "group": "partner",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "d2Eq0U_-bvicAjYkNLRPwA"
+   ],
+   "status": [
+    "not listed",
+    "not charged"
+   ],
+   "note": "Named by the NYT, with Megaspeed, as a Malaysian recipient of Aivres exports that serves Alibaba/ByteDance; 8 Aivres records in Sayari (latest 14 Oct 2025). Not listed or charged.",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
+    "https://graph.sayari.com/resource/entity/d2Eq0U_-bvicAjYkNLRPwA"
+   ]
+  },
+  {
+   "id": "yuxing",
+   "label": "Yuxing (HKEX GEM-listed)",
+   "short": "Yuxing (HKEX)",
+   "country": "HK",
+   "group": "parent",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "HKEX GEM-listed company. Its 2025 annual report names Cong Yu as CEO (29.80% via a controlled corporation), Li Qiang as chairman, and RiCloud Corp. as a principal subsidiary. Not accused.",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf"
+   ]
+  },
+  {
+   "id": "cong_yu",
+   "label": "Cong Yu",
+   "short": "Cong Yu",
+   "country": "CN",
+   "group": "person",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Yuxing CEO; holds 29.80% via a controlled corporation (HKEX). CBS reports a PLA Command College degree. Not accused.",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf",
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ]
+  },
+  {
+   "id": "li_qiang",
+   "label": "Li Qiang",
+   "short": "Li Qiang",
+   "country": "CN",
+   "group": "person",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Yuxing chairman (0.19%); former Global Switch chair (HKEX). CBS implies he also chairs AGCC; no AGCC filing reviewed confirms it (open question Q12).",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf",
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ]
+  },
+  {
+   "id": "ricloud_corp",
+   "label": "RiCloud Corp.",
+   "short": "RiCloud Corp.",
+   "country": "US",
+   "group": "subsidiary",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [
+    "CA corp. 04001731"
+   ],
+   "sayari": [
+    "QDYUBavZLNfN3j8Pw-Gvaw"
+   ],
+   "status": [],
+   "note": "California corporation listed among Yuxing's principal subsidiaries (HKEX). Distinct from RiCloud AI Inc.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/QDYUBavZLNfN3j8Pw-Gvaw",
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf"
+   ]
+  },
+  {
+   "id": "ricloud_ai",
+   "label": "RiCloud AI Inc.",
+   "short": "RiCloud AI",
+   "country": "US",
+   "group": "partner",
+   "cluster": "supply",
+   "key": true,
+   "identifiers": [
+    "CA SOS B20250369450",
+    "registered 4 Nov 2025"
+   ],
+   "sayari": [
+    "DfQlFWeEXzZxi5FlEDIkRQ"
+   ],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Registered in California on 4 Nov 2025 (6580 Via Del Oro, San Jose; CEO Yan He). Became an Nvidia US \"preferred partner\" within about 10 weeks of incorporation (CBS). Signed a nonbinding ~$120M LOI to supply ~300 B300 servers to AGCC. Not accused. How it relates to RiCloud Corp./Yuxing is unresolved (Q12).",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/DfQlFWeEXzZxi5FlEDIkRQ",
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
+    "https://marketplace.nvidia.com/en-us/enterprise/partners/ricloud-ai-inc/",
+    "https://www.sec.gov/Archives/edgar/data/2060016/000121390026015831/ea0277008-6k_agencia.htm"
+   ]
+  },
+  {
+   "id": "agcc",
+   "label": "Agencia Comercial Spirits Ltd",
+   "short": "AGCC (whisky importer)",
+   "country": "TW",
+   "group": "partner",
+   "cluster": "supply",
+   "key": false,
+   "identifiers": [
+    "NASDAQ: AGCC"
+   ],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Taichung whisky importer listed on NASDAQ. Signed a nonbinding $120M letter of intent for ~300 B300 servers from RiCloud AI (SEC 6-K). Not accused.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/2060016/000121390026015831/ea0277008-6k_agencia.htm",
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ]
+  },
+  {
+   "id": "bis_el",
+   "label": "BIS Entity List",
+   "short": "BIS Entity List",
+   "country": "US",
+   "group": "regulator",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "FR Doc. 2026-23999",
+    "91 FR 76150"
+   ],
+   "sayari": [],
+   "status": [],
+   "note": "US Commerce Department, Bureau of Industry and Security. The 23 Nov 2026 rule (FR Doc. 2026-23999, 91 FR 76150; effective 23 Nov, published 25 Nov 2026) adds exactly seven Megaspeed-linked entities with a presumption of denial: the first Entity List addition in more than 13 months. Listing is a BIS \"significant risk\" finding, not a criminal finding. Select this node to draw its list edges.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://exportprac.com/stories/commerce-adds-alibaba-subsidiary-megaspeed-and-five-others-to-entity-list,15954"
+   ]
+  },
+  {
+   "id": "megaspeed_sg",
+   "label": "Megaspeed International Pte Ltd",
+   "short": "Megaspeed (SG)",
+   "country": "SG",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "UEN 201535940Z",
+    "inc. 28 Sep 2015 (as 7Road International Pte Ltd)",
+    "renamed Mar 2023"
+   ],
+   "sayari": [
+    "FN6-5HO_izVKgXRmQfy1jg"
+   ],
+   "status": [
+    "listed",
+    "not charged",
+    "denies"
+   ],
+   "note": "Entity List, 23 Nov 2026. Incorporated 28 Sep 2015 as 7Road International Pte Ltd and renamed Megaspeed in March 2023 (\"founded 2023\" refers to the rebrand or takeover). Nvidia Cloud Partner from Nov 2023; on Nvidia's \"no sell\" list from June 2025. Assets went from US$33m to US$3bn in 2024 (Reuters). Subject of a DOJ-led criminal investigation; no charges. Megaspeed denies wrongdoing, says the reporting is \"not supported by verifiable evidence\", and has hired a US law firm to review its export-control compliance.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia",
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://www.businesstimes.com.sg/singapore/megaspeed-has-hired-us-law-firm-review-export-control-compliance-says-singaporean-director",
+    "https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025"
+   ]
+  },
+  {
+   "id": "speedmatrix",
+   "label": "Speedmatrix Sdn Bhd",
+   "short": "Speedmatrix",
+   "country": "MY",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "MY reg. 202401005674",
+    "inc. 7 Feb 2024"
+   ],
+   "sayari": [
+    "mT36ZKxU6CJ3k_iSvPbE7g"
+   ],
+   "status": [
+    "listed",
+    "not charged",
+    "under investigation (MY)"
+   ],
+   "note": "Entity List, 23 Nov 2026. 100% owned by Megaspeed SG. Reported ~RM8.8bn of assets at end-2024, its first financial period. Malaysia's MITI said on 13 Nov 2026 that it is under investigation and \"has never been cleared\". Granted Apex a security interest over IT equipment and IP on 18 Jun 2024. About 70% of its ~2,033 inbound Sayari records come from Aivres. Listed at the same three addresses as \"Pt Megaspeed International\". Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://www.koreatimes.co.kr/world/20261113/malaysia-probes-megaspeed-subsidiary-over-possible-ai-chip-diversion",
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+   ]
+  },
+  {
+   "id": "megaspeed_my",
+   "label": "Megaspeed International Sdn Bhd",
+   "short": "Megaspeed (MY)",
+   "country": "MY",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "MY reg. 202401026595",
+    "inc. 3 Jul 2024",
+    "listed as \"Pt Megaspeed International\""
+   ],
+   "sayari": [
+    "URvHx-DKHorck1VqtP1WTg"
+   ],
+   "status": [
+    "listed",
+    "not charged"
+   ],
+   "note": "Listed on 23 Nov 2026 under the name \"Pt Megaspeed International\" (our identification). The rule files that name under Malaysia at the Eko Galleria Johor, Jalan Tapah Klang and Square Office Tower Johor Bahru addresses, which this company holds; Sayari carries \"Pt Megaspeed International\" as its alias and tags it usa_bis. The \"PT\" prefix looks like a BIS naming error, but BIS has not said so. 100% owned by Megaspeed SG; directors include El Regina bte Tajudin and Kang Kai. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "id": "pt_megaspeed_id",
+   "label": "PT Megaspeed International Indonesia",
+   "short": "PT Megaspeed (ID)",
+   "country": "ID",
+   "group": "subsidiary",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [],
+   "sayari": [
+    "PYinpvTxlr74auP7vyhhYA"
+   ],
+   "status": [
+    "not listed",
+    "no allegation"
+   ],
+   "note": "NOT on the Entity List (see correction C1). Jakarta and Cikarang addresses; no BIS tag in Sayari. 99% owned by Megaspeed SG per filings reported by Business Times. Trades with Giga Computing (256 records in / 57 out overall) and VFO International. No allegation.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA",
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "id": "msfusion",
+   "label": "MSFusion Sdn Bhd",
+   "short": "MSFusion",
+   "country": "MY",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "MY reg. 202401009375",
+    "inc. 7 Mar 2024"
+   ],
+   "sayari": [
+    "iIGaqak0QygB_eecCv2FTQ"
+   ],
+   "status": [
+    "listed",
+    "not charged"
+   ],
+   "note": "Entity List, 23 Nov 2026. Formerly 100% held by Speedmatrix and then Megaspeed SG; now 100% held by WFCT Cayman Holdings. Bought 52.5 acres in Kota Tinggi, Johor, for a data centre (RM263.2m). Speedmatrix has reportedly sued MSFusion and its shareholders (The Edge). Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ",
+    "https://www.edgeprop.my/content/1917373/crescendo-receives-balance-payment-rm263m-johor-data-centre-land-sale",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://www.mingtiandi.com/real-estate/data-centres/damac-digital-dumps-johor-data-centre-project-forfeits-deposit-on-49m-site"
+   ]
+  },
+  {
+   "id": "swiftdata",
+   "label": "Swiftdata Pte Ltd",
+   "short": "Swiftdata",
+   "country": "SG",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "UEN 202343345K",
+    "inc. 31 Oct 2023"
+   ],
+   "sayari": [
+    "suMpm_3sU-j4OqC5_21HYA"
+   ],
+   "status": [
+    "listed",
+    "not charged"
+   ],
+   "note": "Entity List, 23 Nov 2026. Has held 100% of Megaspeed SG (10M shares) since late 2023, when it was a few weeks old (US$10M, per C4ADS). Director and 100% shareholder: Tan Yong Pong. In April 2026 it moved its registered address to a Midview City unit that the Straits Times found occupied by an interior-design firm. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/suMpm_3sU-j4OqC5_21HYA",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf",
+    "https://www.businesstimes.com.sg/companies-markets/swiftdata-owner-nvidia-linked-megaspeed-lists-address-occupied-interior-design-firm"
+   ]
+  },
+  {
+   "id": "apex",
+   "label": "Apex Enterprise Solutions (Singapore) Pte Ltd",
+   "short": "Apex (Alibaba unit)",
+   "country": "SG",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "UEN 202328612H",
+    "inc. 19 Jul 2023"
+   ],
+   "sayari": [
+    "kgOzK8ClxChEhBBegmWmcQ"
+   ],
+   "status": [
+    "listed",
+    "not charged",
+    "denies"
+   ],
+   "note": "Entity List, 23 Nov 2026. Alibaba-owned procurement unit (Reuters/Business Times). Reportedly prepaid ~US$4.2bn for Southeast Asian compute and holds a charge over Speedmatrix assets. Alibaba calls the listing \"erroneous\" and says Apex \"has never diverted\" chips. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kgOzK8ClxChEhBBegmWmcQ",
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions",
+    "https://www.the-independent.com/asia/china/profile-megaspeed-ai-nvidia-scandal-b3091114.html",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "id": "cloud_intel_cayman",
+   "label": "Cloud Intelligence (Cayman) Holding Ltd",
+   "short": "Cloud Intelligence (Cayman)",
+   "country": "KY",
+   "group": "parent",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [
+    "c/o Vistra (Cayman)"
+   ],
+   "sayari": [
+    "9ivSnip4LH4PBd0tjV0lcA"
+   ],
+   "status": [],
+   "note": "100% shareholder and ACRA-recorded immediate holding company of Apex. Registered c/o Vistra (Cayman).",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/9ivSnip4LH4PBd0tjV0lcA",
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+   ]
+  },
+  {
+   "id": "alibaba",
+   "label": "Alibaba Group",
+   "short": "Alibaba Group",
+   "country": "CN",
+   "group": "parent",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "NYSE: BABA",
+    "HKEX: 9988"
+   ],
+   "sayari": [],
+   "status": [
+    "not listed",
+    "not charged",
+    "denies"
+   ],
+   "note": "Reported ultimate parent of Apex. Not listed or charged; denies any diversion by Apex.",
+   "sources": [
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions"
+   ]
+  },
+  {
+   "id": "megaspeed_th",
+   "label": "Megaspeed (Thailand) Co., Ltd.",
+   "short": "Megaspeed (TH)",
+   "country": "TH",
+   "group": "listed",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [
+    "alias \"7Road International\""
+   ],
+   "sayari": [
+    "0zUxR6GkANFU7u5pxANFRw",
+    "hQbwuakMImkx8B3YhbGlcw"
+   ],
+   "status": [
+    "listed",
+    "not charged"
+   ],
+   "note": "Entity List, 23 Nov 2026, with the alias \"7Road International\". 99.99% owned by Megaspeed SG per filings reported by Business Times. Receives goods from Speedmatrix. No registry data in Sayari (Thai DBD number unknown). Not charged.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny",
+    "https://graph.sayari.com/resource/entity/0zUxR6GkANFU7u5pxANFRw"
+   ]
+  },
+  {
+   "id": "megaspeed_au",
+   "label": "Megaspeed Australia Pty Ltd",
+   "short": "Megaspeed (AU)",
+   "country": "AU",
+   "group": "subsidiary",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [
+    "ACN 682838713",
+    "ABN 84682838713",
+    "inc. 4 Dec 2024"
+   ],
+   "sayari": [
+    "9N2Dh4EYOE2zTmNTiWU5Dg"
+   ],
+   "status": [
+    "not listed"
+   ],
+   "note": "100% owned by Megaspeed SG; director Kai Kang. Not listed.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/9N2Dh4EYOE2zTmNTiWU5Dg"
+   ]
+  },
+  {
+   "id": "wfct_cayman",
+   "label": "WFCT Cayman Holdings Ltd",
+   "short": "WFCT Cayman",
+   "country": "KY",
+   "group": "shell",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "I8IaygQ--6o2L3Fgq6f9Hw"
+   ],
+   "status": [],
+   "note": "Current 100% shareholder of MSFusion (36,000,001 shares). Its owners are unknown (open question Q2).",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/I8IaygQ--6o2L3Fgq6f9Hw",
+    "https://themalaysiacorporate.com/2026/11/14/kontroversi-nvidia-megaspeed-menteri-miti-digesa-siasat-peranan-el-regina-tajudin-dan-tan-yong-pong-dalam-urus-niaga-speedmatrix-msfusion"
+   ]
+  },
+  {
+   "id": "7road_hk",
+   "label": "7Road International HK Ltd",
+   "short": "7Road Intl (HK)",
+   "country": "HK",
+   "group": "parent",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "2tnN1g-2O6Y6qClgUtLmCQ"
+   ],
+   "status": [],
+   "note": "Former 100% shareholder of Megaspeed SG (then named 7Road International Pte Ltd). Bloomberg reports a 7Road unit bought from Huang Le in 2019 holds 16.7% of Shanghai Kezhan.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/2tnN1g-2O6Y6qClgUtLmCQ",
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "id": "tan_yong_pong",
+   "label": "Tan Yong Pong",
+   "short": "Tan Yong Pong",
+   "country": "SG",
+   "group": "person",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [],
+   "sayari": [
+    "UgBjqNy6EV40_Aq5bF6rng"
+   ],
+   "status": [
+    "not charged"
+   ],
+   "note": "Singaporean director of Megaspeed SG and Speedmatrix; director and 100% shareholder of Swiftdata and Monster Investment; former MSFusion director. Said on 12 Nov 2026 that Megaspeed takes compliance \"extremely seriously\" and has cooperated with BIS inspections. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/UgBjqNy6EV40_Aq5bF6rng",
+    "https://www.businesstimes.com.sg/singapore/megaspeed-has-hired-us-law-firm-review-export-control-compliance-says-singaporean-director",
+    "https://www.businesstimes.com.sg/companies-markets/swiftdata-owner-nvidia-linked-megaspeed-lists-address-occupied-interior-design-firm"
+   ]
+  },
+  {
+   "id": "huang_le",
+   "label": "Huang Le (Alice Huang)",
+   "short": "Huang Le (Alice Huang)",
+   "country": "",
+   "group": "person",
+   "cluster": "listed",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not charged"
+   ],
+   "note": "Former Megaspeed shareholder. Controlling shareholder from Mar 2023 (C4ADS); managing director for about 8 months to Nov 2023 (Reuters, citing filings). The DOJ/Commerce statement refers to a June 2025 interview with her as CEO. Megaspeed says she \"officially left\" on 30 Aug 2025; C4ADS assesses she \"may have retained practical control\". Founded Shanghai Longteng. A reported US intelligence assessment about her (NYT, anonymous sourcing) is unverified: China calls it \"groundless\" and DOJ \"has not reached a conclusion\". Not charged.",
+   "sources": [
+    "https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia",
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf",
+    "https://news.theonlinecitizen.com/2026/11/24/us-adds-singapore-based-megaspeed-to-trade-blacklist-amid-nvidia-spy-scandal-over-ex-shareholder-alice-huang"
+   ]
+  },
+  {
+   "id": "kang_kai",
+   "label": "Kang Kai / Kai Kang",
+   "short": "Kang Kai",
+   "country": "",
+   "group": "person",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "k5QS4OL7gu9HO0uOSh9mQA",
+    "ZuQqkmTs4PHCJZKhvgYuQw"
+   ],
+   "status": [
+    "not charged"
+   ],
+   "note": "Director of Megaspeed International Sdn Bhd and, as \"Kai Kang\", of Megaspeed Australia. Probably one person, but Sayari has not merged the two records. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/k5QS4OL7gu9HO0uOSh9mQA",
+    "https://graph.sayari.com/resource/entity/ZuQqkmTs4PHCJZKhvgYuQw"
+   ]
+  },
+  {
+   "id": "el_regina",
+   "label": "El Regina bte Tajudin",
+   "short": "El Regina bte Tajudin",
+   "country": "MY",
+   "group": "person",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "8DzR42jvMqPX6VOxhF2bug"
+   ],
+   "status": [
+    "not charged"
+   ],
+   "note": "Director of MSFusion and of Megaspeed International Sdn Bhd. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/8DzR42jvMqPX6VOxhF2bug"
+   ]
+  },
+  {
+   "id": "monster_inv",
+   "label": "Monster Investment Pte Ltd",
+   "short": "Monster Investment",
+   "country": "SG",
+   "group": "shell",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "HRXwmW686FKTYoyvrpdB4Q"
+   ],
+   "status": [],
+   "note": "Tan Yong Pong is director and 100% shareholder. HK01 reports it holds 28.7% of GAMONSTER Inc. (Taiwan).",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/HRXwmW686FKTYoyvrpdB4Q",
+    "https://global.hk01.com/01%E4%BE%A6%E6%9F%A5/60410841/"
+   ]
+  },
+  {
+   "id": "crescendo",
+   "label": "Crescendo Development Sdn Bhd",
+   "short": "Crescendo Development",
+   "country": "MY",
+   "group": "intermediary",
+   "cluster": "listed",
+   "key": false,
+   "identifiers": [
+    "Bursa-listed group"
+   ],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Bursa-listed group. Sold the Kota Tinggi land to MSFusion (SPA Aug 2025; balance paid 9 Sep 2026). Its filing calls MSFusion a Megaspeed subsidiary. No allegation against it.",
+   "sources": [
+    "https://www.edgeprop.my/content/1917373/crescendo-receives-balance-payment-rm263m-johor-data-centre-land-sale",
+    "https://theedgemalaysia.com/node/816072"
+   ]
+  },
+  {
+   "id": "yrd_project",
+   "label": "Yangtze River Delta Project / 长三角人工智能超算中心 (Shanghai)",
+   "short": "YRD Project (Shanghai)",
+   "country": "CN",
+   "group": "enduse",
+   "cluster": "shanghai",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [],
+   "note": "Data-centre project designed for up to 800,000 servers per local media; Megaspeed used its rendering in a 2024 investor deck. Lender filings put Dell, Supermicro and Gigabyte hardware here (Bloomberg). Bloomberg says it has no evidence Megaspeed itself diverted hardware there, and that Huang Le's personal involvement in the purchases has not been established.",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html",
+    "https://app.dealroom.co/news/note/chinese-firm-founded-by-alice-huang-obtained-banned-nvidia-chips-at-a-shanghai-data-centre-bloomberg-reports",
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "id": "shuoyao",
+   "label": "Shanghai Shuoyao Technology Co. (上海硕曜科技)",
+   "short": "Shanghai Shuoyao",
+   "country": "CN",
+   "group": "enduse",
+   "cluster": "shanghai",
+   "key": true,
+   "identifiers": [
+    "USCC 91310117MA1J5GQE74",
+    "reg. 11 Aug 2021"
+   ],
+   "sayari": [
+    "6Pr8yRdrOHr7K9y1PlNxGQ"
+   ],
+   "status": [
+    "not charged"
+   ],
+   "note": "Pledged a Gigabyte GB300 NVL72 rack at the YRD Project for a 96M-yuan loan from Shanghai Innovation Bank (Bloomberg). Former chairman Huang Yu. Says it is a Megaspeed service provider in \"ordinary commercial cooperation\". Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/6Pr8yRdrOHr7K9y1PlNxGQ",
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "id": "kezhan",
+   "label": "Shanghai Kezhan Technology Co. (上海科栈科技)",
+   "short": "Shanghai Kezhan",
+   "country": "CN",
+   "group": "enduse",
+   "cluster": "shanghai",
+   "key": true,
+   "identifiers": [
+    "USCC 91310117MAC9KRD88W",
+    "reg. 20 Feb 2023"
+   ],
+   "sayari": [
+    "iorEBBwVFX6tIxYfNxUJpQ"
+   ],
+   "status": [
+    "not charged"
+   ],
+   "note": "Listed a GB200 server and 32 Gigabyte-prefix H200 servers at the site for a 90M-yuan loan. Received an $11M Malaysia→Shanghai air shipment declared as \"storage chassis\" (HS 847150) in May 2025, per Bloomberg's reading of trade data. The Chinese-name match is from Sayari data only. Not charged.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iorEBBwVFX6tIxYfNxUJpQ",
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "id": "nexpower_jp",
+   "label": "NeXPower Japan K.K.",
+   "short": "NeXPower Japan",
+   "country": "JP",
+   "group": "parent",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "UqX-PJ0rFeG4Gti9S5PgCw"
+   ],
+   "status": [],
+   "note": "Ultimate holder of Kezhan's 83.33% via 北海瑞博 and 上海星穹和创 (Sayari). Caixin (via Bloomberg) reports Huang Le controls it; single-sourced and unverified. NeXPower could not be reached.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/UqX-PJ0rFeG4Gti9S5PgCw",
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "id": "beihai_ruibo",
+   "label": "Beihai Ruibo Investment Consulting (北海瑞博)",
+   "short": "Beihai Ruibo",
+   "country": "CN",
+   "group": "shell",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "tVRtDfgm3Fq8rcGe5IfIXg"
+   ],
+   "status": [],
+   "note": "83.3333% shareholder of Kezhan.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/tVRtDfgm3Fq8rcGe5IfIXg"
+   ]
+  },
+  {
+   "id": "xinla",
+   "label": "Shanghai Xinla Network Tech (上海辛辣网络科技)",
+   "short": "Shanghai Xinla",
+   "country": "CN",
+   "group": "intermediary",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [
+    "USCC 91310104MA1FR1FAXW"
+   ],
+   "sayari": [
+    "3K_ji9AC1-qCg2Fp0xSjZg"
+   ],
+   "status": [],
+   "note": "16.6667% shareholder of Kezhan; held by Hawthorn Vale Holdings (HK). Fits Bloomberg's account of a 7Road unit bought from Huang Le in 2019.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/3K_ji9AC1-qCg2Fp0xSjZg",
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "id": "longteng_group",
+   "label": "Shanghai Longteng Intelligent Computing Data Group (上海珑腾智算数据集团)",
+   "short": "Longteng Group",
+   "country": "CN",
+   "group": "parent",
+   "cluster": "shanghai",
+   "key": true,
+   "identifiers": [
+    "USCC 91310000MA1JL6PA8F",
+    "reg. 15 Feb 2016"
+   ],
+   "sayari": [
+    "kJYBZY8uLEttQCKUYU93pA"
+   ],
+   "status": [],
+   "note": "Founded by Huang Le; the press says she transferred her stake to Huang Yu in 2017. Sayari still shows Huang Le at 99% and as chairman, probably a stale snapshot. A subsidiary pledged 193 servers (¥485M) in Jan 2025. Did not respond to Bloomberg.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kJYBZY8uLEttQCKUYU93pA",
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "id": "longjie_yaoteng",
+   "label": "Shanghai Longjie (Yaoteng)",
+   "short": "Shanghai Longjie (Yaoteng)",
+   "country": "CN",
+   "group": "enduse",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [],
+   "note": "Longteng subsidiary (shares a parent with Shuoyao). Reported pledgor of 193 servers in Jan 2025 and borrower of 200M yuan against Supermicro/Dell Hopper servers. Not found in Sayari; could not be reached.",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/",
+    "https://en.sedaily.com/world/2026/11/29/nvidia-blackwell-servers-pledged-as-loan-collateral-in-china",
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "id": "century_longteng",
+   "label": "Shanghai Century Longteng Data Tech (上海世纪珑腾)",
+   "short": "Century Longteng",
+   "country": "CN",
+   "group": "intermediary",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [
+    "USCC 91310117MA1J5E3W2D"
+   ],
+   "sayari": [
+    "CIaZZC3k1x5vuIHpIE-48g"
+   ],
+   "status": [],
+   "note": "Holds 8.71% of Shuoyao and shares its building. 100% owned by Zhejiang Century Huatong (part of the 002602.SZ group).",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/CIaZZC3k1x5vuIHpIE-48g"
+   ]
+  },
+  {
+   "id": "century_huatong",
+   "label": "Zhejiang Century Huatong Enterprise Mgmt (浙江世纪华通企业管理)",
+   "short": "Century Huatong",
+   "country": "CN",
+   "group": "parent",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [
+    "group: 002602.SZ",
+    "USCC 91330604MA2880U296"
+   ],
+   "sayari": [
+    "Fyki1_-eTTA0sxcXfn_-gQ"
+   ],
+   "status": [],
+   "note": "100% parent of Century Longteng; part of the 002602.SZ group. Sayari ID matched by exact Chinese name (USCC 91330604MA2880U296). A reported FT description of Century Huatong executives as a second layer of the network is not verified at source and is not shown here.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/CIaZZC3k1x5vuIHpIE-48g",
+    "https://graph.sayari.com/resource/entity/Fyki1_-eTTA0sxcXfn_-gQ"
+   ]
+  },
+  {
+   "id": "huang_yu",
+   "label": "Huang Yu (黄瑜)",
+   "short": "Huang Yu",
+   "country": "CN",
+   "group": "person",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not charged"
+   ],
+   "note": "Reported to be Huang Le's sister. Took Huang Le's Longteng stake in 2017 and held a majority until Jan 2026; former chairman of Shuoyao. Not charged.",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html",
+    "https://graph.sayari.com/resource/entity/6Pr8yRdrOHr7K9y1PlNxGQ"
+   ]
+  },
+  {
+   "id": "kang_wei",
+   "label": "Kang Wei (康伟)",
+   "short": "Kang Wei",
+   "country": "CN",
+   "group": "person",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not charged"
+   ],
+   "note": "President of the YRD Project; chairman of Shanghai Hexi Investment, which funds it. Not charged.",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html",
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "id": "hexi_inv",
+   "label": "Shanghai Hexi Investment Mgmt (上海和熙投资管理)",
+   "short": "Hexi Investment",
+   "country": "CN",
+   "group": "parent",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [
+    "OD4b3WslVQkhNl0VvSEPaA"
+   ],
+   "status": [],
+   "note": "Private-equity firm that funds the data centre; Huang Le's former employer (RFI). Sayari shows an ownership path to it from the Longteng group.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/OD4b3WslVQkhNl0VvSEPaA",
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "id": "sh_innov_bank",
+   "label": "Shanghai Innovation Bank",
+   "short": "Shanghai Innovation Bank",
+   "country": "CN",
+   "group": "intermediary",
+   "cluster": "shanghai",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "no allegation"
+   ],
+   "note": "Lender: 96M yuan to Shuoyao and 200M yuan to Longjie against server collateral (Bloomberg). No allegation against it.",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html",
+    "https://en.sedaily.com/world/2026/11/29/nvidia-blackwell-servers-pledged-as-loan-collateral-in-china"
+   ]
+  },
+  {
+   "id": "aperia_cloud",
+   "label": "Aperia Cloud Services Pte Ltd",
+   "short": "Aperia Cloud",
+   "country": "SG",
+   "group": "partner",
+   "cluster": "aperia",
+   "key": true,
+   "identifiers": [
+    "UEN 202334201Z",
+    "LEI 8368003M262EPM4P1F88"
+   ],
+   "sayari": [
+    "grWm2qTREZcpBoaT1vdLWQ"
+   ],
+   "status": [
+    "denies"
+   ],
+   "note": "Former Nvidia Cloud Partner (since removed). Bought 22 Dell H800 servers that ended up in a Shanghai pledge (Bloomberg). No Singapore charge sheet names Megaspeed. Aperia denies wrongdoing; its CEO pleaded not guilty.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/grWm2qTREZcpBoaT1vdLWQ",
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/",
+    "https://www.malaymail.com/amp/news/singapore/2026/11/13/fifth-person-faces-41-charges-in-singapores-nvidia-linked-server-probe/243128"
+   ]
+  },
+  {
+   "id": "aperia_ii",
+   "label": "Aperia Cloud Services (II) Pte Ltd",
+   "short": "Aperia Cloud (II)",
+   "country": "SG",
+   "group": "intermediary",
+   "cluster": "aperia",
+   "key": false,
+   "identifiers": [
+    "UEN 202337616N"
+   ],
+   "sayari": [
+    "kGGgvhKmAHSZ94nn_jhFGQ"
+   ],
+   "status": [
+    "charged"
+   ],
+   "note": "Charged in Singapore with false representation; trial pending. Presumed innocent.",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kGGgvhKmAHSZ94nn_jhFGQ",
+    "https://www.malaymail.com/amp/news/singapore/2026/11/13/fifth-person-faces-41-charges-in-singapores-nvidia-linked-server-probe/243128"
+   ]
+  },
+  {
+   "id": "aperia_intl",
+   "label": "Aperia International Pte Ltd",
+   "short": "Aperia International",
+   "country": "SG",
+   "group": "intermediary",
+   "cluster": "aperia",
+   "key": true,
+   "identifiers": [
+    "UEN 202348719R"
+   ],
+   "sayari": [
+    "UyBeMY6nPgatiF52wDqvSg"
+   ],
+   "status": [
+    "charged",
+    "denies"
+   ],
+   "note": "Charged in Singapore with false representation. Sold 917 servers in 41 transactions (May 2024–Feb 2025) to firms tied to Shi Bingzhe. Dell says it cut off Aperia International in Feb 2025. Denies wrongdoing. UEN and Sayari ID added from Sayari (one exact-name match).",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud",
+    "https://graph.sayari.com/resource/entity/UyBeMY6nPgatiF52wDqvSg",
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
+   ]
+  },
+  {
+   "id": "superphi",
+   "label": "Superphi Pte Ltd",
+   "short": "Superphi",
+   "country": "SG",
+   "group": "shell",
+   "cluster": "aperia",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "charged"
+   ],
+   "note": "Charged Nov 2026 (6 CDSA counts). Director: Shi Bingzhe. Presumed innocent.",
+   "sources": [
+    "https://www.asiaone.com/singapore/shi-bingzhe-superphi-nvidia-chips-fraud-"
+   ]
+  },
+  {
+   "id": "nj_global",
+   "label": "NJ Global Financial Pte Ltd",
+   "short": "NJ Global Financial",
+   "country": "SG",
+   "group": "shell",
+   "cluster": "aperia",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "charged"
+   ],
+   "note": "Charged Nov 2026 (35 CDSA counts). COO: Shi Bingzhe. Presumed innocent.",
+   "sources": [
+    "https://www.asiaone.com/singapore/shi-bingzhe-superphi-nvidia-chips-fraud-"
+   ]
+  },
+  {
+   "id": "shi_bingzhe",
+   "label": "Shi Bingzhe",
+   "short": "Shi Bingzhe",
+   "country": "SG",
+   "group": "person",
+   "cluster": "aperia",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "charged"
+   ],
+   "note": "Charged 12/13 Nov 2026 in Singapore with 41 counts of acquiring benefits of criminal conduct. Bail S$300k; next hearing 4 Jan 2027. Presumed innocent.",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud"
+   ]
+  },
+  {
+   "id": "hao_global",
+   "label": "Hao Global LLC (Operation Gatekeeper)",
+   "short": "Hao Global LLC",
+   "country": "US",
+   "group": "front",
+   "cluster": "doj",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "pleaded guilty"
+   ],
+   "note": "S.D. Tex. (Houston). Alan Hao Hsu and Hao Global pleaded guilty on 10 Oct 2025: at least $160M of H100/H200 exported or attempted (Oct 2024–May 2025), >$50M of PRC wires, GPUs relabelled \"SANDKYAN\". Sentencing reset to 26 May 2027. Co-defendant Gong: time served. Yuan: pleaded not guilty; evidence suppressed; government appeal at the Fifth Circuit. Status per court docket via CST.",
+   "sources": [
+    "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+    "https://chipsmugglingtracker.org/cases/CS-003"
+   ]
+  },
+  {
+   "id": "janford",
+   "label": "Janford Realtor (M.D. Fla.)",
+   "short": "Janford Realtor",
+   "country": "US",
+   "group": "front",
+   "cluster": "doj",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "sentenced (Ho)",
+    "not guilty pleas (3)"
+   ],
+   "note": "Tampa case. Alleged: 400 A100s exported via Malaysia/Thailand (Sep 2023–Nov 2025); 10 HPE H100 supercomputers and 50 H200s disrupted; >$3.89M of wires from the PRC. Ho pleaded guilty and was sentenced to 57 months (22 Sep 2026); Raymond, Li and Chen pleaded not guilty (trial term from 6 Jan 2027). Status per court docket via CST.",
+   "sources": [
+    "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence",
+    "https://chipsmugglingtracker.org/cases/CS-002"
+   ]
+  },
+  {
+   "id": "earthmade",
+   "label": "Earthmade (Lui case, C.D. Cal.)",
+   "short": "Earthmade (Lui)",
+   "country": "US",
+   "group": "front",
+   "cluster": "doj",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not guilty plea"
+   ],
+   "note": "Alleged: >$300M of servers; >$176M from two Malaysian shipping firms (Jan–Oct 2024); A100/H100/RTX 4090 via Malaysia/Singapore to China. Greg \"Yiu Kong\" Lui pleaded not guilty; trial 5 Oct 2027. Status per court docket via CST.",
+   "sources": [
+    "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+    "https://chipsmugglingtracker.org/cases/CS-006"
+   ]
+  },
+  {
+   "id": "company_1",
+   "label": "\"Company-1\" (SDNY Liaw case)",
+   "short": "\"Company-1\" (SDNY)",
+   "country": "",
+   "group": "front",
+   "cluster": "doj",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "not charged"
+   ],
+   "note": "Unnamed Southeast Asian buyer of ~$2.5B of servers in 2024–25 in the SDNY indictment of Liaw, Chang and Sun; at least $510M allegedly diverted to China; dummy servers staged for audits. Reportedly OBON; not charged. Liaw pleaded not guilty (trial 29 Mar 2027); Sun pleaded guilty 8 Oct 2026; Chang is a fugitive.",
+   "sources": [
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+    "https://chipsmugglingtracker.org/cases/CS-004"
+   ]
+  },
+  {
+   "id": "alx",
+   "label": "ALX Solutions (Geng & Yang)",
+   "short": "ALX Solutions",
+   "country": "US",
+   "group": "front",
+   "cluster": "doj",
+   "key": false,
+   "identifiers": [],
+   "sayari": [],
+   "status": [
+    "pleaded guilty"
+   ],
+   "note": "Alleged exports to China, Oct 2022–Jul 2025. Both defendants pleaded guilty; Yang was sentenced to 12 months and a day.",
+   "sources": [
+    "https://www.justice.gov/opa/pr/two-chinese-nationals-arrested-complaint-alleging-they-illegally-shipped-china-sensitive",
+    "https://chipsmugglingtracker.org/cases/CS-001"
+   ]
+  },
+  {
+   "id": "prc_end",
+   "label": "PRC end users (unnamed in charges)",
+   "short": "PRC end users (unnamed)",
+   "country": "CN",
+   "group": "enduse",
+   "cluster": "doj",
+   "key": true,
+   "identifiers": [],
+   "sayari": [],
+   "status": [],
+   "note": "Destination in the DOJ charging documents. The charges do not name end users.",
+   "sources": [
+    "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+    "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence",
+    "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "bis_el",
+   "to": "msfusion",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "megaspeed_my",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150) — listed as \"Pt Megaspeed International\"",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "speedmatrix",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "apex",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "megaspeed_sg",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "swiftdata",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "megaspeed_th",
+   "type": "list",
+   "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ]
+  },
+  {
+   "from": "bis_el",
+   "to": "inspur",
+   "type": "list",
+   "label": "Entity List, Mar 2023; six more Inspur subsidiaries Mar 2025",
+   "sources": [
+    "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/"
+   ]
+  },
+  {
+   "from": "tan_yong_pong",
+   "to": "swiftdata",
+   "type": "registry",
+   "label": "director + 100% shareholder",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/suMpm_3sU-j4OqC5_21HYA"
+   ]
+  },
+  {
+   "from": "swiftdata",
+   "to": "megaspeed_sg",
+   "type": "registry",
+   "label": "owns 100% (10M shares), since late 2023",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg"
+   ]
+  },
+  {
+   "from": "7road_hk",
+   "to": "megaspeed_sg",
+   "type": "registry",
+   "label": "former 100% shareholder",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg"
+   ],
+   "former": true
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "speedmatrix",
+   "type": "registry",
+   "label": "owns 100%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
+   ]
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "megaspeed_my",
+   "type": "registry",
+   "label": "owns 100%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg"
+   ]
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "megaspeed_au",
+   "type": "registry",
+   "label": "owns 100%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/9N2Dh4EYOE2zTmNTiWU5Dg"
+   ]
+  },
+  {
+   "from": "speedmatrix",
+   "to": "msfusion",
+   "type": "registry",
+   "label": "former 100% shareholder",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+   ],
+   "former": true
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "msfusion",
+   "type": "registry",
+   "label": "former 100% shareholder",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+   ],
+   "former": true
+  },
+  {
+   "from": "wfct_cayman",
+   "to": "msfusion",
+   "type": "registry",
+   "label": "owns 100% (current; 36,000,001 shares)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+   ]
+  },
+  {
+   "from": "cloud_intel_cayman",
+   "to": "apex",
+   "type": "registry",
+   "label": "owns 100% / immediate holding company",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kgOzK8ClxChEhBBegmWmcQ"
+   ]
+  },
+  {
+   "from": "tan_yong_pong",
+   "to": "megaspeed_sg",
+   "type": "registry",
+   "label": "director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/UgBjqNy6EV40_Aq5bF6rng"
+   ]
+  },
+  {
+   "from": "tan_yong_pong",
+   "to": "speedmatrix",
+   "type": "registry",
+   "label": "director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/UgBjqNy6EV40_Aq5bF6rng"
+   ]
+  },
+  {
+   "from": "tan_yong_pong",
+   "to": "msfusion",
+   "type": "registry",
+   "label": "former director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+   ],
+   "former": true
+  },
+  {
+   "from": "tan_yong_pong",
+   "to": "monster_inv",
+   "type": "registry",
+   "label": "director + 100% shareholder",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/HRXwmW686FKTYoyvrpdB4Q"
+   ]
+  },
+  {
+   "from": "el_regina",
+   "to": "msfusion",
+   "type": "registry",
+   "label": "director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/8DzR42jvMqPX6VOxhF2bug"
+   ]
+  },
+  {
+   "from": "el_regina",
+   "to": "megaspeed_my",
+   "type": "registry",
+   "label": "director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/8DzR42jvMqPX6VOxhF2bug"
+   ]
+  },
+  {
+   "from": "kang_kai",
+   "to": "megaspeed_my",
+   "type": "registry",
+   "label": "director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/k5QS4OL7gu9HO0uOSh9mQA"
+   ]
+  },
+  {
+   "from": "kang_kai",
+   "to": "megaspeed_au",
+   "type": "registry",
+   "label": "director (as \"Kai Kang\"; unmerged Sayari record)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/ZuQqkmTs4PHCJZKhvgYuQw"
+   ]
+  },
+  {
+   "from": "huang_le",
+   "to": "longteng_group",
+   "type": "registry",
+   "label": "99% / chairman (historical; press says transferred 2017)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kJYBZY8uLEttQCKUYU93pA"
+   ],
+   "former": true
+  },
+  {
+   "from": "huang_yu",
+   "to": "longteng_group",
+   "type": "registry",
+   "label": "former 51% holder / director",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kJYBZY8uLEttQCKUYU93pA"
+   ],
+   "former": true
+  },
+  {
+   "from": "huang_yu",
+   "to": "shuoyao",
+   "type": "registry",
+   "label": "former chairman",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/6Pr8yRdrOHr7K9y1PlNxGQ"
+   ],
+   "former": true
+  },
+  {
+   "from": "longteng_group",
+   "to": "shuoyao",
+   "type": "registry",
+   "label": "indirect shareholder via 上海硕赢骏 partnership",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/6Pr8yRdrOHr7K9y1PlNxGQ"
+   ]
+  },
+  {
+   "from": "century_longteng",
+   "to": "shuoyao",
+   "type": "registry",
+   "label": "owns 8.71%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/CIaZZC3k1x5vuIHpIE-48g"
+   ]
+  },
+  {
+   "from": "century_huatong",
+   "to": "century_longteng",
+   "type": "registry",
+   "label": "owns 100%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/CIaZZC3k1x5vuIHpIE-48g"
+   ]
+  },
+  {
+   "from": "nexpower_jp",
+   "to": "beihai_ruibo",
+   "type": "registry",
+   "label": "upstream owner (via 上海星穹和创)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/tVRtDfgm3Fq8rcGe5IfIXg"
+   ]
+  },
+  {
+   "from": "beihai_ruibo",
+   "to": "kezhan",
+   "type": "registry",
+   "label": "owns 83.3333%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iorEBBwVFX6tIxYfNxUJpQ"
+   ]
+  },
+  {
+   "from": "xinla",
+   "to": "kezhan",
+   "type": "registry",
+   "label": "owns 16.6667%",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iorEBBwVFX6tIxYfNxUJpQ"
+   ]
+  },
+  {
+   "from": "longteng_group",
+   "to": "hexi_inv",
+   "type": "registry",
+   "label": "ownership path (Sayari)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/OD4b3WslVQkhNl0VvSEPaA"
+   ]
+  },
+  {
+   "from": "cong_yu",
+   "to": "yuxing",
+   "type": "filing",
+   "label": "CEO; 29.80% via controlled corporation (HKEX annual report)",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf"
+   ]
+  },
+  {
+   "from": "li_qiang",
+   "to": "yuxing",
+   "type": "filing",
+   "label": "chairman; 0.19% (HKEX annual report)",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf"
+   ]
+  },
+  {
+   "from": "yuxing",
+   "to": "ricloud_corp",
+   "type": "filing",
+   "label": "principal subsidiary (HKEX annual report)",
+   "sources": [
+    "https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf"
+   ]
+  },
+  {
+   "from": "ricloud_ai",
+   "to": "agcc",
+   "type": "filing",
+   "label": "nonbinding LOI: ~300 B300 servers, ~$120M (SEC 6-K)",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/2060016/000121390026015831/ea0277008-6k_agencia.htm"
+   ]
+  },
+  {
+   "from": "crescendo",
+   "to": "msfusion",
+   "type": "filing",
+   "label": "land SPA RM263.21m, Kota Tinggi (Bursa filing)",
+   "sources": [
+    "https://www.edgeprop.my/content/1917373/crescendo-receives-balance-payment-rm263m-johor-data-centre-land-sale"
+   ]
+  },
+  {
+   "from": "aivres",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "1,422 records (two name variants); incl. NVL72 NVLink switch trays, Dec 2025",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/AyIzhROGRdxVhVGRWL0WnQ",
+    "https://graph.sayari.com/resource/entity/p9aA1h4SjcNJk2MekYFu_g"
+   ]
+  },
+  {
+   "from": "aivres",
+   "to": "aolani",
+   "type": "trade",
+   "label": "8 records, latest 14 Oct 2025",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/d2Eq0U_-bvicAjYkNLRPwA"
+   ]
+  },
+  {
+   "from": "giga_computing",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "181 records, incl. H200 GPU modules (some RMA), latest Feb 2026",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/uS70FSscYjnSmIHjz_I0rA"
+   ]
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "50 shipment records",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg"
+   ]
+  },
+  {
+   "from": "xiamen_yuanchou",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "110 records, servers (HS 847150)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/6iQfmoYweZee137YJkw4UQ"
+   ]
+  },
+  {
+   "from": "h3c",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "80 records, networking (HS 851762)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/9KViECJu7rCSg7ZNIYDtmg"
+   ]
+  },
+  {
+   "from": "kaytus",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "supplier (count not pulled)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/q158R1cgWtlBAwff5ewTKw"
+   ]
+  },
+  {
+   "from": "vfo_intl",
+   "to": "speedmatrix",
+   "type": "trade",
+   "label": "10 records, latest 6 Jun 2025",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
+   ]
+  },
+  {
+   "from": "speedmatrix",
+   "to": "megaspeed_th",
+   "type": "trade",
+   "label": "outbound shipments",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
+   ]
+  },
+  {
+   "from": "speedmatrix",
+   "to": "nvidia",
+   "type": "trade",
+   "label": "outbound to NVIDIA International Inc (likely returns)",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iJawlPiLiOXM3i57Q5wQpw"
+   ]
+  },
+  {
+   "from": "giga_computing",
+   "to": "pt_megaspeed_id",
+   "type": "trade",
+   "label": "bidirectional; PT Indonesia 256 records in / 57 out overall",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA"
+   ]
+  },
+  {
+   "from": "vfo_intl",
+   "to": "pt_megaspeed_id",
+   "type": "trade",
+   "label": "bidirectional",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA"
+   ]
+  },
+  {
+   "from": "pt_megaspeed_id",
+   "to": "megaspeed_sg",
+   "type": "trade",
+   "label": "shipments",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA"
+   ]
+  },
+  {
+   "from": "alibaba",
+   "to": "apex",
+   "type": "reported",
+   "label": "reported ultimate parent",
+   "sources": [
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions"
+   ]
+  },
+  {
+   "from": "apex",
+   "to": "speedmatrix",
+   "type": "reported",
+   "label": "security interest over IT equipment/IP, 18 Jun 2024; unsatisfied as of 11 Nov 2026 (SSM, via Business Times)",
+   "sources": [
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+   ]
+  },
+  {
+   "from": "apex",
+   "to": "megaspeed_sg",
+   "type": "reported",
+   "label": "~US$4.2bn prepayments for SE Asian compute (Reuters)",
+   "sources": [
+    "https://www.the-independent.com/asia/china/profile-megaspeed-ai-nvidia-scandal-b3091114.html"
+   ]
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "megaspeed_th",
+   "type": "reported",
+   "label": "99.99% owned (filings, via Business Times)",
+   "sources": [
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+   ]
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "pt_megaspeed_id",
+   "type": "reported",
+   "label": "99% owned (filings, via Business Times)",
+   "sources": [
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+   ]
+  },
+  {
+   "from": "huang_le",
+   "to": "megaspeed_sg",
+   "type": "reported",
+   "label": "controlling shareholder from Mar 2023 (C4ADS); shares to Swiftdata late 2023 for US$10M; \"may have retained practical control\" (C4ADS); Megaspeed says she left 30 Aug 2025",
+   "sources": [
+    "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf",
+    "https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025"
+   ]
+  },
+  {
+   "from": "huang_le",
+   "to": "vfo_intl",
+   "type": "reported",
+   "label": "her Hong Kong company (HK01)",
+   "sources": [
+    "https://global.hk01.com/01%E4%BE%A6%E6%9F%A5/60410841/"
+   ]
+  },
+  {
+   "from": "huang_le",
+   "to": "nexpower_jp",
+   "type": "reported",
+   "label": "controls it (Caixin; single source, unverified)",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "huang_le",
+   "to": "hexi_inv",
+   "type": "reported",
+   "label": "former employee",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "from": "7road_hk",
+   "to": "xinla",
+   "type": "reported",
+   "label": "7Road unit bought from Huang Le in 2019 holds 16.7% of Kezhan (Bloomberg)",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "kang_wei",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "project president",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "kang_wei",
+   "to": "hexi_inv",
+   "type": "reported",
+   "label": "chairman",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "from": "shuoyao",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "GB300 NVL72 rack pledged for 96M-yuan loan",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "kezhan",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "GB200 + 32 H200 servers listed for 90M-yuan lease loan",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "longjie_yaoteng",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "193 servers (¥485M) pledged Jan 2025; 200M-yuan loan against Hopper servers",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html",
+    "https://en.sedaily.com/world/2026/11/29/nvidia-blackwell-servers-pledged-as-loan-collateral-in-china"
+   ]
+  },
+  {
+   "from": "longteng_group",
+   "to": "longjie_yaoteng",
+   "type": "reported",
+   "label": "parent",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
+   ]
+  },
+  {
+   "from": "shuoyao",
+   "to": "megaspeed_sg",
+   "type": "reported",
+   "label": "self-described \"service provider… ordinary commercial cooperation\"",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "megaspeed_sg",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "used the project's rendering in a 2024 investor deck; Bloomberg: no evidence Megaspeed diverted hardware there",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "gigabyte",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "built the GB300 rack; says it was a licensed sample to a Malaysian customer",
+   "sources": [
+    "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+   ]
+  },
+  {
+   "from": "gigabyte",
+   "to": "giga_computing",
+   "type": "reported",
+   "label": "parent company",
+   "sources": [
+    "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+   ]
+  },
+  {
+   "from": "dell",
+   "to": "aperia_cloud",
+   "type": "reported",
+   "label": "sold 22 H800 servers; cut off Feb 2025",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
+   ]
+  },
+  {
+   "from": "aperia_cloud",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "its Dell H800 servers ended up in the Longteng pledge (Bloomberg)",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
+   ]
+  },
+  {
+   "from": "supermicro",
+   "to": "yrd_project",
+   "type": "reported",
+   "label": "52 servers in the pledge filings; Supermicro denies any link",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ]
+  },
+  {
+   "from": "sh_innov_bank",
+   "to": "shuoyao",
+   "type": "reported",
+   "label": "96M-yuan loan against server collateral",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ]
+  },
+  {
+   "from": "sh_innov_bank",
+   "to": "longjie_yaoteng",
+   "type": "reported",
+   "label": "200M-yuan loan against server collateral",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html",
+    "https://en.sedaily.com/world/2026/11/29/nvidia-blackwell-servers-pledged-as-loan-collateral-in-china"
+   ]
+  },
+  {
+   "from": "aperia_intl",
+   "to": "superphi",
+   "type": "reported",
+   "label": "part of 917 servers in 41 transactions, May 2024–Feb 2025 (SPF charges)",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud"
+   ]
+  },
+  {
+   "from": "aperia_intl",
+   "to": "nj_global",
+   "type": "reported",
+   "label": "part of 917 servers in 41 transactions, May 2024–Feb 2025 (SPF charges)",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud"
+   ]
+  },
+  {
+   "from": "shi_bingzhe",
+   "to": "superphi",
+   "type": "reported",
+   "label": "director",
+   "sources": [
+    "https://www.asiaone.com/singapore/shi-bingzhe-superphi-nvidia-chips-fraud-"
+   ]
+  },
+  {
+   "from": "shi_bingzhe",
+   "to": "nj_global",
+   "type": "reported",
+   "label": "COO",
+   "sources": [
+    "https://www.asiaone.com/singapore/shi-bingzhe-superphi-nvidia-chips-fraud-"
+   ]
+  },
+  {
+   "from": "inspur",
+   "to": "aivres",
+   "type": "reported",
+   "label": "~33% stake (WSJ); Aivres renamed from Inspur Systems 1 May 2023",
+   "sources": [
+    "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/",
+    "https://gpusmith.com/articles/en/kaytus-inspur-aivres-entity-list"
+   ]
+  },
+  {
+   "from": "aivres",
+   "to": "megaspeed_sg",
+   "type": "reported",
+   "label": "part of ≥$5.6B of Aivres exports to SE Asia, Apr 2024–Feb 2026 (NYT)",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ]
+  },
+  {
+   "from": "aivres",
+   "to": "aolani",
+   "type": "reported",
+   "label": "named by NYT as a recipient of Aivres exports",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ]
+  },
+  {
+   "from": "nvidia",
+   "to": "megaspeed_sg",
+   "type": "reported",
+   "label": "Cloud Partner from Nov 2023; on \"no sell\" list June 2025 (DOJ/Commerce statement)",
+   "sources": [
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+   ]
+  },
+  {
+   "from": "nvidia",
+   "to": "ricloud_ai",
+   "type": "reported",
+   "label": "US \"preferred partner\" within ~10 weeks of incorporation",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
+    "https://marketplace.nvidia.com/en-us/enterprise/partners/ricloud-ai-inc/"
+   ]
+  },
+  {
+   "from": "nvidia",
+   "to": "aivres",
+   "type": "reported",
+   "label": "Nvidia \"elite\" partner",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ]
+  },
+  {
+   "from": "nvidia",
+   "to": "aperia_cloud",
+   "type": "reported",
+   "label": "former Nvidia Cloud Partner (since removed)",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
+   ]
+  },
+  {
+   "from": "speedmatrix",
+   "to": "msfusion",
+   "type": "reported",
+   "label": "lawsuit against MSFusion and its shareholders (The Edge)",
+   "sources": [
+    "https://www.mingtiandi.com/real-estate/data-centres/damac-digital-dumps-johor-data-centre-project-forfeits-deposit-on-49m-site"
+   ]
+  },
+  {
+   "from": "supermicro",
+   "to": "company_1",
+   "type": "reported",
+   "label": "Supermicro-linked SDNY case (Liaw, Chang, Sun); Supermicro is not a defendant",
+   "sources": [
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+    "https://chipsmugglingtracker.org/cases/CS-004"
+   ]
+  },
+  {
+   "from": "company_1",
+   "to": "prc_end",
+   "type": "reported",
+   "label": "≥$510M allegedly diverted to China (indictment)",
+   "sources": [
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+   ]
+  },
+  {
+   "from": "hao_global",
+   "to": "prc_end",
+   "type": "reported",
+   "label": "≥$160M of H100/H200 exported or attempted (guilty plea)",
+   "sources": [
+    "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+   ]
+  },
+  {
+   "from": "janford",
+   "to": "prc_end",
+   "type": "reported",
+   "label": "400 A100s via Malaysia/Thailand (alleged; Ho pleaded guilty)",
+   "sources": [
+    "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence"
+   ]
+  },
+  {
+   "from": "earthmade",
+   "to": "prc_end",
+   "type": "reported",
+   "label": ">$300M of servers via Malaysia/Singapore (alleged)",
+   "sources": [
+    "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china"
+   ]
+  },
+  {
+   "from": "alx",
+   "to": "prc_end",
+   "type": "reported",
+   "label": "alleged exports, Oct 2022–Jul 2025 (both pleaded guilty)",
+   "sources": [
+    "https://www.justice.gov/opa/pr/two-chinese-nationals-arrested-complaint-alleging-they-illegally-shipped-china-sensitive",
+    "https://chipsmugglingtracker.org/cases/CS-001"
+   ]
+  }
+ ]
+}
