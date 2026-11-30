@@ -1,4 +1,4 @@
-# Preferred Partner (v2)
+# Preferred Partner (v3)
 
 **AI-chip export controls run on a reputation system: partner tiers, end-user certification and trusted lists. In an adversarial environment, that reputation layer is the attack surface.**
 
@@ -22,6 +22,17 @@ Data as of **30 Nov 2026**. Open `site/index.html` directly, or the GitHub Pages
 | 8 | Singapore's share of Nvidia's *billed* revenue reached 18%, but under 2% physically shipped there | filing | Billing location is not shipping location; Nvidia's reporting basis changed in Q3 FY2026 |
 
 The core argument is that the most solid evidence is ordinary corporate plumbing, while the China leg is visible only in press reports and lender filings. Enforcement has acted on the routing layer (Malaysia's permit rule, the five-country licence rule, the Entity List), not the ownership layer (the Affiliates rule is suspended, and Aivres sits below its 50% line anyway).
+
+## What's new in v3
+
+- **A guided reading path for non-specialists.** It opens with a plain-language hero and "the story in three sentences", then a *Follow the hardware* diagram showing where the evidence turns from records to reporting. Next comes a five-level *How sure are we?* guide to the evidence types, then seven illustrated story chapters. Each chapter has an evidence tag, a "what we don't know" box and a link into the map.
+- **The network over time:** a time slider and Play button rebuild the map month by month from Jan 2023. Only documented dates are used (company incorporations, share transfers, listings, record windows); undated links are shown throughout. Edges can carry a `history` of label changes, for example Megaspeed's Nvidia relationship going from Cloud Partner (Nov 2023) to the "no sell" list (Jun 2025). Nodes can carry earlier names, for example 7Road International before Mar 2023.
+- **Map presets:** Key players · Who owns whom · Shipments into Malaysia · The Shanghai site · Blacklisted · Court cases · Nvidia partners.
+- **New Sayari data:**
+  - a monthly series of all 2,033 Speedmatrix inbound records (they peak Apr–Aug 2025 and drop ~88% in Sep 2025);
+  - a check for any Aperia–Megaspeed link (none beyond mass-registration company secretaries);
+  - VFO International resolved to its trading record, with its latest Speedmatrix shipment corrected to 12 Aug 2025.
+- **Visual timeline** (four swimlanes, milestones by default), a **court-progress tracker** per defendant, and **glossary pop-ups** for jargon.
 
 ## Features
 
@@ -58,8 +69,10 @@ data/entities.json     → nodes, edges, clusters
 data/timeline.json     → threaded timeline
 data/cases.json        → DOJ case cards and smaller cases
 data/scorecard.json    → proxy-scorecard indicators and entity flags
-data/questions.json    → open questions Q1–Q17
-data/charts/*.json     → chart datasets (epoch, nvidia_sg, speedmatrix, bis)
+data/questions.json    → open questions Q1–Q17 (with v3 updates)
+data/v3notes.json      → method notes for the v3 Sayari checks
+data/raw/sayari_v3.json → raw v3 Sayari pull (monthly series, path checks, VFO)
+data/charts/*.json     → chart datasets (epoch, nvidia_sg, speedmatrix, speedmatrix_monthly, bis)
 build.py               → python3 build.py (inlines data/ into the template and runs the checks)
 tools/layout.mjs       → optional: recompute map positions (node tools/layout.mjs)
 docs/                  → concept, specification, research archive

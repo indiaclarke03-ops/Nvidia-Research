@@ -1,4 +1,4 @@
-# Preferred Partner: specification (v2)
+# Preferred Partner: specification (v3)
 
 ## Build
 
@@ -40,6 +40,12 @@ Map positions live in the template between `/*POS-START*/` and `/*POS-END*/` as 
 
 **Entity List modelling.** Listing is stored as `list` edges from a single `bis_el` node, each labelled with its rule (for example "Entity List, eff. 23 Nov 2026 (91 FR 76150)"). The red ring is *derived* from those edges rather than kept in a separate hand-maintained set. That makes the error behind correction C1 (a ring on the wrong Megaspeed entity) impossible without a sourced edge to back it, and lets the panel show which rule applies. The edges are hidden by default to keep eight long red lines out of the densest cluster. They are drawn when the BIS node or a listed node is selected, or when *BIS Entity List* is ticked.
 
+**Time fields (v3).** These are all optional and use only documented dates, in the form `YYYY`, `YYYY-MM` or `YYYY-MM-DD`:
+- Nodes: `since` (incorporation) and `names: [{until, short, label}]` for earlier names.
+- Edges: `since`, `until`, `approx` and `history: [{date, label}]`.
+
+The map's "as of" date hides nodes and edges whose `since` is later. Edges whose `until` has passed are drawn faded. An edge's tooltip shows the latest `history` label in effect. Every `list` edge must have a `since`.
+
 **`filing` vs `registry`.** HKEX, SEC and Bursa disclosures are official but are not company registers, so v2 gives them their own type.
 
 ### Other datasets
@@ -47,7 +53,10 @@ Map positions live in the template between `/*POS-START*/` and `/*POS-END*/` as 
 - `timeline.json`: `{threads, note, entries: [{date, sort, text, threads[], ps: P|S|P/S, sources[], key, scheduled}]}`. `sort` is an ISO-like key; the build checks the entries are in order.
 - `cases.json`: `{as_of, note, main: [{name, court, defendants, value, route, disguise, status: [[who, what]], next, sources}], compact: [...], nonus: [...]}`.
 - `scorecard.json`: `{flags: [{id, label, desc}], entities: [{id, name, listed, hits: [{flag, fact, sources}]}], caveat}`.
-- `questions.json`: `[{id: "Q1", q, resolve}]` (Q1–Q17).
+- `questions.json`: `[{id: "Q1", q, resolve, update?}]` (Q1–Q17).
+- `cases.json` → `tracker`: `[{who, case, stage: 0–4, plea: guilty|not guilty|null, next?, outcome?}]` drives the court-progress tracker (0 = investigated only, 1 = charged, 2 = plea entered, 3 = convicted, 4 = sentenced).
+- `v3notes.json`: `[{title, text, sources}]`, shown in Method.
+- `charts/speedmatrix_monthly.json`: `months: [{m, total, aivres, giga, servers, cross_month, departure_dated}]`, built from `data/raw/sayari_v3.json`.
 - `charts/epoch.json`, `charts/nvidia_sg.json`, `charts/speedmatrix.json`, `charts/bis.json`: each has a `title` (one-line takeaway), source, `caveat`, and the series used by the chart.
 
 ## Build-time checks
@@ -60,9 +69,24 @@ The build fails if any of the following is true:
 - a `trade` or `registry` edge runs from a non-Chinese company into a mainland-China node (the research shows those links as press-reported only);
 - the timeline is out of order, or an entry has an unknown thread or P/S value;
 - a scorecard mark lacks a source;
+- a date field is malformed, `since` is later than `until`, or a list edge lacks `since`;
+- the monthly Speedmatrix series no longer sums to 2,033 (Aivres 1,422, Giga 181), or a tracker row is malformed;
 - the Epoch window no longer sums to $3,750.1M and 35,490 units, Aivres no longer totals 1,422 records, the Nvidia FY2025 Singapore share is no longer 18.1%, or the open questions are not exactly 17.
 
-## Page sections
+## Page sections (v3)
+
+1. Hero: thesis, three headline numbers, calls to action, a faint sketch of the real map.
+2. In brief: the rule, what happened, what's proven.
+3. Follow the hardware: a clickable chain diagram (makers → Malaysia → the gap → China, with owners, financier and enforcement layers). It has separate horizontal and vertical layouts.
+4. How sure are we?: the five evidence types in plain language.
+5. The story: seven chapters, each with an SVG visual, evidence tags, "what we don't know" and a link into a map preset.
+6. Explore: presets, time slider with Play, search, cluster and evidence filters, map, detail panel or drawer.
+7. The numbers: Epoch mirror trade, Speedmatrix monthly series, suppliers, Nvidia Singapore billing, BIS capacity vs scale.
+8. Timeline: swimlane chart plus list, milestones by default.
+9. Courts: per-defendant progress tracker, plus full case cards.
+10. Warning signs (proxy scorecard), Why it matters (Ronin and Ethereum), Open questions, and Method (with corrections and glossary).
+
+## Page sections (v2, superseded)
 
 1. Header: last-updated banner, "What changed in v2".
 2. The argument: disclaimer, core argument, dates to watch.
