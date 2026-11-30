@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preferred Partner: the Nvidia AI-chip diversion saga, mapped</title>
+<meta name="description" content="How AI-chip export controls run on a reputation system, and how the 2025–26 Nvidia chip-diversion saga worked its way through it. Network map, timeline, case cards and data, with every edge evidence-typed.">
+<style>
+:root{
+  --navy:#14213d; --copper:#b87333; --copper-ink:#8a4f1c; --ink:#1d2433; --muted:#535b6b; --line:#d9dce3;
+  --bg:#ffffff; --panel:#f6f4f0; --tint:#fbf7f2;
+  --e-registry:#3a62b0; --e-filing:#1f9a8f; --e-trade:#b87333; --e-list:#c0392b; --e-reported:#6b6f78;
+  --red:#c0392b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Calibri,Carlito,"Segoe UI",Candara,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.5}
+h1,h2,h3,h4{font-family:Cambria,Caladea,Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.2}
+h1{font-size:clamp(2rem,5vw,3rem);margin:.2em 0 .1em}
+h2{font-size:clamp(1.5rem,3.4vw,2rem);margin:0 0 .4em;padding-top:.4em}
+h3{font-size:1.15rem;margin:.2em 0 .4em}
+a{color:#1f4f99}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:8px 12px;z-index:10}
+.skip:focus{left:8px}
+header.top{background:var(--navy);color:#fff;padding:28px 0 22px}
+header.top h1{color:#fff}
+header.top .sub{font-size:1.15rem;max-width:62ch;color:#e9e4dc;margin:.2em 0 .8em}
+.banner{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.pill{display:inline-block;border:1px solid var(--copper);color:#f3d9c0;border-radius:999px;padding:2px 12px;font-size:.9rem}
+nav.toc{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+nav.toc ul{display:flex;gap:4px 18px;flex-wrap:wrap;list-style:none;margin:0;padding:8px 20px;max-width:1180px;margin:0 auto;font-size:.95rem}
+nav.toc a{text-decoration:none;color:var(--navy)}
+nav.toc a:hover{color:var(--copper-ink);text-decoration:underline}
+section{padding:26px 0 18px;border-bottom:1px solid var(--line)}
+.lede{font-size:1.1rem;max-width:72ch}
+.disclaimer{background:var(--tint);border-left:4px solid var(--copper);padding:10px 14px;margin:14px 0;font-size:.97rem;max-width:80ch}
+.changes{background:#fff;color:var(--ink);border-radius:6px;padding:12px 16px;margin-top:14px;max-width:80ch}
+.changes summary{cursor:pointer;font-weight:700;color:var(--navy)}
+.changes ul{margin:.4em 0 0;padding-left:1.2em}
+.watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0 0;padding:0;list-style:none}
+.watch li{background:var(--panel);border-top:3px solid var(--copper);padding:10px 12px;border-radius:4px}
+.watch .d{font-family:Cambria,Georgia,serif;font-weight:700;color:var(--navy);display:block}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+/* network */
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:flex-end;margin:10px 0}
+.controls fieldset{border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin:0}
+.controls legend{font-size:.85rem;color:var(--muted);padding:0 4px}
+.controls label{font-size:.95rem;margin-right:10px;white-space:nowrap}
+.controls input[type=search],.controls select{font:inherit;padding:5px 8px;border:1px solid #9aa0ab;border-radius:4px;min-width:200px}
+.btn{font:inherit;background:#fff;border:1px solid var(--navy);color:var(--navy);border-radius:4px;padding:5px 12px;cursor:pointer}
+.btn[aria-pressed=true]{background:var(--navy);color:#fff}
+#network .wrap{max-width:1680px}
+.netgrid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}
+.panel .close{display:none;float:right;margin:-4px -4px 0 8px}
+.mapbox{border:1px solid var(--line);border-radius:6px;overflow:auto;background:#fff;max-height:82vh}
+#net{display:block;width:100%;height:auto;min-width:880px}
+#net .region rect{fill:#f7f5f1;stroke:#e6e1d8}
+#net .region text{font-family:Cambria,Georgia,serif;font-size:16px;fill:#6a5a48;font-weight:700}
+#net .edge{fill:none;stroke-width:1.6;opacity:.85}
+#net .edge.former{opacity:.38}
+#net .edge.t-registry{stroke:var(--e-registry)}
+#net .edge.t-filing{stroke:var(--e-filing)}
+#net .edge.t-trade{stroke:var(--e-trade);stroke-width:2.2}
+#net .edge.t-list{stroke:var(--e-list);stroke-width:1.4}
+#net .edge.t-reported{stroke:var(--e-reported);stroke-dasharray:5 4}
+#net .edge.hl{opacity:1;stroke-width:2.8}
+#net .node{cursor:pointer}
+#net .node circle.dot{stroke:#fff;stroke-width:2}
+#net .node circle.ring{fill:none;stroke:var(--red);stroke-width:2.6}
+#net .node text{font-size:13.5px;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+#net .node.key text{font-weight:700}
+#net .node:focus{outline:none}
+#net .node:focus circle.dot,#net .node.sel circle.dot{stroke:var(--copper);stroke-width:3.5}
+#net .dim{opacity:.12}
+#net .node.match circle.dot{stroke:#f0b400;stroke-width:4}
+.panel{border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--panel);font-size:.95rem;position:sticky;top:52px;max-height:82vh;overflow:auto}
+.panel h3{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.chip{font-size:.8rem;border-radius:999px;padding:1px 9px;border:1px solid #9aa0ab;background:#fff}
+.chip.listed{border-color:var(--red);color:#8f2419}
+.chip.charged,.chip.guilty{border-color:#7a3d00;color:#7a3d00}
+.chip.clear{border-color:#2f6a46;color:#2f6a46}
+.panel dl{margin:6px 0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.panel dt{color:var(--muted)}
+.panel dd{margin:0}
+.panel ul{padding-left:1.1em;margin:.3em 0}
+.panel li{margin:.25em 0}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;border-radius:3px;padding:0 6px;color:#fff;vertical-align:1px;letter-spacing:.02em}
+.tag.registry{background:var(--e-registry)}.tag.filing{background:var(--e-filing)}.tag.trade{background:var(--copper-ink)}.tag.list{background:var(--e-list)}.tag.reported{background:#5b5f68}
+.linkbtn{background:none;border:none;padding:0;font:inherit;color:#1f4f99;text-decoration:underline;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.88rem;margin:10px 0 4px;align-items:center}
+.legend svg{vertical-align:middle}
+.gapnote{font-size:.95rem;background:#fff;border:1px dashed #9aa0ab;border-radius:6px;padding:8px 12px;margin:8px 0;max-width:90ch}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:12px}
+.card{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:#fff;border-top:4px solid var(--navy)}
+.card h3{font-size:1.1rem}
+.card .caveat{background:var(--tint);border-left:3px solid var(--copper);padding:6px 10px;margin:8px 0 6px;font-size:.93rem}
+.card .src{font-size:.85rem}
+.argument{background:var(--panel);border-radius:6px;padding:14px 18px;max-width:90ch}
+/* timeline */
+.tl{list-style:none;margin:10px 0 0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:5px 0 7px 18px}
+.tl li::before{content:"";position:absolute;left:-7px;top:12px;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #9aa0ab}
+.tl li.key::before{background:var(--copper);border-color:var(--copper)}
+.tl li.key .txt{font-weight:700}
+.tl .date{font-family:Cambria,Georgia,serif;color:var(--navy);font-weight:700;margin-right:6px}
+.tl .meta{font-size:.82rem;color:var(--muted);margin-left:4px}
+.ps{font-size:.72rem;border:1px solid #9aa0ab;border-radius:3px;padding:0 4px;color:var(--muted);margin-left:4px;vertical-align:1px}
+.ps.sec{background:#f0f0f0}
+.sched{font-size:.72rem;border:1px solid var(--copper);color:var(--copper-ink);border-radius:3px;padding:0 4px;margin-left:4px}
+/* cases */
+.case{border:1px solid var(--line);border-radius:6px;padding:12px 16px;background:#fff}
+.case h3{margin:0 0 4px}
+.case dl{display:grid;grid-template-columns:8.5em 1fr;gap:3px 10px;margin:6px 0;font-size:.95rem}
+.case dt{color:var(--muted)}.case dd{margin:0}
+.case .next{display:inline-block;background:var(--navy);color:#fff;border-radius:4px;padding:2px 10px;font-size:.9rem;margin-top:4px}
+table.compact{border-collapse:collapse;width:100%;font-size:.95rem;margin-top:8px}
+table.compact th,table.compact td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.compact th{color:var(--navy);font-family:Cambria,Georgia,serif}
+.tablewrap{overflow-x:auto}
+/* charts */
+.charts{display:grid;grid-template-columns:1fr;gap:22px;margin-top:10px}
+.chart{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:#fff}
+.chart h3{font-size:1.12rem;margin-bottom:6px}
+.chart .plot{width:100%;position:relative}
+.chart .plot svg{display:block;width:100%;overflow:visible}
+.chart .src,.chart .cav{font-size:.88rem;margin:6px 0 0}
+.chart .cav{background:var(--tint);border-left:3px solid var(--copper);padding:5px 10px}
+.chart details{margin-top:8px;font-size:.9rem}
+.chart svg text{font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif;fill:#3b4252;font-size:12px}
+.chart svg .grid line{stroke:#e8e8ec}
+.chart svg .axis line,.chart svg .axis path{stroke:#9aa0ab}
+.tiles{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0}
+.tile{flex:1 1 220px;background:var(--panel);border-radius:6px;padding:10px 14px}
+.tile .big{font-family:Cambria,Georgia,serif;font-size:1.9rem;color:var(--navy);font-weight:700;line-height:1.1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.clegend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.88rem;margin:2px 0 6px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px}
+#tip{position:fixed;pointer-events:none;background:var(--navy);color:#fff;font-size:.85rem;padding:6px 9px;border-radius:4px;max-width:280px;z-index:20;display:none;line-height:1.35}
+/* scorecard */
+table.score{border-collapse:collapse;font-size:.93rem;min-width:760px}
+table.score th,table.score td{border:1px solid var(--line);padding:5px 6px;text-align:center}
+table.score th.ent{text-align:left;font-family:Calibri,Arial,sans-serif;font-weight:700;color:var(--ink);white-space:nowrap}
+table.score thead th{font-family:Cambria,Georgia,serif;color:var(--navy);font-size:.85rem;vertical-align:bottom}
+table.score button{background:none;border:none;cursor:pointer;font-size:1.1rem;color:var(--copper-ink);padding:2px 8px;font-weight:700}
+table.score button[aria-pressed=true]{background:var(--navy);color:#fff;border-radius:4px}
+#flagdetail{background:var(--panel);border-radius:6px;padding:10px 14px;margin-top:10px;min-height:3em}
+/* questions */
+ol.qs{columns:2 380px;column-gap:28px;padding-left:1.6em}
+ol.qs li{break-inside:avoid;margin:0 0 8px}
+.prose{max-width:78ch}
+.lens{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.lens .box{background:var(--panel);border-radius:6px;padding:12px 16px}
+footer{padding:22px 0 40px;font-size:.9rem;color:var(--muted)}
+@media (max-width:1499px){.netgrid{grid-template-columns:1fr}.panel{position:fixed;right:16px;bottom:16px;top:auto;width:min(400px,calc(100vw - 32px));max-height:60vh;box-shadow:0 8px 28px rgba(20,33,61,.28);z-index:15;display:none;background:#fff}.panel.open{display:block}.panel .close{display:inline-block}.panelhint{display:block}}
+.panelhint{display:none}
+.mobilehint{display:none;margin:0 0 4px}
+@media (max-width:900px){.mobilehint{display:block}}
+@media (max-width:620px){nav.toc ul{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:8px 12px}body{font-size:16px}.two{grid-template-columns:1fr}.case dl{grid-template-columns:1fr}.case dt{margin-top:4px}.controls input[type=search],.controls select{min-width:0;width:100%}.controls>*{flex:1 1 100%}}
+@media (forced-colors:active){#net .edge{stroke:CanvasText}#net .edge.t-reported{stroke-dasharray:5 4}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <div class="banner"><span class="pill">Last updated: 30 Nov 2026</span><span class="pill">v2</span><span class="pill">Designing Systems for Adversarial Environments</span></div>
+    <h1>Preferred Partner</h1>
+    <p class="sub">AI-chip export controls run on a reputation system: partner tiers, end-user certification and trusted lists. This site maps the 2025–26 Nvidia chip-diversion saga to show where that reputation layer became the attack surface.</p>
+    <details class="changes">
+      <summary>What changed in v2</summary>
+      <ul>
+        <li><strong>Corrections:</strong> BIS's "Pt Megaspeed International" is identified as the <em>Malaysian</em> Megaspeed International Sdn Bhd, not the Indonesian PT; the Huang resignation and reinstatement dates are corrected; the Affiliates rule is shown as suspended to 10 Jan 2027; case statuses are updated (<a href="#corrections">full list</a>).</li>
+        <li><strong>Network:</strong> grows to 64 nodes in six clusters, with a fifth evidence type for corporate filings, search, a cluster filter, sources on every node and edge, and a simplified default view.</li>
+        <li><strong>New sections:</strong> a threaded timeline, DOJ case cards, a data section with four charts, eight findings cards, an updated proxy scorecard, dates to watch and open questions.</li>
+      </ul>
+    </details>
+  </div>
+</header>
+<nav class="toc" aria-label="Sections"><ul>
+  <li><a href="#argument">Argument</a></li><li><a href="#network">Network</a></li><li><a href="#findings">Findings</a></li>
+  <li><a href="#data">Data</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#cases">Cases</a></li>
+  <li><a href="#scorecard">Scorecard</a></li><li><a href="#lens">Adversarial lens</a></li><li><a href="#questions">Open questions</a></li><li><a href="#method">Method</a></li>
+</ul></nav>
+
+<main id="main">
+<section id="argument"><div class="wrap">
+  <h2>The argument</h2>
+  <div class="disclaimer"><strong>Being on this map is not an accusation.</strong> Entity List placement is a BIS "significant risk" finding, not a criminal finding. Only guilty pleas and sentences are convictions. None of the Megaspeed-group companies has been charged. Megaspeed, Alibaba, Gigabyte, Supermicro and Aperia all deny wrongdoing. Allegations are labelled as allegations throughout.</div>
+  <div class="argument prose">
+    <p>The most solid layer of this story is not the espionage allegation or the Shanghai hardware. It is the <strong>ordinary corporate plumbing</strong>:</p>
+    <ul>
+      <li>a weeks-old holding company took all of Megaspeed's shares within a month;</li>
+      <li>an Alibaba unit holds a charge over a listed subsidiary's equipment;</li>
+      <li>nominee secretaries and addresses are shared across three Malaysian companies;</li>
+      <li>one Inspur-descended supplier fills most of the inbound manifests.</li>
+    </ul>
+    <p>All of that comes from registries and customs data. The diversion itself, meaning hardware leaving Megaspeed's control and reaching China, is still visible only in <strong>press reporting and lender filings</strong>, and Bloomberg itself declines to tie it to Megaspeed. The map shows that gap honestly: solid lines up to Malaysia, dashed "reported" lines beyond it.</p>
+    <p>Enforcement has acted on the <strong>routing layer</strong>: Malaysia's July 2025 permit rule, the 19 Nov 2026 five-country licence rule and an Entity List action aimed at Southeast Asian hosting companies. It has not acted on the <strong>ownership layer</strong>. The Affiliates (50%) rule is suspended until 10 Jan 2027, and Aivres, with Inspur's reported ~33% stake, sits below its line anyway.</p>
+  </div>
+  <h3 style="margin-top:18px">Dates to watch</h3>
+  <ul class="watch">
+    <li><span class="d">1–3 Dec 2026</span>Huang's House transcribed interview (1 Dec), the general counsel's interview (2 Dec), and the Senate Banking hearing (3 Dec). <span class="muted small">Scheduled.</span></li>
+    <li><span class="d">23 Dec 2026</span>The Entity List in-transit window closes for the seven Megaspeed-linked entities.</li>
+    <li><span class="d">10 Jan 2027</span>The Affiliates-rule suspension expires unless it is extended again.</li>
+    <li><span class="d">Spring–autumn 2027</span>Liaw trial 29 Mar · Hsu sentencing 26 May · Sun sentencing 8 Sep · Lui trial 5 Oct. <a href="#cases">Case cards</a></li>
+  </ul>
+</div></section>
+
+<section id="network"><div class="wrap">
+  <h2>The network</h2>
+  <p class="lede">Every line carries an evidence type. Select a node, or tab to it and press Enter, to see its identifiers, status, notes, sources and Sayari link. The default view shows the key nodes; use <em>Show all nodes</em> for the full graph.</p>
+  <div class="controls" role="group" aria-label="Map controls">
+    <div><label for="search" class="small muted" style="display:block">Find a node</label>
+      <input id="search" type="search" list="nodelist" placeholder="e.g. Speedmatrix" autocomplete="off"><datalist id="nodelist"></datalist></div>
+    <div><label for="cluster" class="small muted" style="display:block">Cluster</label><select id="cluster"><option value="all">All clusters</option></select></div>
+    <fieldset id="evfilter"><legend>Evidence shown</legend></fieldset>
+    <button class="btn" id="viewall" aria-pressed="false" type="button">Show all nodes</button>
+    <button class="btn" id="clearsel" type="button">Clear selection</button>
+  </div>
+  <div class="legend" id="legend" aria-label="Legend"></div>
+  <p class="gapnote"><strong>The evidence gap.</strong> Ownership inside the Megaspeed group and shipments <em>into Malaysia</em> are registry- or customs-grade (solid lines). <strong>Every link into mainland China is press-reported only</strong> (dashed). No record found shows goods moving from a Megaspeed entity to a Chinese end user.</p>
+  <p class="small muted panelhint">Selecting a node opens its details in a panel at the bottom right; press Esc or Close to dismiss it. A red ring marks BIS Entity List entries; tick <em>BIS Entity List</em> under Evidence, or select the BIS node, to draw the list edges.</p>
+  <div class="netgrid">
+    <p class="small muted mobilehint">On a small screen, drag the map sideways to pan, or use <em>Find a node</em>.</p>
+    <div class="mapbox" id="mapbox"><svg id="net" viewBox="0 0 1400 960" role="img" aria-labelledby="netTitle netDesc">
+      <title id="netTitle">Network map of the Nvidia chip-diversion saga</title>
+      <desc id="netDesc">Nodes are companies, people, a regulator and a data-centre project, grouped in six clusters. Lines are evidence-typed relationships. A keyboard-accessible list of each node's connections appears in the detail panel.</desc>
+      <defs id="defs"></defs>
+      <g id="regions"></g><g id="edges"></g><g id="nodes"></g>
+    </svg></div>
+    <aside class="panel" id="panel" aria-live="polite" tabindex="-1"><h3>Select a node</h3><p class="muted">Click a node or tab to it. The panel shows identifiers, status (listed / charged / not charged / denies), notes, sources and its connections.</p><p class="small muted">A red ring marks BIS Entity List entries. The list edges themselves are hidden by default to keep the map readable: tick <em>BIS Entity List</em> under Evidence, or select the BIS node, to draw them.</p></aside>
+  </div>
+  <p class="small muted" id="footnote-pt"><sup>1</sup> The 23 Nov 2026 rule lists "Pt Megaspeed International" under <strong>Malaysia</strong> at the Johor and Klang addresses of Megaspeed International Sdn Bhd (MY reg. 202401026595), and Sayari carries that name as the Malaysian company's alias. The "PT" prefix looks like a BIS naming error. That is our inference; BIS has not said so. The Indonesian PT Megaspeed International Indonesia is <strong>not</strong> listed.</p>
+</div></section>
+
+<section id="findings"><div class="wrap">
+  <h2>Findings</h2>
+  <p class="lede prose">Each card pairs a registry or trade fact with the strongest caveat against reading it as wrongdoing. Tags show the evidence type behind each claim.</p>
+  <div class="cards">
+    <article class="card"><h3>1. BIS listed a Malaysian subsidiary under an Indonesian-style name</h3>
+      <p>The rule's "Pt Megaspeed International" sits under Malaysia at the same Johor and Klang addresses as Megaspeed International Sdn Bhd and Speedmatrix. Sayari carries "Pt Megaspeed International" as an alias of the Malaysian company. The real Indonesian PT, 99% Megaspeed-owned and trading with Giga Computing, is not listed.</p>
+      <p><span class="tag list">LIST</span> <span class="tag registry">REGISTRY</span></p>
+      <p class="caveat"><strong>Caveat:</strong> the identification is our inference. BIS has published no per-entity reasoning.</p>
+      <p class="src">Sources: <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm">govinfo FR 2026-23999</a> · <a href="https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg">Sayari (MY)</a> · <a href="https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA">Sayari (ID)</a></p></article>
+    <article class="card"><h3>2. An Alibaba unit holds a charge over the listed subsidiary's assets</h3>
+      <p>On 18 Jun 2024, four months after Speedmatrix was incorporated, it granted Apex a security interest over specified IT and network equipment and IP. The charge was still undischarged in November 2026. Reuters reports Apex prepaid about US$4.2bn to Megaspeed and others for compute capacity, and Speedmatrix reported ~RM8.8bn of assets at the end of its first financial period.</p>
+      <p><span class="tag registry">REGISTRY</span> <span class="muted small">(SSM, via press)</span> <span class="tag reported">REPORTED</span> <span class="tag list">LIST</span></p>
+      <p class="caveat"><strong>Caveat:</strong> Reuters' source says such prepayments are common. Alibaba calls the listing "erroneous" and says Apex never diverted chips. The Alibaba-financing claim was first pushed by Culper Research, which is short Nvidia.</p>
+      <p class="src">Sources: <a href="https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny">Business Times</a> · <a href="https://www.the-independent.com/asia/china/profile-megaspeed-ai-nvidia-scandal-b3091114.html">Independent/Reuters</a></p></article>
+    <article class="card"><h3>3. Three OEMs' hardware turned up at one Huang-linked Shanghai site</h3>
+      <p>Lender filings put 22 Dell H800 servers (bought by Aperia), 52 Supermicro and 119 Gigabyte servers, and later a Gigabyte GB300 NVL72 rack and a GB200 server, at the Yangtze River Delta Project. Registry data ties the pledging companies to Huang Le's family: Huang Yu was Shuoyao's chairman, and Huang Le appears historically as the Longteng group's 99% chairman.</p>
+      <p><span class="tag reported">REPORTED</span> <span class="tag registry">REGISTRY</span></p>
+      <p class="caveat"><strong>Caveat:</strong> Bloomberg says Huang Le's personal involvement is not established and that it has no evidence Megaspeed diverted hardware there. Supermicro denies any link. Gigabyte says its rack was a licensed sample sent to Malaysia.</p>
+      <p class="src">Sources: <a href="https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html">Post Guam/Bloomberg</a> · <a href="https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen">TrendForce</a> · <a href="https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html">RFI</a></p></article>
+    <article class="card"><h3>4. Ownership changed hands in under 30 days, and the new address was an interior-design firm</h3>
+      <p>C4ADS found that all 10M Megaspeed shares moved from Huang Le to Swiftdata, then only weeks old, for US$10M. Tan Yong Pong was installed as director the same day, and C4ADS assesses that Huang "may have retained practical control" as of late 2025. In 2026, Swiftdata's registered address was occupied by an unrelated firm.</p>
+      <p><span class="tag registry">REGISTRY</span> <span class="tag reported">REPORTED</span></p>
+      <p class="caveat"><strong>Caveat:</strong> Megaspeed says Huang left on 30 Aug 2025 and that the reporting is "not supported by verifiable evidence." Tan says the company has cooperated with BIS inspections.</p>
+      <p class="src">Sources: <a href="https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf">C4ADS</a> · <a href="https://www.businesstimes.com.sg/companies-markets/swiftdata-owner-nvidia-linked-megaspeed-lists-address-occupied-interior-design-firm">Business Times/ST</a> · <a href="https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025">Kathmandu Post/Reuters</a></p></article>
+    <article class="card"><h3>5. China recorded six times what Malaysia declared, and the gap closed when Malaysia required permits</h3>
+      <p>From April 2024 to June 2025, China logged $3.75B of Malaysian-origin servers at ~$106k each. Malaysia declared ~$0.6B at ~$17k each, for nearly the same number of machines. The flow collapsed within about two months of MITI's July 2025 permit rule. <a href="#chart-epoch">See the chart.</a></p>
+      <p><span class="tag trade">TRADE</span> <span class="muted small">(national statistics)</span></p>
+      <p class="caveat"><strong>Caveat:</strong> Epoch tested and rejected routing, reclassification and demand explanations, but says the data is consistent with smuggling, not proof of it. The data names no companies, so it is not linked to Megaspeed here.</p>
+      <p class="src">Source: <a href="https://epoch.ai/data-insights/malaysia-china-chip-smuggling">Epoch AI</a></p></article>
+    <article class="card"><h3>6. A one-third Inspur affiliate is the listed group's biggest supplier</h3>
+      <p>Aivres, formerly Inspur Systems, accounts for about 1,422 of Speedmatrix's ~2,033 inbound records, including NVL72 NVLink switch trays in December 2025. The NYT counted at least $5.6B of Aivres exports to Southeast Asia. Inspur's reported ~33% stake sits below the Affiliates rule's 50% line, and that rule is suspended until 10 Jan 2027 anyway. <a href="#chart-speedmatrix">See the chart.</a></p>
+      <p><span class="tag trade">TRADE</span> <span class="tag reported">REPORTED</span> <span class="tag list">LIST</span></p>
+      <p class="caveat"><strong>Caveat:</strong> Aivres is an Nvidia "elite" partner. It is not listed and has not been accused of wrongdoing. The shipments are legal exports into Malaysia.</p>
+      <p class="src">Sources: <a href="https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/">CBS/NYT</a> · <a href="https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/">Asia Times</a> · <a href="https://graph.sayari.com/resource/entity/AyIzhROGRdxVhVGRWL0WnQ">Sayari</a></p></article>
+    <article class="card"><h3>7. A "preferred partner" in ten weeks</h3>
+      <p>RiCloud AI Inc. was registered in California on 4 Nov 2025 and became an Nvidia US "preferred partner" within about ten weeks (CBS). It then signed a nonbinding ~$120M letter of intent to supply ~300 B300 servers to a Taichung whisky importer listed on NASDAQ (SEC 6-K). Trust was granted to the entity faster than any history could build up behind it.</p>
+      <p><span class="tag registry">REGISTRY</span> <span class="tag filing">FILING</span> <span class="tag reported">REPORTED</span></p>
+      <p class="caveat"><strong>Caveat:</strong> RiCloud AI and AGCC are not accused of anything, and the LOI is nonbinding. Whether RiCloud AI is connected to the HKEX-listed Yuxing's subsidiary RiCloud Corp. is unresolved (Q12).</p>
+      <p class="src">Sources: <a href="https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/">CBS</a> · <a href="https://www.sec.gov/Archives/edgar/data/2060016/000121390026015831/ea0277008-6k_agencia.htm">SEC 6-K</a> · <a href="https://graph.sayari.com/resource/entity/DfQlFWeEXzZxi5FlEDIkRQ">Sayari</a> · <a href="https://www.hkexnews.hk/listedco/listconews/gem/2026/0422/2026042200921.pdf">HKEX</a></p></article>
+    <article class="card"><h3>8. Billing in Singapore is not shipping to Singapore</h3>
+      <p>Singapore's share of Nvidia's billed revenue rose from 8.5% (FY2023) to 18.1% (FY2025, $23.7B). Nvidia says physical shipments to Singapore were under 2% of FY2025 revenue. The billing figure is an invoicing artefact, which makes it a poor proxy for where chips went. <a href="#chart-nvidia">See the chart.</a></p>
+      <p><span class="tag filing">FILING</span></p>
+      <p class="caveat"><strong>Caveat:</strong> Nvidia says over 99% of controlled data-centre compute billed to Singapore in H1 FY26 was for US-based customers. Since Q3 FY2026 it reports revenue by customer headquarters, so the Singapore line no longer exists.</p>
+      <p class="src">Sources: <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm">FY2025 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm">10-Q Jul 2025</a></p></article>
+  </div>
+</div></section>
+
+<section id="data"><div class="wrap">
+  <h2>What the numbers show (and don't)</h2>
+  <p class="lede prose">Four datasets, each with its caveat attached. None of them names a diverter. Two are easy to misread: Nvidia's Singapore figure is a billing location, and the Speedmatrix records show goods arriving in Malaysia, not leaving for China.</p>
+  <div class="charts">
+    <figure class="chart" id="chart-epoch"><h3 id="epoch-title"></h3>
+      <div class="tiles" id="epoch-tiles"></div>
+      <div class="clegend"><span><span class="sw" style="background:var(--copper)"></span>Quarterly value recorded by China (USD)</span><span><span class="sw" style="background:var(--e-registry)"></span>Average value per unit (USD, log scale)</span><span><span class="sw" style="background:#f3e3d2"></span>Apr 2024–Jun 2025 window</span></div>
+      <div class="plot" id="epoch-plot"></div>
+      <p class="small muted" style="margin:4px 0 0">Dashed lines: (1) Oct 2023, BIS extends controls to A800/H800; (2) 14 Jul 2025, Malaysia's MITI requires a permit for US-origin AI chips.</p>
+      <p class="src" id="epoch-src"></p><p class="cav" id="epoch-cav"></p>
+      <details><summary>Table view</summary><div class="tablewrap" id="epoch-table"></div></details></figure>
+    <figure class="chart" id="chart-nvidia"><h3 id="nv-title"></h3>
+      <div class="clegend"><span><span class="sw" style="background:var(--copper)"></span>Singapore share of billed revenue</span><span><span class="sw" style="background:var(--e-registry)"></span>Shipments to Singapore (Nvidia's disclosure: under 2%)</span></div>
+      <div class="plot" id="nv-plot"></div>
+      <p class="src" id="nv-src"></p><p class="cav" id="nv-cav"></p>
+      <details><summary>Table view</summary><div class="tablewrap" id="nv-table"></div></details></figure>
+    <figure class="chart" id="chart-speedmatrix"><h3 id="sm-title"></h3>
+      <div class="clegend"><span><span class="sw" style="background:var(--copper)"></span>Shipment records to Speedmatrix</span><span><span class="sw" style="background:#dcb08a"></span>Second Aivres name variant</span></div>
+      <div class="plot" id="sm-plot"></div>
+      <p class="src" id="sm-src"></p><p class="cav" id="sm-cav"></p>
+      <details><summary>Table view</summary><div class="tablewrap" id="sm-table"></div></details></figure>
+    <figure class="chart" id="chart-bis"><h3 id="bis-title"></h3>
+      <div class="two">
+        <div><h4 style="margin:.2em 0">Capacity: funded positions</h4><div class="clegend"><span><span class="sw" style="background:var(--e-registry)"></span>Funded / staffed</span><span><span class="sw" style="background:#fff;border:2px dashed var(--e-registry)"></span>Requested (FY2026)</span></div><div class="plot" id="bis-plot1"></div><p class="small muted" id="bis-note1"></p></div>
+        <div><h4 style="margin:.2em 0">Scale: estimated smuggled chips (H100-equivalents)</h4><div class="clegend"><span><span class="sw" style="background:var(--copper)"></span>Epoch AI estimate (line = range)</span></div><div class="plot" id="bis-plot2"></div></div>
+      </div>
+      <p class="src" id="bis-src"></p><p class="cav" id="bis-cav"></p>
+      <details><summary>Table view</summary><div class="tablewrap" id="bis-table"></div></details></figure>
+  </div>
+</div></section>
+
+<section id="timeline"><div class="wrap">
+  <h2>Timeline</h2>
+  <p class="lede prose" id="tl-note"></p>
+  <div class="controls" role="group" aria-label="Timeline filters" id="tl-controls"></div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section id="cases"><div class="wrap">
+  <h2>Cases</h2>
+  <p class="lede prose" id="cases-note"></p>
+  <div class="cards" id="case-cards"></div>
+  <h3 style="margin-top:20px">Smaller US cases</h3>
+  <div class="tablewrap"><table class="compact" id="case-compact"><thead><tr><th>Case</th><th>Court</th><th>Status (30 Nov 2026)</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+  <h3 style="margin-top:20px">Outside the US</h3>
+  <div class="tablewrap"><table class="compact" id="case-nonus"><thead><tr><th>Case</th><th>Where</th><th>Status (30 Nov 2026)</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section id="scorecard"><div class="wrap">
+  <h2>Proxy scorecard</h2>
+  <p class="lede prose">If export controls are a reputation system, what signals could a gatekeeper (a chip vendor, a cloud-partner programme, a licensing officer) check before extending trust? Each mark below is a documented fact. Select a mark to see the fact and its source. Two indicators are new in v2: <strong>supplier concentration</strong> and <strong>shared officers or addresses</strong> with other listed entities.</p>
+  <div class="tablewrap"><table class="score" id="score"></table></div>
+  <div id="flagdetail" aria-live="polite"><span class="muted">Select a mark to see the documented fact behind it.</span></div>
+  <p class="small muted" id="score-cav"></p>
+</div></section>
+
+<section id="lens"><div class="wrap">
+  <h2>Adversarial lens</h2>
+  <div class="prose">
+    <p>Export controls on AI chips can't inspect every server. Instead they delegate trust: to chip vendors' partner tiers, to end-user certificates, and to lists of entities that are trusted or banned. That is a reputation system. In an adversarial environment, the cheapest attack on a reputation system is often not to break the rule but to <strong>acquire or launder the reputation</strong>.</p>
+  </div>
+  <div class="lens">
+    <div class="box"><h3>Ronin: a small trusted set</h3>
+      <p>The Ronin bridge was secured by nine validators; any five could approve a withdrawal. In March 2022 attackers obtained five validator keys and withdrew roughly $620M. No smart-contract bug was involved. The protocol worked exactly as designed, for whoever held the keys. US Treasury attributes the heist to the Lazarus Group. Ronin's response was to widen the trusted set.</p>
+      <p class="small">Parallel: a Cloud Partner badge or a "preferred partner" listing works like a validator key. Megaspeed became a Cloud Partner months after its rebrand, and RiCloud AI became a preferred partner within ten weeks of incorporation. Once an entity holds the credential, the system treats its orders as legitimate.</p>
+      <p class="small muted">Sources: <a href="https://home.treasury.gov/news/press-releases/jy1702">US Treasury</a> · <a href="https://roninblockchain.substack.com/p/securing-ronin">Ronin Network</a> · <a href="https://walletwitness.com/blog/ronin-bridge-hack-forensic-walkthrough">forensic walkthrough</a></p></div>
+    <div class="box"><h3>Ethereum: reputation with collateral</h3>
+      <p>Ethereum's proof-of-stake makes validators post stake that can be destroyed ("slashed") for provable misbehaviour, and the penalty grows when many validators misbehave together. That makes a coordinated attack expensive. Trust is backed by something the trusted party loses.</p>
+      <p class="small">Parallel and limit: export-control trust has no equivalent stake. Losing a listing costs little when new entities and names are cheap. The analogy also has a limit: slashing works because misbehaviour is provable on-chain, while diversion is observed only indirectly, through mirror-trade gaps, lender filings and press reporting.</p>
+      <p class="small muted">Source: <a href="https://ethereum.org/developers/docs/consensus-mechanisms/pos">ethereum.org: proof-of-stake</a></p></div>
+  </div>
+  <div class="prose" style="margin-top:14px">
+    <h3>What the v2 records add</h3>
+    <p>Two of the new facts fit the course readings directly. First, the collateral points the wrong way. Speedmatrix's equipment is pledged <em>to Apex</em>, an Alibaba procurement unit, under a June 2024 charge that is still undischarged. The party with a stake in the hardware is the financier on the far side of the control, not the gatekeeper. Second, MSFusion shows <strong>identity churn</strong>. Within about two years it passed from Speedmatrix to Megaspeed SG to WFCT Cayman Holdings, whose owners are unknown. A list that targets names and registration numbers is easy to sidestep when ownership can be moved this quickly. That is the Sybil problem in corporate form. In fairness to the system, none of this is proven wrongdoing, and each mechanism (a security interest, a share transfer, a Cayman holder) is routine in legitimate business. That is exactly why reputation signals built on them are hard to read.</p>
+  </div>
+</div></section>
+
+<section id="questions"><div class="wrap">
+  <h2>Open questions</h2>
+  <p class="lede prose"><strong>These are not findings.</strong> They are claims that are unverified, single-sourced or unresolved, with what would settle each one.</p>
+  <ol class="qs" id="qs"></ol>
+</div></section>
+
+<section id="corrections"><div class="wrap">
+  <h2>Corrections in v2</h2>
+  <div class="tablewrap"><table class="compact">
+    <thead><tr><th>#</th><th>Corrected fact (as of 30 Nov 2026)</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>C1</td><td>BIS's "Pt Megaspeed International" is filed under Malaysia and is identified as <strong>Megaspeed International Sdn Bhd</strong> (our identification; see footnote 1). PT Megaspeed International Indonesia is a 99%-owned subsidiary and is <strong>not listed</strong>.</td><td><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm">govinfo</a></td></tr>
+      <tr><td>C2</td><td>The rule lists exactly <strong>seven</strong> entities: MSFusion, "Pt Megaspeed International", Speedmatrix (MY); Apex, Megaspeed International Pte Ltd, Swiftdata (SG); Megaspeed (Thailand) (TH). FR Doc. 2026-23999, 91 FR 76150, effective 23 Nov and published 25 Nov 2026, with a presumption of denial.</td><td><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm">govinfo</a> · <a href="https://exportprac.com/stories/commerce-adds-alibaba-subsidiary-megaspeed-and-five-others-to-entity-list,15954">Export Practitioner</a></td></tr>
+      <tr><td>C3</td><td>Board investigation opened 8 Nov; outside counsel retained 10 Nov; Huang's resignation <strong>accepted 11 Nov, announced 12 Nov</strong>; reinstatement <strong>voted 22 Nov, announced 23 Nov</strong>.</td><td><a href="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition">NVIDIA</a> · <a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">NVIDIA</a></td></tr>
+      <tr><td>C4</td><td>The Affiliates (50%) rule is <strong>suspended through 10 Jan 2027</strong> (FR 2026-22793); it did not return on 10 Nov 2026. Inspur's ~33% Aivres stake is below its threshold in any case.</td><td><a href="https://www.globaltradeandsanctionslaw.com/bis-extends-suspension-affiliates-rule-january-2027">GT&amp;S Law</a></td></tr>
+      <tr><td>C5</td><td>Hsu/Hao Global pleaded guilty 10 Oct 2025 and have <strong>not been sentenced</strong> (now 26 May 2027). Gong was sentenced to time served; Yuan's case is stalled on a Fifth Circuit appeal. There is no joint trial.</td><td><a href="https://chipsmugglingtracker.org/cases/CS-003">CST CS-003</a></td></tr>
+      <tr><td>C6</td><td>Megaspeed SG was incorporated <strong>28 Sep 2015</strong> as 7Road International Pte Ltd and renamed in March 2023. "Founded 2023" refers to the rebrand.</td><td><a href="https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg">Sayari</a></td></tr>
+      <tr><td>C7</td><td>Huang Le: controlling shareholder from Mar 2023 (C4ADS); managing director for ~8 months to Nov 2023 (Reuters); Megaspeed says she left 30 Aug 2025. Not labelled "CEO" without attribution.</td><td><a href="https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025">Kathmandu Post/Reuters</a></td></tr>
+      <tr><td>C8</td><td>The Shanghai site's pledge filings list Dell, Supermicro and Gigabyte servers. Supermicro denies any connection; all three OEMs are shown, each with its response.</td><td><a href="https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html">RFI</a></td></tr>
+      <tr><td>C9</td><td>DOJ/Commerce Megaspeed statement: shown as 16–18 Nov (DOJ page "Updated November 18, 2026").</td><td><a href="https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation">DOJ</a></td></tr>
+      <tr><td>C10</td><td>Speedmatrix–Aivres records: 1,294 + 128 = 1,422 across two Aivres name variants (the buyer-side pair count is 1,424).</td><td><a href="https://graph.sayari.com/resource/entity/AyIzhROGRdxVhVGRWL0WnQ">Sayari</a></td></tr>
+    </tbody></table></div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>Method &amp; sources</h2>
+  <div class="prose">
+    <p>Entities and relationships come from <strong>Sayari</strong> (company registers and customs records), checked against official documents and press reporting found with <strong>Tavily</strong>. Each edge carries one of five evidence types:</p>
+    <ul>
+      <li><span class="tag list">LIST</span> BIS Entity List / Federal Register.</li>
+      <li><span class="tag registry">REGISTRY</span> Company registers (ACRA, SSM, ASIC, China SAIC) as served by Sayari.</li>
+      <li><span class="tag filing">FILING</span> Official corporate disclosures (HKEX, SEC, Bursa). New in v2, split out from registry.</li>
+      <li><span class="tag trade">TRADE</span> Customs records in Sayari (Jan 2025–Feb 2026, mostly Malaysian imports).</li>
+      <li><span class="tag reported">REPORTED</span> Press, NGO or government statements, including charging documents.</li>
+    </ul>
+    <p>Court statuses come from chipsmugglingtracker.org, which reads the dockets. They were not checked against PACER. People are named only as they appear in public records, charging documents or mainstream reporting, and only in their corporate or legal role.</p>
+    <p>The full research pass behind v2, with every table and caveat, is archived in the repository: <a href="https://github.com/indiaclarke03-ops/Nvidia-Research/blob/main/docs/research/nvidia-saga-research-2026-11-30.md">docs/research/nvidia-saga-research-2026-11-30.md</a>.</p>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Preferred Partner v2 · India Clarke · Ethical Tech CoLab, NYU · Data as of 30 Nov 2026. Sayari links open the entity in Sayari Graph (login required).</div></footer>
+<div id="tip" role="tooltip"></div>
+
+<script>
+/*__DATA__*/
+/*POS-START*/const POS = {"nvidia":[284,174],"supermicro":[116,375],"dell":[195,167],"gigabyte":[176,267],"giga_computing":[274,108],"aivres":[246,307],"inspur":[138,201],"kaytus":[208,554],"xiamen_yuanchou":[284,711],"h3c":[318,653],"vfo_intl":[160,496],"aolani":[286,496],"yuxing":[146,764],"cong_yu":[234,762],"li_qiang":[96,808],"ricloud_corp":[104,713],"ricloud_ai":[260,600],"agcc":[192,813],"bis_el":[430,449],"megaspeed_sg":[617,194],"speedmatrix":[431,203],"megaspeed_my":[532,505],"pt_megaspeed_id":[439,127],"msfusion":[487,264],"swiftdata":[563,315],"apex":[636,340],"cloud_intel_cayman":[457,525],"alibaba":[715,410],"megaspeed_th":[594,129],"megaspeed_au":[760,317],"wfct_cayman":[434,373],"7road_hk":[849,282],"tan_yong_pong":[690,290],"huang_le":[831,148],"kang_kai":[617,469],"el_regina":[604,552],"monster_inv":[702,121],"crescendo":[498,391],"yrd_project":[1059,202],"shuoyao":[1156,359],"kezhan":[1181,263],"nexpower_jp":[1008,156],"beihai_ruibo":[1123,180],"xinla":[1253,234],"longteng_group":[1256,390],"longjie_yaoteng":[1092,429],"century_longteng":[1230,478],"century_huatong":[1265,534],"huang_yu":[1232,327],"kang_wei":[1006,331],"hexi_inv":[1004,409],"sh_innov_bank":[1154,495],"aperia_cloud":[998,703],"aperia_ii":[1101,736],"aperia_intl":[1221,823],"superphi":[1283,800],"nj_global":[1247,884],"shi_bingzhe":[1310,862],"hao_global":[580,781],"janford":[490,875],"earthmade":[573,847],"company_1":[426,758],"alx":[507,744],"prc_end":[503,810]};/*POS-END*/
+</script>
+<script>
+(function(){
+'use strict';
+const $ = (s, r=document) => r.querySelector(s);
+const NS = 'http://www.w3.org/2000/svg';
+function h(tag, attrs={}, ...kids){ const e=document.createElement(tag); for(const [k,v] of Object.entries(attrs)){ if(v==null||v===false) continue; if(k==='text') e.textContent=v; else if(k==='html') e.innerHTML=v; else if(k.startsWith('on')) e.addEventListener(k.slice(2),v); else e.setAttribute(k,v===true?'':v);} for(const c of kids){ if(c!=null) e.append(c);} return e; }
+function s(tag, attrs={}, ...kids){ const e=document.createElementNS(NS,tag); for(const [k,v] of Object.entries(attrs)){ if(v==null) continue; if(k==='text') e.textContent=v; else e.setAttribute(k,v);} for(const c of kids){ if(c!=null) e.append(c);} return e; }
+const HOSTS = {'graph.sayari.com':'Sayari','www.govinfo.gov':'govinfo (FR)','www.federalregister.gov':'Federal Register','www.justice.gov':'DOJ','www.businesstimes.com.sg':'Business Times','www.the-independent.com':'Independent/Reuters','www.postguam.com':'Post Guam/Bloomberg','www.bannedbook.org':'RFI (via bannedbook)','www.communicationstoday.co.in':'Communications Today','en.sedaily.com':'Seoul Economic Daily','app.dealroom.co':'Dealroom/Bloomberg','www.trendforce.com':'TrendForce','www.reuters.com':'Reuters','www.malaymail.com':'Malay Mail','news.theonlinecitizen.com':'The Online Citizen','www.asiaone.com':'AsiaOne','www.cbsnews.com':'CBS/NYT','www.sec.gov':'SEC','www.hkexnews.hk':'HKEX','gpusmith.com':'GPUSmith','asiatimes.com':'Asia Times','live.euronext.com':'Euronext/Reuters','kathmandupost.com':'Kathmandu Post/Reuters','c4ads.org':'C4ADS','global.hk01.com':'HK01','www.edgeprop.my':'EdgeProp','theedgemalaysia.com':'The Edge','themalaysiacorporate.com':'Malaysia Corporate','www.mingtiandi.com':'Mingtiandi','www.koreatimes.co.kr':'Korea Times/AFP','exportprac.com':'Export Practitioner','marketplace.nvidia.com':'Nvidia marketplace','nvidianews.nvidia.com':'NVIDIA','chipsmugglingtracker.org':'Chip Smuggling Tracker','epoch.ai':'Epoch AI','www.miti.gov.my':'MITI','www.gao.gov':'GAO','www.commerce.gov':'Commerce','www.globaltradeandsanctionslaw.com':'GT&S Law','www.dechert.com':'Dechert','www.botminds.ai':'Botminds','www.realnwtimes.com':'New World Times','www.yahoo.com':'Yahoo','www.zerohedge.com':'ZeroHedge','www.thefrontier.dev':'The Frontier','quantral.com':'Quantral','applescoop.org':'Applescoop','upstox.com':'Upstox/FT','howpremium.com':'howpremium','www.aichatdaily.com':'AI Chat Daily','www.financial-news.co.uk':'Financial News'};
+function srcLabel(u){ try{ const x=new URL(u); let l=HOSTS[x.hostname]||x.hostname.replace(/^www\./,''); if(x.hostname==='graph.sayari.com') l+=' '+x.pathname.split('/').pop().slice(0,6)+'…'; if(x.hostname==='chipsmugglingtracker.org'&&x.pathname.includes('CS-')) l='CST '+x.pathname.split('/').pop(); if(x.hostname==='www.sec.gov'){ const f=x.pathname.split('/').pop(); const mm=f.match(/nvda-(\d{4})(\d{2})/); if(mm) l='SEC Nvidia filing ('+['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+mm[2]]+' '+mm[1]+')'; else if(/q3fy27/.test(f)) l='SEC Nvidia Q3 FY27 release'; else if(/agencia/.test(f)) l='SEC 6-K (AGCC)'; } return l;}catch(e){return u;} }
+function srcLinks(list){ const f=document.createDocumentFragment(); (list||[]).forEach((u,i)=>{ if(i) f.append(' · '); f.append(h('a',{href:u,rel:'noopener',target:'_blank',text:srcLabel(u)})); }); return f; }
+const tip=$('#tip');
+function showTip(html, ev){ tip.innerHTML=html; tip.style.display='block'; const r=tip.getBoundingClientRect(); let x=ev.clientX+14, y=ev.clientY+14; if(x+r.width>innerWidth-8) x=ev.clientX-r.width-14; if(y+r.height>innerHeight-8) y=ev.clientY-r.height-14; tip.style.left=x+'px'; tip.style.top=y+'px'; }
+function hideTip(){ tip.style.display='none'; }
+const esc = t => String(t).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ================= NETWORK ================= */
+const E_TYPES = [['registry','Registry'],['filing','Filing'],['trade','Trade'],['reported','Reported'],['list','BIS Entity List']];
+const ECOL = {registry:'#3a62b0',filing:'#1f9a8f',trade:'#b87333',list:'#c0392b',reported:'#6b6f78'};
+const GCOL = {listed:'#14213d',subsidiary:'#5a6f94',parent:'#7a5a33',shell:'#9a9aa2',intermediary:'#a88a5c',person:'#ffffff',enduse:'#8f3a2e',partner:'#2f7a6a',oem:'#b87333',regulator:'#c0392b',front:'#5e3f78'};
+const GLABEL = {listed:'Listed company',subsidiary:'Subsidiary',parent:'Parent / holder',shell:'Shell / holding',intermediary:'Intermediary',person:'Person',enduse:'End use / site',partner:'Partner / customer',oem:'Chipmaker / OEM',regulator:'Regulator',front:'DOJ case front'};
+// Must match tools/layout.mjs
+const REGIONS = {oem:[20,40,340,420],supply:[20,440,340,940],listed:[360,40,920,640],doj:[360,660,920,940],shanghai:[940,40,1380,620],aperia:[940,640,1380,940]};
+function wrapLabel(str,max=16){ const words=str.split(' '); const lines=[]; let cur=''; for(const w of words){ if(cur&&(cur+' '+w).length>max){lines.push(cur);cur=w;} else cur=cur?cur+' '+w:w; } if(cur) lines.push(cur); return lines; }
+
+const NODES = DATA.entities.nodes, EDGES = DATA.entities.edges, CL = DATA.entities.clusters;
+const byId = Object.fromEntries(NODES.map(n=>[n.id,n]));
+const listedBy = {}; EDGES.filter(e=>e.type==='list').forEach(e=>{ (listedBy[e.to]=listedBy[e.to]||[]).push(e); });
+const state = {all:false, cluster:'all', types:new Set(['registry','filing','trade','reported']), sel:null};
+
+const defs=$('#defs');
+Object.entries(ECOL).forEach(([t,c])=>{ defs.append(s('marker',{id:'ar-'+t,viewBox:'0 0 10 10',refX:'9',refY:'5',markerWidth:'7',markerHeight:'7',orient:'auto-start-reverse'}, s('path',{d:'M0,1 L9,5 L0,9 z',fill:c}))); });
+const gR=$('#regions'), gE=$('#edges'), gN=$('#nodes');
+CL.forEach(c=>{ const [x0,y0,x1,y1]=REGIONS[c.id]; gR.append(s('g',{class:'region'}, s('rect',{x:x0,y:y0,width:x1-x0,height:y1-y0,rx:10}), s('text',{x:x0+12,y:y0+22,text:c.label}))); });
+
+const rOf = n => n.key?13:10;
+const edgeEls = EDGES.map((e,i)=>{
+  const a=POS[e.from], b=POS[e.to]; const na=byId[e.from], nb=byId[e.to];
+  const dx=b[0]-a[0], dy=b[1]-a[1], L=Math.hypot(dx,dy)||1;
+  const ra=rOf(na)+2, rb=rOf(nb)+(listedBy[nb.id]?6:3);
+  const el=s('line',{x1:a[0]+dx/L*ra,y1:a[1]+dy/L*ra,x2:b[0]-dx/L*rb,y2:b[1]-dy/L*rb,class:'edge t-'+e.type+(e.former?' former':''),'marker-end':'url(#ar-'+e.type+')'});
+  el.append(s('title',{text:`${na.short} → ${nb.short}: ${e.label} [${e.type}${e.former?', historical':''}]`}));
+  gE.append(el); return el;
+});
+const nodeEls = NODES.map(n=>{
+  const [x,y]=POS[n.id]; const r=rOf(n);
+  const g=s('g',{class:'node'+(n.key?' key':''),transform:`translate(${x},${y})`,tabindex:'0',role:'button','aria-label':`${n.label}${listedBy[n.id]?', on BIS Entity List':''}. Show details.`});
+  if(listedBy[n.id]) g.append(s('circle',{class:'ring',r:r+4}));
+  g.append(s('circle',{class:'dot',r, fill:GCOL[n.group]||'#888', stroke: n.group==='person'?'#14213d':null}));
+  if(n.group==='person') g.lastChild.setAttribute('style','stroke:#14213d;stroke-width:2');
+  const t=s('text',{'text-anchor':'middle',y:r+15});
+  wrapLabel(n.short).forEach((ln,i)=>t.append(s('tspan',{x:0,dy:i?15:0,text:ln})));
+  g.append(t);
+  g.addEventListener('click',()=>select(n.id));
+  g.addEventListener('keydown',ev=>{ if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); select(n.id);} });
+  gN.append(g); return g;
+});
+function nodeVisible(n){ return (state.all||n.key||state.sel===n.id) && (state.cluster==='all'||n.cluster===state.cluster); }
+function edgeVisible(e){
+  const typeOk = state.types.has(e.type) || (e.type==='list' && (state.sel==='bis_el'||state.sel===e.to));
+  return typeOk && nodeVisible(byId[e.from]) && nodeVisible(byId[e.to]);
+}
+function render(){
+  const nb=new Set(); if(state.sel){ nb.add(state.sel); EDGES.forEach(e=>{ if(edgeVisible(e)&&(e.from===state.sel||e.to===state.sel)){ nb.add(e.from); nb.add(e.to);} }); }
+  NODES.forEach((n,i)=>{ const el=nodeEls[i]; const vis=nodeVisible(n)||nb.has(n.id); el.style.display=vis?'':'none'; el.classList.toggle('dim',!!state.sel&&!nb.has(n.id)); el.classList.toggle('sel',state.sel===n.id); el.setAttribute('tabindex',vis?'0':'-1'); });
+  EDGES.forEach((e,i)=>{ const el=edgeEls[i]; const vis=edgeVisible(e); el.style.display=vis?'':'none'; const hl=!!state.sel&&(e.from===state.sel||e.to===state.sel); el.classList.toggle('hl',hl); el.classList.toggle('dim',!!state.sel&&!hl); });
+}
+const STATUS_CLASS = s => /listed/.test(s)&&!/not/.test(s)?'listed':/guilty|sentenced/.test(s)?'guilty':/charged/.test(s)&&!/not/.test(s)?'charged':'';
+let lastNode=null;
+function select(id, focusPanel){
+  state.sel = (state.sel===id && !focusPanel) ? null : id; render();
+  const p=$('#panel'); p.innerHTML='';
+  if(!state.sel){ p.classList.remove('open'); p.append(h('h3',{text:'Select a node'}), h('p',{class:'muted',text:'Click a node or tab to it.'})); if(lastNode&&document.activeElement&&p.contains(document.activeElement)) lastNode.focus(); return; }
+  p.classList.add('open'); lastNode=nodeEls[NODES.indexOf(byId[id])];
+  p.append(h('button',{class:'btn close',type:'button','aria-label':'Close details',text:'Close ✕',onclick:()=>select(state.sel)}));
+  const n=byId[id];
+  p.append(h('h3',{text:n.label}));
+  const meta=[GLABEL[n.group]||n.group, n.country, (CL.find(c=>c.id===n.cluster)||{}).label].filter(Boolean).join(' · ');
+  p.append(h('p',{class:'small muted',text:meta}));
+  const chips=h('div',{class:'chips'});
+  if(listedBy[n.id]) chips.append(h('span',{class:'chip listed',text:'BIS Entity List'}));
+  (n.status||[]).filter(x=>x!=='listed').forEach(x=>chips.append(h('span',{class:'chip '+STATUS_CLASS(x),text:x})));
+  if(chips.childNodes.length) p.append(chips);
+  if(n.identifiers&&n.identifiers.length){ const dl=h('dl'); dl.append(h('dt',{text:'Identifiers'}), h('dd',{text:n.identifiers.join('; ')})); p.append(dl); }
+  if(listedBy[n.id]){ p.append(h('p',{class:'small'}, h('strong',{text:'Listing: '}), listedBy[n.id].map(e=>e.label).join('; '))); }
+  p.append(h('p',{text:n.note}));
+  if(n.id==='megaspeed_my'||n.id==='pt_megaspeed_id') p.append(h('p',{class:'small'}, h('a',{href:'#footnote-pt',text:'See footnote 1 on the "Pt Megaspeed International" name.'})));
+  if(n.sayari&&n.sayari.length){ const sp=h('p',{class:'small'}, h('strong',{text:'Sayari: '})); n.sayari.forEach((sid,i)=>{ if(i) sp.append(' · '); sp.append(h('a',{href:'https://graph.sayari.com/resource/entity/'+sid,target:'_blank',rel:'noopener',text:sid})); }); p.append(sp); }
+  const det=h('details',{open:true}, h('summary',{text:`Sources (${(n.sources||[]).length})`})); const ul=h('ul'); (n.sources||[]).forEach(u=>ul.append(h('li',{}, h('a',{href:u,target:'_blank',rel:'noopener',text:srcLabel(u)})))); det.append(ul); p.append(det);
+  const rel=EDGES.filter(e=>e.from===id||e.to===id);
+  if(rel.length){ p.append(h('h4',{text:`Connections (${rel.length})`,style:'margin:.8em 0 .2em'})); const cu=h('ul');
+    rel.forEach(e=>{ const other=byId[e.from===id?e.to:e.from]; const dir=e.from===id?'→':'←';
+      const li=h('li',{}, h('span',{class:'tag '+e.type,text:e.type.toUpperCase()}),' ',dir,' ', h('button',{class:'linkbtn',type:'button',text:other.short,onclick:()=>{ ensureVisible(other.id); select(other.id,true); }}), ': '+e.label+(e.former?' (historical)':'')+' ', h('span',{class:'small'}, '[', srcLinks(e.sources), ']'));
+      cu.append(li); }); p.append(cu); }
+  if(focusPanel) p.focus({preventScroll:true});
+}
+function ensureVisible(id){ const n=byId[id]; let ch=false; if(!state.all&&!n.key){ state.all=true; $('#viewall').setAttribute('aria-pressed','true'); $('#viewall').textContent='Show key nodes only'; ch=true;} if(state.cluster!=='all'&&n.cluster!==state.cluster){ state.cluster='all'; $('#cluster').value='all'; ch=true;} if(ch) render(); }
+// controls
+const sel=$('#cluster'); CL.forEach(c=>sel.append(h('option',{value:c.id,text:c.label})));
+sel.addEventListener('change',()=>{ state.cluster=sel.value; render(); });
+const ev=$('#evfilter'); E_TYPES.forEach(([t,l])=>{ const id='ev-'+t; const cb=h('input',{type:'checkbox',id, checked: state.types.has(t)}); cb.addEventListener('change',()=>{ cb.checked?state.types.add(t):state.types.delete(t); render(); }); ev.append(h('label',{for:id}, cb, ' ', l)); });
+$('#viewall').addEventListener('click',e=>{ state.all=!state.all; e.currentTarget.setAttribute('aria-pressed',String(state.all)); e.currentTarget.textContent=state.all?'Show key nodes only':'Show all nodes'; render(); });
+$('#clearsel').addEventListener('click',()=>{ if(state.sel) select(state.sel); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&state.sel) select(state.sel); });
+const dl=$('#nodelist'); NODES.forEach(n=>dl.append(h('option',{value:n.label})));
+function doSearch(q){ q=q.trim().toLowerCase(); nodeEls.forEach(g=>g.classList.remove('match')); if(!q) return; const n=NODES.find(n=>n.label.toLowerCase()===q)||NODES.find(n=>(n.label+' '+n.short+' '+n.id).toLowerCase().includes(q)); if(!n) return; ensureVisible(n.id); nodeEls[NODES.indexOf(n)].classList.add('match'); select(n.id,true); const [x,y]=POS[n.id]; const box=$('#mapbox'); const svg=$('#net'); const k=svg.getBoundingClientRect().width/1400; box.scrollTo({left:x*k-box.clientWidth/2, top:y*k-box.clientHeight/2}); }
+$('#search').addEventListener('change',e=>doSearch(e.target.value));
+$('#search').addEventListener('keydown',e=>{ if(e.key==='Enter') doSearch(e.target.value); });
+// legend
+const lg=$('#legend');
+E_TYPES.forEach(([t,l])=>{ const sv=s('svg',{width:34,height:10}); sv.append(s('line',{x1:2,y1:5,x2:32,y2:5,stroke:ECOL[t],'stroke-width':t==='trade'?2.4:1.8,'stroke-dasharray':t==='reported'?'5 4':null})); lg.append(h('span',{}, sv, ' '+l+(t==='reported'?' (dashed)':''))); });
+{ const sv=s('svg',{width:34,height:10}); sv.append(s('line',{x1:2,y1:5,x2:32,y2:5,stroke:'#3a62b0','stroke-width':1.8,opacity:.38})); lg.append(h('span',{}, sv,' Faded = historical')); }
+{ const sv=s('svg',{width:20,height:20}); sv.append(s('circle',{cx:10,cy:10,r:5,fill:'#14213d'}), s('circle',{cx:10,cy:10,r:8.5,fill:'none',stroke:'#c0392b','stroke-width':2.4})); lg.append(h('span',{}, sv,' Red ring = BIS Entity List')); }
+const gl=h('span',{class:'small muted'}); Object.entries(GLABEL).forEach(([g,l])=>{ gl.append(h('span',{style:'white-space:nowrap;margin-right:10px'}, h('span',{class:'sw',style:`background:${GCOL[g]};border:1px solid #14213d;border-radius:50%`}), l)); }); lg.append(gl);
+// deep links: #map=all shows every node; #node=<id> selects one
+{ const hs=location.hash; if(/map=all/.test(hs)){ state.all=true; $('#viewall').setAttribute('aria-pressed','true'); $('#viewall').textContent='Show key nodes only'; }
+  render(); const mm=hs.match(/node=([a-z0-9_]+)/); if(mm&&byId[mm[1]]){ ensureVisible(mm[1]); select(mm[1]); } }
+
+/* ================= TIMELINE ================= */
+const TL=DATA.timeline; $('#tl-note').textContent='Merged chronology, Oct 2022 to Oct 2027. '+TL.note+' Filter by thread; milestones are highlighted.';
+const tlState={threads:new Set(Object.keys(TL.threads)), keyOnly:false};
+const tlc=$('#tl-controls');
+Object.entries(TL.threads).forEach(([k,l])=>{ const b=h('button',{class:'btn',type:'button','aria-pressed':'true',text:l}); b.addEventListener('click',()=>{ tlState.threads.has(k)?tlState.threads.delete(k):tlState.threads.add(k); b.setAttribute('aria-pressed',String(tlState.threads.has(k))); drawTL(); }); tlc.append(b); });
+{ const b=h('button',{class:'btn',type:'button','aria-pressed':'false',text:'Milestones only'}); b.addEventListener('click',()=>{ tlState.keyOnly=!tlState.keyOnly; b.setAttribute('aria-pressed',String(tlState.keyOnly)); drawTL(); }); tlc.append(b); }
+const tlCount=h('span',{class:'small muted','aria-live':'polite'}); tlc.append(tlCount);
+function drawTL(){ const ol=$('#tl'); ol.innerHTML=''; let n=0;
+  TL.entries.forEach(r=>{ if(!r.threads.some(t=>tlState.threads.has(t))) return; if(tlState.keyOnly&&!r.key) return; n++;
+    const li=h('li',{class:r.key?'key':''}, h('span',{class:'date',text:r.date}), h('span',{class:'txt',text:r.text}));
+    if(r.scheduled) li.append(h('span',{class:'sched',text:'scheduled'}));
+    li.append(h('span',{class:'ps'+(r.ps==='S'?' sec':''),title:r.ps==='S'?'secondary source':'primary source',text:r.ps==='S'?'secondary':(r.ps==='P'?'primary':'primary / secondary')}));
+    li.append(h('span',{class:'meta'}, r.threads.map(t=>TL.threads[t]).join(' · '),' · ', srcLinks(r.sources)));
+    ol.append(li); }); tlCount.textContent=n+' entries'; }
+drawTL();
+
+/* ================= CASES ================= */
+const CS=DATA.cases; $('#cases-note').textContent='Status as of '+new Date(CS.as_of+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+'. '+CS.note+' A not-guilty plea means the defendant contests the charges; everyone not convicted is presumed innocent.';
+const cc=$('#case-cards');
+CS.main.forEach(c=>{ const dlx=h('dl'); const add=(k,v)=>{ dlx.append(h('dt',{text:k}), typeof v==='string'?h('dd',{text:v}):h('dd',{},v)); };
+  add('Court',c.court); add('Defendants',c.defendants); add('Alleged value',c.value); add('Route',c.route); add('Disguise',c.disguise);
+  const st=h('ul',{style:'margin:0;padding-left:1.1em'}); c.status.forEach(([who,what])=>st.append(h('li',{}, h('strong',{text:who+': '}), what))); add('Status',st);
+  add('Source', h('span',{class:'small'}, srcLinks(c.sources), ' (status per court docket via CST)'));
+  cc.append(h('article',{class:'case'}, h('h3',{text:c.name}), dlx, h('span',{class:'next',text:'Next: '+c.next}))); });
+const ct=$('#case-compact tbody'); CS.compact.forEach(c=>ct.append(h('tr',{}, h('td',{text:c.name}), h('td',{text:c.where}), h('td',{text:c.status}), h('td',{class:'small'}, srcLinks(c.sources)))));
+const cn=$('#case-nonus tbody'); CS.nonus.forEach(c=>ct&&cn.append(h('tr',{}, h('td',{text:c.name}), h('td',{text:c.where}), h('td',{}, c.status, c.people?h('div',{class:'small muted',text:c.people}):null), h('td',{class:'small'}, srcLinks(c.sources)))));
+
+/* ================= SCORECARD ================= */
+const SC=DATA.scorecard; const tbl=$('#score');
+const thead=h('thead'), hr=h('tr',{}, h('th',{scope:'col',class:'ent',text:'Entity'})); SC.flags.forEach(f=>hr.append(h('th',{scope:'col',title:f.desc,text:f.label}))); hr.append(h('th',{scope:'col',text:'Marks'})); thead.append(hr); tbl.append(thead);
+const tb=h('tbody'); let pressed=null;
+SC.entities.forEach(en=>{ const tr=h('tr',{}, h('th',{scope:'row',class:'ent'}, h('button',{class:'linkbtn',type:'button',text:en.name,title:'Show on map',onclick:()=>{ ensureVisible(en.id); select(en.id,true); document.getElementById('network').scrollIntoView(); }}), en.listed?h('span',{class:'chip listed',style:'margin-left:6px',text:'listed'}):null));
+  SC.flags.forEach(f=>{ const hit=en.hits.find(x=>x.flag===f.id); const td=h('td'); if(hit){ const b=h('button',{type:'button','aria-pressed':'false','aria-label':`${en.name}: ${f.label}. Show fact.`,text:'●'});
+      const show=()=>{ if(pressed) pressed.setAttribute('aria-pressed','false'); pressed=b; b.setAttribute('aria-pressed','true'); const d=$('#flagdetail'); d.innerHTML=''; d.append(h('strong',{text:`${en.name} · ${f.label}: `}), hit.fact+' ', h('span',{class:'small'}, '[', srcLinks(hit.sources), ']')); };
+      b.addEventListener('click',show); b.addEventListener('mouseenter',e=>showTip(`<strong>${esc(f.label)}</strong><br>${esc(hit.fact)}`,e)); b.addEventListener('mouseleave',hideTip); td.append(b);} else td.append(h('span',{class:'muted','aria-label':'no documented flag',text:'·'})); tr.append(td); });
+  tr.append(h('td',{text:String(en.hits.length)})); tb.append(tr); });
+tbl.append(tb); $('#score-cav').textContent=SC.caveat;
+
+/* ================= QUESTIONS ================= */
+const qs=$('#qs'); DATA.questions.forEach(q=>qs.append(h('li',{}, h('strong',{text:q.id+'. '}), q.q, h('div',{class:'small muted',text:'Would resolve it: '+q.resolve}))));
+
+/* ================= CHARTS ================= */
+const C_COPPER='#b87333', C_BLUE='#3a62b0', C_TINT='#f3e3d2', C_VAR='#dcb08a';
+function barPath(x,y,w,hgt,r=4,dir='up'){ r=Math.min(r,w/2,Math.abs(hgt)); if(hgt<=0) return ''; if(dir==='up') return `M${x},${y+hgt}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+hgt}Z`; // right
+  return `M${x},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+hgt-r}Q${x+w},${y+hgt} ${x+w-r},${y+hgt}H${x}Z`; }
+const fmtB = v => v>=1e9?('$'+(v/1e9).toFixed(v%1e9===0?0:1)+'B'):('$'+Math.round(v/1e6)+'M');
+const fmtN = v => v.toLocaleString('en-US');
+const fmtK = v => v>=1000?('$'+Math.round(v/1000)+'k'):('$'+v);
+function table(el, head, rows){ const t=h('table',{class:'compact'}); const tr=h('tr'); head.forEach(x=>tr.append(h('th',{scope:'col',text:x}))); t.append(h('thead',{},tr)); const b=h('tbody'); rows.forEach(r=>{ const rr=h('tr'); r.forEach(x=>rr.append(h('td',{text:String(x)}))); b.append(rr); }); t.append(b); el.innerHTML=''; el.append(t); }
+function observe(el, draw){ let last=0; const ro=new ResizeObserver(()=>{ const w=Math.round(el.clientWidth); if(w&&w!==last){ last=w; draw(w);} }); ro.observe(el); }
+
+// --- Epoch
+const EP=DATA.charts.epoch;
+$('#epoch-title').textContent=EP.title; $('#epoch-src').append('Source: ', h('a',{href:EP.source_url,target:'_blank',rel:'noopener',text:EP.source})); $('#epoch-cav').textContent='Caveat: '+EP.caveat;
+{ const t=$('#epoch-tiles'); const m=EP.mirror;
+  t.append(h('div',{class:'tile'}, h('div',{class:'small muted',text:'Leaving Malaysia (declared), '+m.period}), h('div',{class:'big',text:'~$'+(m.malaysia.per_unit/1000)+'k'}), h('div',{class:'small',text:`per machine · ~$${m.malaysia.value_b}B total · ${fmtN(m.malaysia.units)} units`})));
+  t.append(h('div',{class:'tile'}, h('div',{class:'small muted',text:'Arriving in China (recorded), '+m.period}), h('div',{class:'big',text:'~$'+(m.china.per_unit/1000)+'k'}), h('div',{class:'small',text:`per machine · ~$${m.china.value_b}B total · ${fmtN(m.china.units)} units`}))); }
+table($('#epoch-table'),['Quarter','Value (USD)','Units','Avg $/unit','In window'],EP.quarters.map(q=>[q.q,fmtN(q.value),fmtN(q.units),fmtN(q.unit_value),q.window?'yes':'']));
+$('#epoch-table').append(h('p',{class:'small',text:'Average $/unit of Malaysian-origin servers by importer, Apr 2024–Jun 2025: '+EP.importers.map(([c,v])=>c+' $'+fmtN(v)).join(' · ')}));
+observe($('#epoch-plot'), W=>{
+  const el=$('#epoch-plot'); el.innerHTML=''; const Q=EP.quarters; const m={l:52,r:10,t:22,b:26}; const hA=180, hB=120, gap=30; const H=m.t+hA+gap+hB+m.b;
+  const sv=s('svg',{width:W,height:H,viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Two stacked charts by quarter, 2022 to mid-2026: value of Malaysian-origin servers recorded by China, and average value per unit on a log scale. Both jump during Apr 2024–Jun 2025.'});
+  const iw=W-m.l-m.r, bw=iw/Q.length; const xq=i=>m.l+i*bw;
+  const maxV=1.2e9; const yA=v=>m.t+hA-(v/maxV)*hA;
+  const yB0=m.t+hA+gap; const lmin=Math.log10(100), lmax=Math.log10(200000); const yB=v=>yB0+hB-(Math.log10(v)-lmin)/(lmax-lmin)*hB;
+  const wi=Q.findIndex(q=>q.window), wj=Q.length-1-[...Q].reverse().findIndex(q=>q.window);
+  sv.append(s('rect',{x:xq(wi),y:m.t,width:(wj-wi+1)*bw,height:hA+gap+hB,fill:C_TINT}));
+  const narrow=W<620; if(!narrow) sv.append(s('text',{x:xq(wi)+4,y:m.t-6,text:'Apr 2024–Jun 2025 window','font-weight':'700'}));
+  const g=s('g',{class:'grid'}); [0,0.4e9,0.8e9,1.2e9].forEach(v=>{ g.append(s('line',{x1:m.l,x2:W-m.r,y1:yA(v),y2:yA(v)})); sv.append(s('text',{x:m.l-6,y:yA(v)+4,'text-anchor':'end',text:v?fmtB(v):'$0'})); });
+  [100,1000,10000,100000].forEach(v=>{ g.append(s('line',{x1:m.l,x2:W-m.r,y1:yB(v),y2:yB(v)})); sv.append(s('text',{x:m.l-6,y:yB(v)+4,'text-anchor':'end',text:fmtK(v)})); });
+  sv.prepend(g);   sv.append(s('text',{x:m.l,y:m.t+10,text:'Value recorded by China',fill:'#535b6b'}));
+  sv.append(s('text',{x:m.l,y:yB0-6,text:'Average value per unit (log scale)',fill:'#535b6b'}));
+  const gap2=Math.min(6,bw*0.25);
+  Q.forEach((q,i)=>{ sv.append(s('path',{d:barPath(xq(i)+gap2/2+bw*0.1,yA(q.value),bw*0.8-gap2,m.t+hA-yA(q.value)),fill:C_COPPER})); });
+  const pts=Q.map((q,i)=>[xq(i)+bw/2,yB(q.unit_value)]);
+  sv.append(s('path',{d:'M'+pts.map(p=>p.join(',')).join('L'),fill:'none',stroke:C_BLUE,'stroke-width':2}));
+  pts.forEach(p=>sv.append(s('circle',{cx:p[0],cy:p[1],r:3.5,fill:C_BLUE,stroke:'#fff','stroke-width':1.5})));
+  EP.markers.forEach((mk,k)=>{ const i=Q.findIndex(q=>q.q===mk.q); const x=xq(i); sv.append(s('line',{x1:x,x2:x,y1:m.t,y2:yB0+hB,stroke:'#14213d','stroke-dasharray':'3 3','stroke-width':1.2})); const lbl=s('text',{x:x+4,y:m.t+(k?30:44),text:narrow?String(k+1):mk.label,'font-weight':'700',fill:'#14213d'}); if(!narrow&&k===1&&x>W-200){ lbl.setAttribute('text-anchor','end'); lbl.setAttribute('x',x-4);} if(narrow) lbl.setAttribute('y',m.t-6); sv.append(lbl); });
+  const step=W<520?4:(W<760?2:1); Q.forEach((q,i)=>{ if(i%step===0) sv.append(s('text',{x:xq(i)+bw/2,y:H-8,'text-anchor':'middle',text:W<520?q.q.replace('20','’').replace(' Q','Q'):q.q.replace(' ',' '),'font-size':W<760?'10':'11'})); });
+  // peak label
+  const pk=Q.reduce((a,b,i)=>b.value>Q[a].value?i:a,0); sv.append(s('text',{x:xq(pk)+bw/2,y:yA(Q[pk].value)-5,'text-anchor':'middle',text:fmtB(Q[pk].value),'font-weight':'700'}));
+  const cross=s('line',{y1:m.t,y2:yB0+hB,stroke:'#14213d','stroke-width':1,opacity:0}); sv.append(cross);
+  Q.forEach((q,i)=>{ const r=s('rect',{x:xq(i),y:m.t,width:bw,height:hA+gap+hB,fill:'transparent'}); r.addEventListener('mousemove',e=>{ cross.setAttribute('x1',xq(i)+bw/2); cross.setAttribute('x2',xq(i)+bw/2); cross.setAttribute('opacity',.5); showTip(`<strong>${q.q}</strong>${q.window?' (window)':''}<br>Value: ${fmtB(q.value)} (${fmtN(q.value)})<br>Units: ${fmtN(q.units)}<br>Avg per unit: $${fmtN(q.unit_value)}`,e); }); r.addEventListener('mouseleave',()=>{ cross.setAttribute('opacity',0); hideTip(); }); sv.append(r); });
+  el.append(sv);
+});
+
+// --- Nvidia Singapore
+const NV=DATA.charts.nvidia_sg;
+$('#nv-title').textContent=NV.title; $('#nv-src').append('Sources: ', srcLinks(NV.sources)); $('#nv-cav').textContent='Caveat: '+NV.caveat;
+table($('#nv-table'),['Fiscal year','Singapore billed (USD M)','Total revenue (USD M)','Singapore share','Shipments to Singapore'],NV.years.map(y=>[y.fy,fmtN(y.singapore),fmtN(y.total),(100*y.singapore/y.total).toFixed(1)+'%',y.shipments_lt_pct?('< '+y.shipments_lt_pct+'% of total (Nvidia)'):'not disclosed']));
+observe($('#nv-plot'), W=>{
+  const el=$('#nv-plot'); el.innerHTML=''; const m={l:44,r:10,t:22,b:30}; const H=250; const ih=H-m.t-m.b, iw=W-m.l-m.r;
+  const sv=s('svg',{width:W,height:H,viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Singapore share of Nvidia billed revenue: 8.5% FY2023, 11.2% FY2024, 18.1% FY2025; shipments to Singapore under 2% in FY2025.'});
+  const y=v=>m.t+ih-(v/20)*ih; const g=s('g',{class:'grid'}); [0,5,10,15,20].forEach(v=>{ g.append(s('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v)})); sv.append(s('text',{x:m.l-6,y:y(v)+4,'text-anchor':'end',text:v+'%'})); }); sv.prepend(g);
+  const band=iw/NV.years.length; const bw=Math.min(70,band*0.34);
+  NV.years.forEach((yr,i)=>{ const cx=m.l+band*i+band/2; const pct=100*yr.singapore/yr.total; const x0=yr.shipments_lt_pct?cx-bw-1:cx-bw/2;
+    const p=s('path',{d:barPath(x0,y(pct),bw,y(0)-y(pct)),fill:C_COPPER}); p.addEventListener('mousemove',e=>showTip(`<strong>${yr.fy}</strong><br>Billed to Singapore: $${fmtN(yr.singapore)}M<br>${pct.toFixed(1)}% of $${fmtN(yr.total)}M total`,e)); p.addEventListener('mouseleave',hideTip); sv.append(p);
+    sv.append(s('text',{x:x0+bw/2,y:y(pct)-5,'text-anchor':'middle','font-weight':'700',text:pct.toFixed(1)+'%'}));
+    if(yr.shipments_lt_pct){ const x1=cx+1; const v=yr.shipments_lt_pct; const q=s('path',{d:barPath(x1,y(v),bw,y(0)-y(v)),fill:'#fff',stroke:C_BLUE,'stroke-width':2,'stroke-dasharray':'4 3'}); q.addEventListener('mousemove',e=>showTip(`<strong>${yr.fy} shipments</strong><br>Nvidia: shipments to Singapore were less than 2% of FY2025 revenue (under ~$2.6B). Upper bound shown.`,e)); q.addEventListener('mouseleave',hideTip); sv.append(q); sv.append(s('text',{x:x1+bw/2,y:y(v)-5,'text-anchor':'middle','font-weight':'700',text:'< 2% shipped'})); }
+    sv.append(s('text',{x:cx,y:H-10,'text-anchor':'middle',text:yr.fy})); });
+  el.append(sv);
+});
+
+// --- Speedmatrix suppliers
+const SM=DATA.charts.speedmatrix;
+$('#sm-title').textContent=SM.title; $('#sm-src').append('Source: ', h('a',{href:SM.source_url,target:'_blank',rel:'noopener',text:SM.source})); $('#sm-cav').textContent='Caveat: '+SM.caveat;
+table($('#sm-table'),['Supplier','Records','Share of 2,033','Sayari ID'],SM.suppliers.map(sp=>{ const t=sp.parts.reduce((a,p)=>a+p[1],0); return [sp.name+(sp.parts.length>1?' ('+sp.parts.map(p=>fmtN(p[1])).join(' + ')+')':''),fmtN(t),(100*t/SM.total).toFixed(1)+'%',sp.sayari||'—']; }));
+observe($('#sm-plot'), W=>{
+  const el=$('#sm-plot'); el.innerHTML=''; const lw=W<480?118:150; const m={l:lw,r:56,t:6,b:24}; const rowH=24; const H=m.t+SM.suppliers.length*rowH+m.b; const iw=W-m.l-m.r;
+  const sv=s('svg',{width:W,height:H,viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Horizontal bar chart of shipment-record counts to Speedmatrix by supplier. Aivres leads with 1,422 records, then Giga Computing 181, Xiamen Yuanchou 110 and H3C 80.'});
+  const max=1500; const x=v=>m.l+v/max*iw; const g=s('g',{class:'grid'}); [0,500,1000,1500].forEach(v=>{ g.append(s('line',{x1:x(v),x2:x(v),y1:m.t,y2:H-m.b})); sv.append(s('text',{x:x(v),y:H-6,'text-anchor':'middle',text:fmtN(v)})); }); sv.append(g);
+  SM.suppliers.forEach((sp,i)=>{ const yy=m.t+i*rowH+4; const bh=rowH-8; let acc=0; const tot=sp.parts.reduce((a,p)=>a+p[1],0);
+    sv.append(s('text',{x:m.l-8,y:yy+bh/2+4,'text-anchor':'end',text:sp.name}));
+    sp.parts.forEach((pt,k)=>{ const x0=x(acc)+(k?2:0); const wv=Math.max(1,x(acc+pt[1])-x(acc)-(k?2:0)); const last=k===sp.parts.length-1; const d=last?barPath(x0,yy,wv,bh,4,'right'):`M${x0},${yy}h${wv}v${bh}h${-wv}Z`; const p=s('path',{d,fill:k?C_VAR:C_COPPER}); p.addEventListener('mousemove',e=>showTip(`<strong>${esc(pt[0])}</strong><br>${fmtN(pt[1])} records${sp.parts.length>1?`<br>${sp.name} total: ${fmtN(tot)} (${(100*tot/SM.total).toFixed(0)}% of ${fmtN(SM.total)})`:''}`,e)); p.addEventListener('mouseleave',hideTip); sv.append(p); acc+=pt[1]; });
+    sv.append(s('text',{x:x(tot)+6,y:yy+bh/2+4,text:fmtN(tot)+(i===0?` (${Math.round(100*tot/SM.total)}%)`:''),'font-weight':i===0?'700':'400'})); });
+  el.append(sv);
+});
+
+// --- BIS capacity vs scale
+const BI=DATA.charts.bis;
+$('#bis-title').textContent=BI.title; $('#bis-cav').textContent='Caveat: '+BI.caveat;
+$('#bis-src').append('Sources: ', srcLinks(BI.positions.source_urls.concat(BI.scale.source_urls)));
+$('#bis-note1').textContent=BI.positions.rows[0].request+'. '+BI.positions.cases_per_agent+'.';
+const capRows=[{l:'EE positions FY2013',v:171},{l:'EE positions FY2024',v:247},{l:'Overseas ECOs FY2024',v:12},{l:'ECOs FY2026 request',v:30,req:true}];
+table($('#bis-table'),['Measure','Value','Unit'],capRows.map(r=>[r.l,fmtN(r.v),'funded positions'+(r.req?' (requested)':'')]).concat(BI.scale.rows.map(r=>[r.label,fmtN(r.mid)+(r.low?` (range ${fmtN(r.low)}–${fmtN(r.high)})`:''),'H100-equivalent chips'])));
+observe($('#bis-plot1'), W=>{
+  const el=$('#bis-plot1'); el.innerHTML=''; const m={l:36,r:6,t:20,b:44}; const H=230; const ih=H-m.t-m.b, iw=W-m.l-m.r;
+  const sv=s('svg',{width:W,height:H,viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Export Enforcement positions rose from 171 in FY2013 to 247 in FY2024. Overseas Export Control Officers: 12 in FY2024, 30 requested for FY2026.'});
+  const y=v=>m.t+ih-v/260*ih; const g=s('g',{class:'grid'}); [0,100,200].forEach(v=>{ g.append(s('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v)})); sv.append(s('text',{x:m.l-5,y:y(v)+4,'text-anchor':'end',text:v})); }); sv.prepend(g);
+  const band=iw/capRows.length, bw=Math.min(46,band*0.55);
+  capRows.forEach((r,i)=>{ const cx=m.l+band*i+band/2; const p=s('path',{d:barPath(cx-bw/2,y(r.v),bw,y(0)-y(r.v)),fill:r.req?'#fff':C_BLUE,stroke:r.req?C_BLUE:null,'stroke-width':r.req?2:null,'stroke-dasharray':r.req?'4 3':null}); p.addEventListener('mousemove',e=>showTip(`<strong>${r.l}</strong><br>${r.v} funded positions${r.req?' (requested)':''}`,e)); p.addEventListener('mouseleave',hideTip); sv.append(p);
+    sv.append(s('text',{x:cx,y:y(r.v)-5,'text-anchor':'middle','font-weight':'700',text:r.v}));
+    const words=r.l.split(' '); const a=words.slice(0,2).join(' '), b=words.slice(2).join(' '); sv.append(s('text',{x:cx,y:H-26,'text-anchor':'middle','font-size':'11',text:a})); sv.append(s('text',{x:cx,y:H-12,'text-anchor':'middle','font-size':'11',text:b})); });
+  el.append(sv);
+});
+observe($('#bis-plot2'), W=>{
+  const el=$('#bis-plot2'); el.innerHTML=''; const m={l:8,r:14,t:10,b:26}; const rows=BI.scale.rows; const rowH=74; const H=m.t+rows.length*rowH+m.b; const iw=W-m.l-m.r;
+  const sv=s('svg',{width:W,height:H,viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Epoch AI estimates about 150,000 H100-equivalents smuggled via the Malaysia–China window (range 50,000 to 180,000), and a median of 660,000 for all smuggling through 2025.'});
+  const max=700000; const x=v=>m.l+v/max*iw; const g=s('g',{class:'grid'}); [0,200000,400000,600000].forEach(v=>{ g.append(s('line',{x1:x(v),x2:x(v),y1:m.t,y2:H-m.b})); sv.append(s('text',{x:x(v),y:H-6,'text-anchor':v?'middle':'start',text:v?(v/1000)+'k':'0'})); }); sv.prepend(g);
+  rows.forEach((r,i)=>{ const yy=m.t+i*rowH; sv.append(s('text',{x:m.l,y:yy+14,text:r.label})); const by=yy+24, bh=20;
+    const p=s('path',{d:barPath(x(0),by,x(r.mid)-x(0),bh,4,'right'),fill:C_COPPER}); p.addEventListener('mousemove',e=>showTip(`<strong>${esc(r.label)}</strong><br>${fmtN(r.mid)} H100-equivalents${r.low?`<br>range ${fmtN(r.low)}–${fmtN(r.high)}`:' (median)'}`,e)); p.addEventListener('mouseleave',hideTip); sv.append(p);
+    if(r.low){ sv.append(s('line',{x1:x(r.low),x2:x(r.high),y1:by+bh/2,y2:by+bh/2,stroke:'#14213d','stroke-width':2})); [r.low,r.high].forEach(v=>sv.append(s('line',{x1:x(v),x2:x(v),y1:by+3,y2:by+bh-3,stroke:'#14213d','stroke-width':2}))); }
+    const ex=x(r.high||r.mid); const inside=ex+50>W; const lt=s('text',{x:inside?x(r.mid)-8:ex+6,y:by+bh/2+4,'font-weight':'700',text:'~'+(r.mid/1000)+'k','text-anchor':inside?'end':'start'}); if(inside) lt.setAttribute('style','fill:#fff'); sv.append(lt); });
+  el.append(sv);
+});
+})();
+</script>
+</body>
+</html>
