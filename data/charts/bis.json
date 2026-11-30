@@ -1,0 +1,45 @@
+{
+ "title": "Enforcement staff grew 44% in a decade; the estimated smuggling it faces is measured in hundreds of thousands of chips",
+ "caveat": "Different units on purpose: the left panel counts funded positions (not special agents; GAO data stops at FY2024), the right counts H100-equivalent chips (Epoch AI estimates). FY2026 enacted and FY2027 requested budgets appear only in secondary sources and are left out.",
+ "positions": {
+  "source": "GAO-25-107431; BIS FY2026 budget submission",
+  "source_urls": [
+   "https://www.gao.gov/assets/gao-25-107431.pdf",
+   "https://www.commerce.gov/sites/default/files/2025-06/BIS-FY2026-Congressional-Budget-Submission.pdf"
+  ],
+  "rows": [
+   {
+    "label": "Export Enforcement positions",
+    "fy2013": 171,
+    "fy2024": 247,
+    "request": "+193 special agents requested (FY2026)"
+   },
+   {
+    "label": "Overseas Export Control Officers",
+    "fy2024": 12,
+    "fy2026_req": 30,
+    "request": "+18 requested (to 30)"
+   }
+  ],
+  "cases_per_agent": "~23 cases per EE field agent, vs 6–10 at FBI/HSI"
+ },
+ "scale": {
+  "source": "Epoch AI data insight and chip-smuggling report",
+  "source_urls": [
+   "https://epoch.ai/data-insights/malaysia-china-chip-smuggling",
+   "https://epoch.ai/publications/chip-smuggling"
+  ],
+  "rows": [
+   {
+    "label": "Malaysia→China window, Apr 2024–Jun 2025",
+    "mid": 150000,
+    "low": 50000,
+    "high": 180000
+   },
+   {
+    "label": "All smuggling through 2025 (median)",
+    "mid": 660000
+   }
+  ]
+ }
+}

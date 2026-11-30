@@ -1,0 +1,110 @@
+{
+ "title": "One Inspur-descended supplier accounts for about 70% of Speedmatrix's inbound records",
+ "source": "Sayari shipment records, receiver ~ \"Speedmatrix\", 2 Jan 2025–26 Feb 2026 (2,063 records; 2,033 to the Speedmatrix Sdn Bhd entity)",
+ "source_url": "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g",
+ "caveat": "Record counts, not units or dollars. They show arrivals in Malaysia only, not onward movement to China. One name variant is fuzzy-matched; no monthly series was possible.",
+ "total": 2033,
+ "suppliers": [
+  {
+   "name": "Aivres Systems",
+   "parts": [
+    [
+     "Aivres Systems Inc",
+     1294
+    ],
+    [
+     "Aivres System Inc (variant)",
+     128
+    ]
+   ],
+   "sayari": "AyIzhROGRdxVhVGRWL0WnQ"
+  },
+  {
+   "name": "Giga Computing",
+   "parts": [
+    [
+     "Giga Computing Technology",
+     181
+    ]
+   ],
+   "sayari": "uS70FSscYjnSmIHjz_I0rA"
+  },
+  {
+   "name": "Xiamen Yuanchou",
+   "parts": [
+    [
+     "Xiamen Yuanchou Intelligent",
+     110
+    ]
+   ],
+   "sayari": "6iQfmoYweZee137YJkw4UQ"
+  },
+  {
+   "name": "H3C Technologies",
+   "parts": [
+    [
+     "H3C Technologies",
+     80
+    ]
+   ],
+   "sayari": "9KViECJu7rCSg7ZNIYDtmg"
+  },
+  {
+   "name": "Megaspeed (SG)",
+   "parts": [
+    [
+     "Megaspeed International Pte Ltd",
+     50
+    ]
+   ],
+   "sayari": "FN6-5HO_izVKgXRmQfy1jg"
+  },
+  {
+   "name": "Wuhan Huagong Intl",
+   "parts": [
+    [
+     "Wuhan Huagong International",
+     45
+    ]
+   ],
+   "sayari": "wp3Fe2ywg-ptuj6zpcdIUA"
+  },
+  {
+   "name": "Accelink",
+   "parts": [
+    [
+     "Accelink Technologies",
+     21
+    ]
+   ]
+  },
+  {
+   "name": "Luxshare",
+   "parts": [
+    [
+     "Luxshare Technologies",
+     15
+    ]
+   ],
+   "sayari": "l_HXHlRY2VnhcCaR-f0-2A"
+  },
+  {
+   "name": "Zhejiang Zhaolong",
+   "parts": [
+    [
+     "Zhejiang Zhaolong Interconnect",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "VFO International",
+   "parts": [
+    [
+     "VFO International Group",
+     10
+    ]
+   ]
+  }
+ ]
+}

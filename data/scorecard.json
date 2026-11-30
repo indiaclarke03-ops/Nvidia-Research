@@ -1,0 +1,279 @@
+{
+ "flags": [
+  {
+   "id": "young",
+   "label": "Young entity",
+   "desc": "Incorporated within ~12 months of its key role in the network"
+  },
+  {
+   "id": "rename",
+   "label": "Rename / alias",
+   "desc": "Name change or listed under a different name"
+  },
+  {
+   "id": "opaque",
+   "label": "Opaque or offshore holder",
+   "desc": "Cayman holder or owners unknown"
+  },
+  {
+   "id": "churn",
+   "label": "Ownership churn",
+   "desc": "Rapid or repeated share transfers"
+  },
+  {
+   "id": "address",
+   "label": "Address anomaly",
+   "desc": "Registered address occupied by an unrelated firm, or no registry trace"
+  },
+  {
+   "id": "supplier",
+   "label": "Supplier concentration",
+   "desc": "One supplier family dominates inbound records (new in v2)"
+  },
+  {
+   "id": "shared",
+   "label": "Shared officers / addresses",
+   "desc": "Shares directors, secretaries or addresses with other listed entities (new in v2)"
+  },
+  {
+   "id": "trust",
+   "label": "Fast trust grant",
+   "desc": "Gained partner status or large financing soon after formation"
+  }
+ ],
+ "entities": [
+  {
+   "id": "megaspeed_sg",
+   "name": "Megaspeed International Pte Ltd",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "rename",
+     "fact": "Incorporated 2015 as 7Road International Pte Ltd; renamed Megaspeed Mar 2023",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg",
+      "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+     ]
+    },
+    {
+     "flag": "churn",
+     "fact": "All 10M shares moved from Huang Le to weeks-old Swiftdata within ~30 days (late 2023)",
+     "sources": [
+      "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf"
+     ]
+    },
+    {
+     "flag": "trust",
+     "fact": "Nvidia Cloud Partner from Nov 2023, months after the rebrand; assets US$33m → US$3bn in 2024",
+     "sources": [
+      "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+     ]
+    },
+    {
+     "flag": "shared",
+     "fact": "Director Tan Yong Pong also directs Speedmatrix and owns Swiftdata",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/UgBjqNy6EV40_Aq5bF6rng"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speedmatrix",
+   "name": "Speedmatrix Sdn Bhd",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "young",
+     "fact": "Incorporated 7 Feb 2024; ~RM8.8bn of assets by end-2024",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g",
+      "https://www.koreatimes.co.kr/world/20261113/malaysia-probes-megaspeed-subsidiary-over-possible-ai-chip-diversion"
+     ]
+    },
+    {
+     "flag": "supplier",
+     "fact": "~1,422 of ~2,033 inbound Sayari records (~70%) come from Aivres",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/AyIzhROGRdxVhVGRWL0WnQ",
+      "https://graph.sayari.com/resource/entity/p9aA1h4SjcNJk2MekYFu_g"
+     ]
+    },
+    {
+     "flag": "shared",
+     "fact": "Listed at the same three addresses as \"Pt Megaspeed International\"; same secretary (Ang Kong Siang, a corporate-secretarial agent) as the other listed Malaysian entities",
+     "sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+     ]
+    },
+    {
+     "flag": "trust",
+     "fact": "Granted an Alibaba unit (Apex) a charge over its IT equipment four months after incorporation",
+     "sources": [
+      "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swiftdata",
+   "name": "Swiftdata Pte Ltd",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "young",
+     "fact": "Incorporated 31 Oct 2023, weeks before taking all of Megaspeed's shares",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/suMpm_3sU-j4OqC5_21HYA",
+      "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf"
+     ]
+    },
+    {
+     "flag": "address",
+     "fact": "April 2026 registered address found occupied by an interior-design firm",
+     "sources": [
+      "https://www.businesstimes.com.sg/companies-markets/swiftdata-owner-nvidia-linked-megaspeed-lists-address-occupied-interior-design-firm"
+     ]
+    },
+    {
+     "flag": "shared",
+     "fact": "Director/100% owner Tan Yong Pong also directs Megaspeed SG and Speedmatrix",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/UgBjqNy6EV40_Aq5bF6rng"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "msfusion",
+   "name": "MSFusion Sdn Bhd",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "young",
+     "fact": "Incorporated 7 Mar 2024",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+     ]
+    },
+    {
+     "flag": "churn",
+     "fact": "Owners changed from Speedmatrix to Megaspeed SG to WFCT Cayman",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+     ]
+    },
+    {
+     "flag": "opaque",
+     "fact": "Now 100% held by WFCT Cayman Holdings; owners unknown",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/I8IaygQ--6o2L3Fgq6f9Hw"
+     ]
+    },
+    {
+     "flag": "shared",
+     "fact": "Director El Regina bte Tajudin also directs Megaspeed International Sdn Bhd; same secretary as the other listed Malaysian entities",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/8DzR42jvMqPX6VOxhF2bug"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "megaspeed_my",
+   "name": "Megaspeed International Sdn Bhd",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "young",
+     "fact": "Incorporated 3 Jul 2024",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg"
+     ]
+    },
+    {
+     "flag": "rename",
+     "fact": "Listed under the name \"Pt Megaspeed International\" (our identification)",
+     "sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+      "https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg"
+     ]
+    },
+    {
+     "flag": "shared",
+     "fact": "Shares directors (El Regina bte Tajudin, Kang Kai) and addresses with Speedmatrix/MSFusion",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/8DzR42jvMqPX6VOxhF2bug",
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "megaspeed_th",
+   "name": "Megaspeed (Thailand) Co., Ltd.",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "rename",
+     "fact": "Listed with the alias \"7Road International\"",
+     "sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+     ]
+    },
+    {
+     "flag": "address",
+     "fact": "No registry data in Sayari; DBD number unknown",
+     "sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apex",
+   "name": "Apex Enterprise Solutions (Singapore)",
+   "listed": true,
+   "hits": [
+    {
+     "flag": "opaque",
+     "fact": "Immediate holder is Cloud Intelligence (Cayman), c/o Vistra; ultimate parent reported as Alibaba",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/9ivSnip4LH4PBd0tjV0lcA",
+      "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions"
+     ]
+    },
+    {
+     "flag": "trust",
+     "fact": "Reportedly prepaid ~US$4.2bn for SE Asian compute (Reuters says such prepayments are common)",
+     "sources": [
+      "https://www.the-independent.com/asia/china/profile-megaspeed-ai-nvidia-scandal-b3091114.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ricloud_ai",
+   "name": "RiCloud AI Inc. (comparison, not listed)",
+   "listed": false,
+   "hits": [
+    {
+     "flag": "young",
+     "fact": "Registered in California 4 Nov 2025",
+     "sources": [
+      "https://graph.sayari.com/resource/entity/DfQlFWeEXzZxi5FlEDIkRQ"
+     ]
+    },
+    {
+     "flag": "trust",
+     "fact": "Nvidia US \"preferred partner\" within ~10 weeks of incorporation",
+     "sources": [
+      "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
+      "https://marketplace.nvidia.com/en-us/enterprise/partners/ricloud-ai-inc/"
+     ]
+    }
+   ]
+  }
+ ],
+ "caveat": "Flags are proxies drawn only from documented facts. They describe how a reputation system could be gamed; they are not findings of wrongdoing. Seven of eight rows are BIS-listed entities, none of which has been charged."
+}

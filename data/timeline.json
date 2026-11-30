@@ -1,0 +1,906 @@
+{
+ "threads": {
+  "doj": "DOJ & court cases",
+  "policy": "BIS & policy",
+  "nvidia": "Nvidia governance",
+  "megaspeed": "Megaspeed & Shanghai"
+ },
+ "note": "P = primary (official document opened); S = secondary. Dates after 30 Nov 2026 are scheduled, not outcomes. The 8-K behind the 22 Nov vote was not opened on sec.gov.",
+ "entries": [
+  {
+   "date": "Oct 2022",
+   "sort": "2022-10",
+   "text": "US licence requirement for advanced AI chips to the PRC",
+   "threads": [
+    "policy"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Oct 2022–Jul 2025",
+   "sort": "2022-10b",
+   "text": "Alleged ALX Solutions exports to China (Geng & Yang case)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/two-chinese-nationals-arrested-complaint-alleging-they-illegally-shipped-china-sensitive"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Mar 2023",
+   "sort": "2023-03",
+   "text": "Inspur Group added to the Entity List; 7Road International Pte Ltd renamed Megaspeed; Huang Le becomes controlling shareholder (C4ADS)",
+   "threads": [
+    "policy",
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia",
+    "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "1 May 2023",
+   "sort": "2023-05-01",
+   "text": "Inspur Systems, Inc. renamed Aivres Systems, Inc. (per HPE complaint)",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://gpusmith.com/articles/en/kaytus-inspur-aivres-entity-list"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "19 Jul 2023",
+   "sort": "2023-07-19",
+   "text": "Apex Enterprise Solutions (Singapore) incorporated",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/kgOzK8ClxChEhBBegmWmcQ"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Oct 2023",
+   "sort": "2023-10",
+   "text": "BIS controls extended to A800/H800",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://epoch.ai/data-insights/malaysia-china-chip-smuggling"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "31 Oct 2023",
+   "sort": "2023-10-31",
+   "text": "Swiftdata incorporated; Tan Yong Pong becomes director",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/suMpm_3sU-j4OqC5_21HYA",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "~10 Nov 2023",
+   "sort": "2023-11-10",
+   "text": "All 10M Megaspeed shares move from Huang Le to Swiftdata (US$10M, within 30 days); Tan installed as Megaspeed director; Huang ends ~8-month tenure as managing director",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "Nov 2023",
+   "sort": "2023-11-11",
+   "text": "Megaspeed becomes an Nvidia Cloud Partner",
+   "threads": [
+    "nvidia",
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "7 Feb 2024",
+   "sort": "2024-02-07",
+   "text": "Speedmatrix Sdn Bhd incorporated (Malaysia)",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Feb 2024",
+   "sort": "2024-02-08",
+   "text": "7Road unit takes 16.7% of Shanghai Kezhan; Kezhan and Shuoyao add \"imports and exports\" to their business scope",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "7 Mar 2024",
+   "sort": "2024-03-07",
+   "text": "MSFusion Sdn Bhd incorporated",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/iIGaqak0QygB_eecCv2FTQ"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Apr 2024",
+   "sort": "2024-04",
+   "text": "Start of the Malaysia→China high-value server window in Epoch AI's trade data (the data names no companies)",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://epoch.ai/data-insights/malaysia-china-chip-smuggling"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "18 Jun 2024",
+   "sort": "2024-06-18",
+   "text": "Speedmatrix grants Apex a security interest over IT equipment and IP (SSM charge)",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "3 Jul 2024",
+   "sort": "2024-07-03",
+   "text": "Megaspeed International Sdn Bhd incorporated",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "2024",
+   "sort": "2024-12",
+   "text": "Commerce opens its Megaspeed investigation; Megaspeed's assets go from US$33m to US$3bn",
+   "threads": [
+    "policy",
+    "megaspeed"
+   ],
+   "ps": "P/S",
+   "sources": [
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "4 Dec 2024",
+   "sort": "2024-12-04",
+   "text": "Megaspeed Australia incorporated",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://graph.sayari.com/resource/entity/9N2Dh4EYOE2zTmNTiWU5Dg"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Jan 2025",
+   "sort": "2025-01",
+   "text": "Longteng subsidiary pledges 193 servers (¥485M) at the Shanghai YRD site",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Feb 2025",
+   "sort": "2025-02",
+   "text": "Dell cuts off Aperia International; Singapore arrests Aperia's CEO; first Singapore charges (27 Feb)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/",
+    "https://chipsmugglingtracker.org/cases/CS-008"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Mar 2025",
+   "sort": "2025-03",
+   "text": "BIS lists six more Inspur subsidiaries; Aivres not named",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Apr 2025",
+   "sort": "2025-04",
+   "text": "H20 licence requirement; Malaysian police begin investigating",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://howpremium.com/nvidia-and-amds-reported-15-china-ai-chip-revenue-arrangement-what-was-agreed-and-what-wasnt",
+    "https://www.aichatdaily.com/ai-security/malaysia-police-probed-nvidia-ai-chip-diversion-claims"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Late Apr–mid May 2025",
+   "sort": "2025-04b",
+   "text": "At least ~$510M of servers allegedly diverted to China (SDNY indictment)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "May 2025",
+   "sort": "2025-05",
+   "text": "Commerce requests Nvidia's Megaspeed records; Kezhan receives an $11M Malaysia→Shanghai air shipment (per Bloomberg)",
+   "threads": [
+    "nvidia",
+    "megaspeed"
+   ],
+   "ps": "P/S",
+   "sources": [
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "Jun 2025",
+   "sort": "2025-06",
+   "text": "Nvidia puts Megaspeed on its \"no sell\" list; BIS and Singapore police carry out an end-use check and interview Huang Le",
+   "threads": [
+    "nvidia",
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "14 Jul 2025",
+   "sort": "2025-07-14",
+   "text": "Malaysia's MITI requires a Strategic Trade Permit to export, transship or transit US-origin AI chips",
+   "threads": [
+    "policy"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.miti.gov.my/miti/resources/Media%20Release/%5BFINAL%5D_MITI_Press_Stmt_Malaysia_Regulates_Trade_of_US_AI_Chips_2025-07-14.pdf"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "Aug 2025",
+   "sort": "2025-08",
+   "text": "Reported 15% Nvidia/AMD China revenue-share arrangement; MSFusion signs the Kota Tinggi land SPA",
+   "threads": [
+    "policy",
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://upstox.com/news/business-news/latest-updates/nvidia-amd-agree-to-give-us-govt-15-of-china-ai-chip-sales-revenue-in-quid-pro-quo/article-179507",
+    "https://www.edgeprop.my/content/1917373/crescendo-receives-balance-payment-rm263m-johor-data-centre-land-sale"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "30 Aug 2025",
+   "sort": "2025-08-30",
+   "text": "Huang Le \"officially left\" Megaspeed (company statement)",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "29/30 Sep 2025",
+   "sort": "2025-09-29",
+   "text": "BIS Affiliates (50%) interim final rule",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.botminds.ai/solutions/sanctions-ownership-and-control/bis-affiliates-rule-suspended"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "9 Oct 2025",
+   "sort": "2025-10-09",
+   "text": "NYT reports ~$2B of Megaspeed Nvidia purchases under US investigation",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://applescoop.org/story/megaspeed-entity-list-commerce-blacklist-nvidia-timeline"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "10 Oct 2025",
+   "sort": "2025-10-10",
+   "text": "Hsu and Hao Global plead guilty (S.D. Tex.)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "10 Nov 2025",
+   "sort": "2025-11-10",
+   "text": "Affiliates rule suspended for one year",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.dechert.com/knowledge/onpoint/2026/10/bis-affiliates-rule--november-10-reimposition-remains-scheduled-.html"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "20 Nov 2025",
+   "sort": "2025-11-20",
+   "text": "Janford Realtor case announced (M.D. Fla.)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "8 Dec 2025",
+   "sort": "2025-12-08",
+   "text": "Operation Gatekeeper unsealed (Hsu, Gong, Yuan)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "15 Jan 2026",
+   "sort": "2026-01-15",
+   "text": "H200-class exports to China move to case-by-case review (91 FR 1684)",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.thefrontier.dev/articles/bis-h200-case-by-case-china"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "19 Mar 2026",
+   "sort": "2026-03-19",
+   "text": "SDNY indictment of Liaw, Chang and Sun unsealed (date per secondary source)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P/S",
+   "sources": [
+    "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+    "https://chipsmugglingtracker.org/cases/CS-004"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "13 May 2026",
+   "sort": "2026-05-13",
+   "text": "Culper Research short report on Nvidia/Megaspeed (an interested source: it is short Nvidia)",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://quantral.com/blog/culper-research-nvidia-short"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "24 Aug 2026",
+   "sort": "2026-08-24",
+   "text": "Taiwan indicts nine people in the Keelung B300 case",
+   "threads": [
+    "doj"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://chipsmugglingtracker.org/cases/CS-007"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "6 Sep 2026",
+   "sort": "2026-09-06",
+   "text": "NYT: Aivres exported ≥$5.6B to Southeast Asia, incl. ~$3B of Blackwell",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "9 Sep 2026",
+   "sort": "2026-09-09",
+   "text": "C4ADS publishes \"Covert Compute\"",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://c4ads.org/reports/covert-compute"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "17 Sep 2026",
+   "sort": "2026-09-17",
+   "text": "Epoch AI publishes its Malaysia–China mirror-trade analysis",
+   "threads": [
+    "policy"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://epoch.ai/data-insights/malaysia-china-chip-smuggling"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "22 Sep 2026",
+   "sort": "2026-09-22",
+   "text": "Ho (Janford) sentenced to 57 months",
+   "threads": [
+    "doj"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://chipsmugglingtracker.org/cases/CS-002"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "29 Sep / 1 Oct 2026",
+   "sort": "2026-09-29",
+   "text": "Lui (Earthmade) indicted / arrested (1 Oct date per secondary source)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "8 Oct 2026",
+   "sort": "2026-10-08",
+   "text": "Sun pleads guilty (SDNY)",
+   "threads": [
+    "doj"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://chipsmugglingtracker.org/cases/CS-004"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "29 Oct 2026",
+   "sort": "2026-10-29",
+   "text": "NYT reports, citing anonymous officials, that US authorities concluded Huang Le is a Chinese intelligence asset. Unverified; China calls it \"groundless\"; DOJ \"has not reached a conclusion\"",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/24/us-adds-singapore-based-megaspeed-to-trade-blacklist-amid-nvidia-spy-scandal-over-ex-shareholder-alice-huang"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "8 Nov 2026",
+   "sort": "2026-11-08",
+   "text": "Jensen Huang's message to staff; Nvidia's board opens an independent investigation",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+    "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "9 Nov 2026",
+   "sort": "2026-11-09",
+   "text": "BIS extends the Affiliates-rule suspension to 10 Jan 2027 (FR 2026-22793)",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.globaltradeandsanctionslaw.com/bis-extends-suspension-affiliates-rule-january-2027"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "10 Nov 2026",
+   "sort": "2026-11-10",
+   "text": "Independent directors retain outside counsel Joon Kim (Wachtell)",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "11 / 12 Nov 2026",
+   "sort": "2026-11-11",
+   "text": "Huang's resignation accepted (11 Nov) and announced (12 Nov); Kress interim CEO; Harvey C. Jones becomes Nvidia's first board chair",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "12 Nov 2026",
+   "sort": "2026-11-12",
+   "text": "Tan Yong Pong statement: Megaspeed takes compliance \"extremely seriously\"",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.businesstimes.com.sg/singapore/megaspeed-has-hired-us-law-firm-review-export-control-compliance-says-singaporean-director"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "12/13 Nov 2026",
+   "sort": "2026-11-12b",
+   "text": "Singapore charges Shi Bingzhe, Superphi and NJ Global",
+   "threads": [
+    "doj"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "13 Nov 2026",
+   "sort": "2026-11-13",
+   "text": "Malaysia's MITI says Speedmatrix is under investigation and \"has never been cleared\"; Bloomberg's first Shanghai data-centre story",
+   "threads": [
+    "policy",
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.koreatimes.co.kr/world/20261113/malaysia-probes-megaspeed-subsidiary-over-possible-ai-chip-diversion",
+    "https://www.bloomberg.com/news/articles/2026-11-13/banned-nvidia-chips-installed-at-china-data-center-linked-to-alice-huang"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "16–18 Nov 2026",
+   "sort": "2026-11-16",
+   "text": "DOJ/Commerce joint statement: DOJ leads the criminal Megaspeed probe (DOJ page updated 18 Nov)",
+   "threads": [
+    "doj",
+    "policy",
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "17 Nov 2026",
+   "sort": "2026-11-17",
+   "text": "Nvidia forms a National Security and Export Control Oversight Committee; Q3 FY27 results guide zero China data-centre compute",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "19 Nov 2026",
+   "sort": "2026-11-19",
+   "text": "Remote-access interim final rule published; licence requirement for Indonesia, Malaysia, Singapore, Thailand and Brazil; AI Diffusion Rule formally rescinded",
+   "threads": [
+    "policy"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "22 / 23 Nov 2026",
+   "sort": "2026-11-22",
+   "text": "Board votes unanimously to reinstate Huang (22 Nov, per 8-K) and announces it (23 Nov), citing \"input from senior levels of the United States government\"",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "https://www.realnwtimes.com/article/nvidia-restores-jensen-huang-as-ceo-with-security-inquiry-still-open"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "23 / 25 Nov 2026",
+   "sort": "2026-11-23",
+   "text": "Seven Megaspeed-linked entities added to the Entity List (effective 23 Nov / published 25 Nov; FR Doc. 2026-23999, 91 FR 76150)",
+   "threads": [
+    "policy",
+    "megaspeed"
+   ],
+   "ps": "P",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+   ],
+   "key": true,
+   "scheduled": false
+  },
+  {
+   "date": "27 Nov 2026",
+   "sort": "2026-11-27",
+   "text": "Bloomberg: Gigabyte GB300 NVL72 rack and a GB200 server found at the YRD site",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "30 Nov 2026",
+   "sort": "2026-11-30",
+   "text": "Gigabyte: the rack was a licensed sample shipped to a Malaysian customer",
+   "threads": [
+    "megaspeed"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+   ],
+   "key": false,
+   "scheduled": false
+  },
+  {
+   "date": "1 / 2 / 3 Dec 2026",
+   "sort": "2026-12-01",
+   "text": "Huang's House transcribed interview (1 Dec); general counsel Teter's interview (2 Dec); Senate Banking hearing with Huang as sole witness (3 Dec)",
+   "threads": [
+    "nvidia"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://www.yahoo.com/news/politics/articles/congress-going-war-nvidia-235809033.html",
+    "https://www.zerohedge.com/ai/jensens-back-and-congress-coming-him"
+   ],
+   "key": true,
+   "scheduled": true
+  },
+  {
+   "date": "23 Dec 2026",
+   "sort": "2026-12-23",
+   "text": "Entity List in-transit window closes",
+   "threads": [
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://news.theonlinecitizen.com/2026/11/24/us-adds-singapore-based-megaspeed-to-trade-blacklist-amid-nvidia-spy-scandal-over-ex-shareholder-alice-huang"
+   ],
+   "key": false,
+   "scheduled": true
+  },
+  {
+   "date": "4 / 6 / 10 Jan 2027",
+   "sort": "2027-01-04",
+   "text": "Singapore Aperia hearing (4 Jan); Tampa trial term opens (6 Jan); Affiliates-rule suspension ends unless extended (10 Jan)",
+   "threads": [
+    "doj",
+    "policy"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://chipsmugglingtracker.org/",
+    "https://www.globaltradeandsanctionslaw.com/bis-extends-suspension-affiliates-rule-january-2027"
+   ],
+   "key": false,
+   "scheduled": true
+  },
+  {
+   "date": "29 Mar / 26 May / 8 Sep / 5 Oct 2027",
+   "sort": "2027-03-29",
+   "text": "Liaw trial; Hsu sentencing; Sun sentencing; Lui trial",
+   "threads": [
+    "doj"
+   ],
+   "ps": "S",
+   "sources": [
+    "https://chipsmugglingtracker.org/"
+   ],
+   "key": false,
+   "scheduled": true
+  }
+ ]
+}

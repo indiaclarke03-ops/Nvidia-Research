@@ -1,0 +1,179 @@
+{
+ "title": "China recorded six times the value Malaysia declared, and the flow collapsed after Malaysia's July 2025 permit rule",
+ "source": "China GACC via Epoch AI data insight, 17 Sep 2026 (CC BY; Isabel Juniewicz and Lucio Melito)",
+ "source_url": "https://epoch.ai/data-insights/malaysia-china-chip-smuggling",
+ "caveat": "Consistent with diversion, not proof. Declared values taken at face value; CIF/FOB not adjusted; chip contents unknown; China's origin attribution could be wrong. The data names no companies, so it is not linked to Megaspeed.",
+ "quarters": [
+  {
+   "q": "2022 Q1",
+   "value": 95513217,
+   "units": 156037,
+   "unit_value": 612,
+   "window": false
+  },
+  {
+   "q": "2022 Q2",
+   "value": 124777743,
+   "units": 188508,
+   "unit_value": 662,
+   "window": false
+  },
+  {
+   "q": "2022 Q3",
+   "value": 110740486,
+   "units": 243156,
+   "unit_value": 455,
+   "window": false
+  },
+  {
+   "q": "2022 Q4",
+   "value": 102067889,
+   "units": 154114,
+   "unit_value": 662,
+   "window": false
+  },
+  {
+   "q": "2023 Q1",
+   "value": 137146993,
+   "units": 157752,
+   "unit_value": 869,
+   "window": false
+  },
+  {
+   "q": "2023 Q2",
+   "value": 129890576,
+   "units": 222636,
+   "unit_value": 583,
+   "window": false
+  },
+  {
+   "q": "2023 Q3",
+   "value": 99196303,
+   "units": 163593,
+   "unit_value": 606,
+   "window": false
+  },
+  {
+   "q": "2023 Q4",
+   "value": 103707716,
+   "units": 162652,
+   "unit_value": 638,
+   "window": false
+  },
+  {
+   "q": "2024 Q1",
+   "value": 238253211,
+   "units": 57659,
+   "unit_value": 4132,
+   "window": false
+  },
+  {
+   "q": "2024 Q2",
+   "value": 384533741,
+   "units": 4549,
+   "unit_value": 84531,
+   "window": true
+  },
+  {
+   "q": "2024 Q3",
+   "value": 386240506,
+   "units": 4940,
+   "unit_value": 78186,
+   "window": true
+  },
+  {
+   "q": "2024 Q4",
+   "value": 925765754,
+   "units": 7826,
+   "unit_value": 118294,
+   "window": true
+  },
+  {
+   "q": "2025 Q1",
+   "value": 945807775,
+   "units": 6197,
+   "unit_value": 152623,
+   "window": true
+  },
+  {
+   "q": "2025 Q2",
+   "value": 1107754767,
+   "units": 11978,
+   "unit_value": 92482,
+   "window": true
+  },
+  {
+   "q": "2025 Q3",
+   "value": 266362106,
+   "units": 4519,
+   "unit_value": 58943,
+   "window": false
+  },
+  {
+   "q": "2025 Q4",
+   "value": 91154889,
+   "units": 6977,
+   "unit_value": 13065,
+   "window": false
+  },
+  {
+   "q": "2026 Q1",
+   "value": 126616063,
+   "units": 15866,
+   "unit_value": 7980,
+   "window": false
+  },
+  {
+   "q": "2026 Q2",
+   "value": 268776900,
+   "units": 19027,
+   "unit_value": 14126,
+   "window": false
+  }
+ ],
+ "markers": [
+  {
+   "q": "2023 Q4",
+   "label": "Oct 2023: BIS A800/H800 controls"
+  },
+  {
+   "q": "2025 Q3",
+   "label": "14 Jul 2025: MITI permit rule"
+  }
+ ],
+ "mirror": {
+  "period": "Apr 2024–Jun 2025",
+  "malaysia": {
+   "value_b": 0.6,
+   "units": 36700,
+   "per_unit": 17000
+  },
+  "china": {
+   "value_b": 3.75,
+   "units": 35500,
+   "per_unit": 106000
+  }
+ },
+ "importers": [
+  [
+   "US",
+   1500
+  ],
+  [
+   "Singapore",
+   6200
+  ],
+  [
+   "Hong Kong",
+   11700
+  ],
+  [
+   "Japan",
+   23000
+  ],
+  [
+   "China",
+   106000
+  ]
+ ]
+}

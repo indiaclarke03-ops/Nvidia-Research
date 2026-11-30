@@ -1,0 +1,87 @@
+[
+ {
+  "id": "Q1",
+  "q": "Is the rule's \"Pt Megaspeed International\" definitely Megaspeed International Sdn Bhd?",
+  "resolve": "Strong inference from addresses and Sayari alias; ask BIS or watch for a correction notice"
+ },
+ {
+  "id": "Q2",
+  "q": "Who owns WFCT Cayman, and why did MSFusion leave the Megaspeed group? The Speedmatrix lawsuit is reported but undocketed",
+  "resolve": "Cayman registry; Malaysian court records"
+ },
+ {
+  "id": "Q3",
+  "q": "Megaspeed (Thailand): DBD number, incorporation date, directors; any link to MSFusion director Naphatson Khwanthong",
+  "resolve": "Thai DBD lookup"
+ },
+ {
+  "id": "Q4",
+  "q": "Megaspeed SG's 13 director relationships and its US subsidiary are not enumerated",
+  "resolve": "Full ACRA pull"
+ },
+ {
+  "id": "Q5",
+  "q": "Does Huang Le control NeXPower Japan (Caixin, single source)?",
+  "resolve": "Japanese corporate register"
+ },
+ {
+  "id": "Q6",
+  "q": "Who is Gigabyte's unnamed \"Malaysian customer\" for the GB300 sample? Any Speedmatrix link is speculation",
+  "resolve": "Gigabyte disclosure; MITI permit records"
+ },
+ {
+  "id": "Q7",
+  "q": "Shanghai Longjie Yaoteng's registry identity; the Chinese name for Kezhan has no press confirmation",
+  "resolve": "Qichacha / Qizhidao"
+ },
+ {
+  "id": "Q8",
+  "q": "Bloomberg's ~$787M of GB300 imports by Megaspeed after the \"no sell\" listing; C4ADS's US$4.6B import total (date ranges differ)",
+  "resolve": "Bloomberg original; C4ADS clarification"
+ },
+ {
+  "id": "Q9",
+  "q": "Did Nvidia's GC contact Commerce in Aug 2025 and halt work (NYT, seen only via an X post)?",
+  "resolve": "NYT original"
+ },
+ {
+  "id": "Q10",
+  "q": "SEC civil probe (WSJ) and California AG subpoena: neither confirmed",
+  "resolve": "SEC/AG statements; 10-Q due ~4 Dec"
+ },
+ {
+  "id": "Q11",
+  "q": "NVDA prices 13–20 Nov conflict across sources",
+  "resolve": "Market data"
+ },
+ {
+  "id": "Q12",
+  "q": "Is CBS's \"Li\" at AGCC the Yuxing chairman Li Qiang? Who runs which RiCloud entity?",
+  "resolve": "AGCC filings; California SOS"
+ },
+ {
+  "id": "Q13",
+  "q": "Intelligence-recruitment allegation against Huang Le: anonymous sourcing only; DOJ has not concluded; China denies",
+  "resolve": "Any charging document"
+ },
+ {
+  "id": "Q14",
+  "q": "Did any Aperia-sold server reach a Megaspeed entity? No Sayari path was checked",
+  "resolve": "Sayari shortest-path; Singapore court filings"
+ },
+ {
+  "id": "Q15",
+  "q": "Malaysian Home Ministry and PM statements came via an aggregator only",
+  "resolve": "Bernama / The Star originals"
+ },
+ {
+  "id": "Q16",
+  "q": "Monthly Speedmatrix shipment series; Giga↔Megaspeed pair counts",
+  "resolve": "Sayari shipment exports by entity ID"
+ },
+ {
+  "id": "Q17",
+  "q": "Primary texts of FR 2026-00789 and 2026-22793, the 15% revenue-share arrangement, and the FY2026 enacted BIS budget",
+  "resolve": "federalregister.gov; P.L. 119-74"
+ }
+]

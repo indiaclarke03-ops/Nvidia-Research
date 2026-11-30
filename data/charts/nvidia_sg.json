@@ -1,0 +1,29 @@
+{
+ "title": "Singapore's share of Nvidia's billed revenue tripled, but Nvidia says under 2% physically shipped there",
+ "source": "Nvidia SEC filings (FY2025 10-K; 10-Q Jul 2025)",
+ "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+ "caveat": "Billing location is not shipping location. Nvidia says shipments to Singapore were under 2% of FY2025 revenue and that over 99% of controlled data-centre compute billed to Singapore in H1 FY26 was for US-based customers. From Q3 FY2026 Nvidia reports by customer headquarters and has recast prior periods, so Singapore no longer appears as a line: a change of basis, not an end to geographic disclosure.",
+ "years": [
+  {
+   "fy": "FY2023",
+   "singapore": 2288,
+   "total": 26974
+  },
+  {
+   "fy": "FY2024",
+   "singapore": 6831,
+   "total": 60922
+  },
+  {
+   "fy": "FY2025",
+   "singapore": 23684,
+   "total": 130497,
+   "shipments_lt_pct": 2
+  }
+ ],
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+  "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+  "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+ ]
+}
