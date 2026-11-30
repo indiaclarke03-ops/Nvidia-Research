@@ -40,6 +40,7 @@ def main():
         "cases": load("cases.json"),
         "scorecard": load("scorecard.json"),
         "questions": load("questions.json"),
+        "v3notes": load("v3notes.json") if (ROOT / "data" / "v3notes.json").exists() else [],
         "charts": {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "data" / "charts").glob("*.json"))},
     }
     tpl = TEMPLATE.read_text(encoding="utf-8")
@@ -75,6 +76,24 @@ def main():
         check(e.get("sources"), f"{tag}: no sources", errors)
         for u in e.get("sources", []):
             check(is_url(u), f"{tag}: bad source URL {u!r}", errors)
+
+    # documented dates (time slider): YYYY, YYYY-MM or YYYY-MM-DD only; since <= until
+    DATE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
+    def norm(d, end=False):
+        return d + ("-12-31" if end else "-01-01") if len(d) == 4 else (d + ("-31" if end else "-01") if len(d) == 7 else d)
+    for obj, tag in [(n, "node " + n["id"]) for n in ent["nodes"]] + [(e, f"edge {e['from']}→{e['to']}") for e in ent["edges"]]:
+        for k in ("since", "until"):
+            if k in obj:
+                check(DATE.match(obj[k]) is not None, f"{tag}: bad {k} {obj[k]!r}", errors)
+        if "since" in obj and "until" in obj:
+            check(norm(obj["since"]) <= norm(obj["until"], True), f"{tag}: since after until", errors)
+        for hx in obj.get("history", []):
+            check(DATE.match(hx["date"]) is not None and hx.get("label"), f"{tag}: bad history entry {hx}", errors)
+        for nm in obj.get("names", []):
+            check(DATE.match(nm["until"]) is not None and nm.get("short") and nm.get("label"), f"{tag}: bad names entry {nm}", errors)
+    for e in ent["edges"]:
+        if e["type"] == "list":
+            check("since" in e, f"list edge to {e['to']} needs a since date", errors)
 
     # Entity List rules (correction C1/C2)
     list_edges = [e for e in ent["edges"] if e["type"] == "list"]
@@ -122,6 +141,16 @@ def main():
     nv = {y["fy"]: y for y in data["charts"]["nvidia_sg"]["years"]}
     check(round(100 * nv["FY2025"]["singapore"] / nv["FY2025"]["total"], 1) == 18.1, "Nvidia FY2025 Singapore share must be 18.1%", errors)
     check(len(data["questions"]) == 17, "expected Q1–Q17", errors)
+    mo = data["charts"].get("speedmatrix_monthly")
+    if mo:
+        check(sum(r["total"] for r in mo["months"]) == sm["total"], "monthly Speedmatrix series must sum to the 2,033 total", errors)
+        check(sum(r["aivres"] for r in mo["months"]) == aiv, "monthly Aivres rows must sum to 1,422", errors)
+        check(sum(r["giga"] for r in mo["months"]) == sum(p[1] for p in sm["suppliers"][1]["parts"]), "monthly Giga rows must match the supplier chart", errors)
+    for c in data["cases"].get("tracker", []):
+        check(c["stage"] in (0, 1, 2, 3, 4) and c.get("plea") in (None, "guilty", "not guilty"), f"tracker row {c['who']}: bad stage/plea", errors)
+        check(c.get("outcome") or c.get("next"), f"tracker row {c['who']}: needs next or outcome", errors)
+    for x in data["v3notes"]:
+        check(x["sources"] and all(is_url(u) for u in x["sources"]), f"v3 note {x['title']}: bad sources", errors)
 
     if errors:
         print("BUILD FAILED:\n  - " + "\n  - ".join(errors))

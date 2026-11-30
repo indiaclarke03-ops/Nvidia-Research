@@ -1,0 +1,401 @@
+{
+  "_meta": {
+    "source": "Sayari Graph via MCP (claude.ai Sayari connector)",
+    "pulled": "2026-11-30",
+    "notes": "Facts as returned by Sayari; no inference. Counts are Sayari shipment-record rows (shipment_rows_grouped), not physical shipments or units."
+  },
+  "task1_speedmatrix_inbound_monthly": {
+    "entity": {
+      "name": "SPEEDMATRIX SDN BHD",
+      "sayari_id": "mT36ZKxU6CJ3k_iSvPbE7g",
+      "country": "MYS"
+    },
+    "query": {
+      "tool": "search_shipments",
+      "query": "Speedmatrix",
+      "receiver_name": "Speedmatrix",
+      "response_mode": "export",
+      "limit": 100,
+      "pages": 21,
+      "offsets": "0-2000"
+    },
+    "total_available_all_parties": 2063,
+    "rows_all_pages": 2063,
+    "rows_buyer_is_speedmatrix": 2033,
+    "expected_rows": 2033,
+    "difference_from_expected": 0,
+    "excluded_rows": {
+      "count": 30,
+      "what": "rows where buyer is not mT36ZKxU6CJ3k_iSvPbE7g: Speedmatrix as supplier (outbound), a separate 'SPEEDMATRIX' entity IuWy1sqP-LI2-ZmASzlkaA (from Zhejiang Uniview 4dA77vO-3MQjpyj0Tc0sFA), a NONE-buyer item, and one unrelated pair"
+    },
+    "method": "Each deduped shipment's shipment_rows_grouped assigned to month of first_arrival_date. bucket_month ignored.",
+    "attribution_uncertainty": {
+      "rows_in_groups_spanning_two_or_more_months": 303,
+      "share_of_total": 0.149,
+      "note": "These rows are all counted in the first-arrival month but some may have arrived in later months."
+    },
+    "departure_dated_rows": {
+      "count": 35,
+      "note": "35 inbound rows (34 Giga Computing, 1 VFO) on the last page had only first/last_departure_date, no arrival date; they are bucketed by departure date. Months affected: 2025-04 (5), 2025-06 (5), 2025-07 (25)."
+    },
+    "supplier_ids": {
+      "aivres": [
+        "AyIzhROGRdxVhVGRWL0WnQ (AIVRES SYSTEMS INC)",
+        "p9aA1h4SjcNJk2MekYFu_g (AIVRES SYSTEM INC)"
+      ],
+      "giga": "uS70FSscYjnSmIHjz_I0rA (GIGA COMPUTING TECHNOLOGY CO LTD)"
+    },
+    "months": {
+      "2025-01": {
+        "total": 40,
+        "aivres": 22,
+        "giga": 11,
+        "hs847150": 25,
+        "cross_month_rows": 21,
+        "departure_dated_rows": 0
+      },
+      "2025-02": {
+        "total": 43,
+        "aivres": 0,
+        "giga": 0,
+        "hs847150": 0,
+        "cross_month_rows": 0,
+        "departure_dated_rows": 0
+      },
+      "2025-03": {
+        "total": 110,
+        "aivres": 72,
+        "giga": 0,
+        "hs847150": 72,
+        "cross_month_rows": 74,
+        "departure_dated_rows": 0
+      },
+      "2025-04": {
+        "total": 311,
+        "aivres": 248,
+        "giga": 34,
+        "hs847150": 53,
+        "cross_month_rows": 73,
+        "departure_dated_rows": 5
+      },
+      "2025-05": {
+        "total": 288,
+        "aivres": 245,
+        "giga": 10,
+        "hs847150": 30,
+        "cross_month_rows": 0,
+        "departure_dated_rows": 0
+      },
+      "2025-06": {
+        "total": 196,
+        "aivres": 152,
+        "giga": 30,
+        "hs847150": 4,
+        "cross_month_rows": 47,
+        "departure_dated_rows": 5
+      },
+      "2025-07": {
+        "total": 333,
+        "aivres": 270,
+        "giga": 29,
+        "hs847150": 8,
+        "cross_month_rows": 15,
+        "departure_dated_rows": 25
+      },
+      "2025-08": {
+        "total": 295,
+        "aivres": 270,
+        "giga": 2,
+        "hs847150": 6,
+        "cross_month_rows": 24,
+        "departure_dated_rows": 0
+      },
+      "2025-09": {
+        "total": 36,
+        "aivres": 11,
+        "giga": 1,
+        "hs847150": 6,
+        "cross_month_rows": 0,
+        "departure_dated_rows": 0
+      },
+      "2025-10": {
+        "total": 38,
+        "aivres": 0,
+        "giga": 2,
+        "hs847150": 24,
+        "cross_month_rows": 0,
+        "departure_dated_rows": 0
+      },
+      "2025-11": {
+        "total": 136,
+        "aivres": 63,
+        "giga": 23,
+        "hs847150": 100,
+        "cross_month_rows": 42,
+        "departure_dated_rows": 0
+      },
+      "2025-12": {
+        "total": 121,
+        "aivres": 69,
+        "giga": 11,
+        "hs847150": 0,
+        "cross_month_rows": 0,
+        "departure_dated_rows": 0
+      },
+      "2026-01": {
+        "total": 68,
+        "aivres": 0,
+        "giga": 12,
+        "hs847150": 24,
+        "cross_month_rows": 7,
+        "departure_dated_rows": 0
+      },
+      "2026-02": {
+        "total": 18,
+        "aivres": 0,
+        "giga": 16,
+        "hs847150": 1,
+        "cross_month_rows": 0,
+        "departure_dated_rows": 0
+      }
+    },
+    "column_totals": {
+      "total": 2033,
+      "aivres": 1422,
+      "giga": 181,
+      "hs847150": 353,
+      "cross_month_rows": 303,
+      "departure_dated_rows": 35
+    },
+    "top_suppliers_by_rows": [
+      {
+        "sayari_id": "AyIzhROGRdxVhVGRWL0WnQ",
+        "rows": 1294
+      },
+      {
+        "sayari_id": "uS70FSscYjnSmIHjz_I0rA",
+        "rows": 181
+      },
+      {
+        "sayari_id": "p9aA1h4SjcNJk2MekYFu_g",
+        "rows": 128
+      },
+      {
+        "sayari_id": "6iQfmoYweZee137YJkw4UQ",
+        "rows": 110
+      },
+      {
+        "sayari_id": "9KViECJu7rCSg7ZNIYDtmg",
+        "rows": 80
+      },
+      {
+        "sayari_id": "FN6-5HO_izVKgXRmQfy1jg",
+        "rows": 50
+      },
+      {
+        "sayari_id": "wp3Fe2ywg-ptuj6zpcdIUA",
+        "rows": 45
+      },
+      {
+        "sayari_id": "QCbszI1SF-kHReJPTHmhaQ",
+        "rows": 21
+      },
+      {
+        "sayari_id": "l_HXHlRY2VnhcCaR-f0-2A",
+        "rows": 15
+      },
+      {
+        "sayari_id": "tUwsN8U09E9anGE-Z23f7w",
+        "rows": 15
+      },
+      {
+        "sayari_id": "h56e5-lHoDev4WU45bhjlg",
+        "rows": 13
+      },
+      {
+        "sayari_id": "LyYXU2ecOOolgzwBz2qPyw",
+        "rows": 10
+      }
+    ],
+    "top_supplier_names": {
+      "AyIzhROGRdxVhVGRWL0WnQ": "AIVRES SYSTEMS INC",
+      "uS70FSscYjnSmIHjz_I0rA": "GIGA COMPUTING TECHNOLOGY CO LTD",
+      "p9aA1h4SjcNJk2MekYFu_g": "AIVRES SYSTEM INC",
+      "6iQfmoYweZee137YJkw4UQ": "XIAMEN YUANCHOU INTELLIGENT",
+      "9KViECJu7rCSg7ZNIYDtmg": "H3C TECHNOLOGIES CO LTD",
+      "FN6-5HO_izVKgXRmQfy1jg": "MEGASPEED INTERNATIONAL PTE LTD",
+      "wp3Fe2ywg-ptuj6zpcdIUA": "WUHAN HUAGONG INTERNATIONAL",
+      "QCbszI1SF-kHReJPTHmhaQ": "ACCELINK TECHNOLOGIES CO LTD",
+      "l_HXHlRY2VnhcCaR-f0-2A": "LUXSHARE TECHNOLOGIES LIMITED",
+      "tUwsN8U09E9anGE-Z23f7w": "ZHEJIANG ZHAOLONG INTERCONNECT TECHNOLOGY CO LTD",
+      "h56e5-lHoDev4WU45bhjlg": "INSTANT TECHNOLOGY SUPPLY CHAIN",
+      "LyYXU2ecOOolgzwBz2qPyw": "VFO INTERNATIONAL GROUP LIMITED"
+    },
+    "raw_tsv": "scratch ship/p*.tsv (supplier_id, buyer_id, rows, first_date, last_date, hs) - not committed"
+  },
+  "task2_shortest_paths": {
+    "find_shortest_path_attempts": "Each pair tried 3x with no filter: all HTTP 408. 4th try with entity_types=[company,person]: 'An unexpected error occurred' for all three. No path returned by find_shortest_path for any pair.",
+    "fallback": "traverse_network from grWm2qTREZcpBoaT1vdLWQ (depth 2 unfiltered; depth 3 filtered to director/shareholder/officer/owner/trade relationships), plus depth-1 traversals of intermediate nodes. Traversal results are capped at 50 items per call, so coverage is partial; no Megaspeed-group ID appeared directly in the Aperia traversals.",
+    "connection_found_by_traversal": {
+      "hops": [
+        {
+          "from": "APERIA CLOUD SERVICES PTE LTD grWm2qTREZcpBoaT1vdLWQ",
+          "rel": "has_director",
+          "to": "ALAN WEI ZHAOLUN Br4bMvUB_hUzV5HSuKNHIA"
+        },
+        {
+          "from": "ALAN WEI ZHAOLUN Br4bMvUB_hUzV5HSuKNHIA",
+          "rel": "director_of",
+          "to": "APERIA CLOUD SERVICES (I) SDN. BHD. qbnergXv7zgIdnEgP2tIwQ (also (II) SDN. BHD. g1IxdHirYgaJ8RRcQTAG4w)"
+        },
+        {
+          "from": "APERIA CLOUD SERVICES (I) SDN. BHD. qbnergXv7zgIdnEgP2tIwQ",
+          "rel": "has_officer",
+          "to": "TAN SHI YUN Uf3RTBonGaT7lP2Z89IQYQ (also LEE CHIA NEE WvFIVyaMvr6rrmZE-iVZww)"
+        },
+        {
+          "from": "TAN SHI YUN Uf3RTBonGaT7lP2Z89IQYQ",
+          "rel": "director of (Speedmatrix has_director)",
+          "to": "SPEEDMATRIX SDN BHD mT36ZKxU6CJ3k_iSvPbE7g; LEE CHIA NEE is has_officer of Speedmatrix"
+        }
+      ],
+      "weak_link": true,
+      "weak_link_reason": "The only bridge is TAN SHI YUN / LEE CHIA NEE, both flagged by Sayari as mass_business_registration; Tan Shi Yun is officer_of 50+ unrelated Malaysian Sdn Bhds (nursing home, dental clinic, events firm etc.) - a corporate-secretary hub. This is NOT evidence of common control."
+    },
+    "pairs": {
+      "a": {
+        "source": "grWm2qTREZcpBoaT1vdLWQ",
+        "target": "FN6-5HO_izVKgXRmQfy1jg",
+        "find_shortest_path": "timeout (408 x3) / error with entity_types",
+        "traversal_path": "grWm -> Alan Wei Zhaolun -> Aperia Cloud Services (I) Sdn Bhd -> Tan Shi Yun [mass-registration secretary] -> Speedmatrix -> (FN6 ships_to Speedmatrix; 50 shipment rows)",
+        "length": 5,
+        "weak_link": true
+      },
+      "b": {
+        "source": "UyBeMY6nPgatiF52wDqvSg",
+        "target": "FN6-5HO_izVKgXRmQfy1jg",
+        "find_shortest_path": "timeout (408 x3) / error with entity_types",
+        "traversal_path": "UyBe <- shareholder_of - grWm (Aperia Cloud Services is shareholder of Aperia International) then as in (a)",
+        "length": 6,
+        "weak_link": true,
+        "note": "Not a shortest-path result; just the shortest route seen in partial traversal."
+      },
+      "c": {
+        "source": "grWm2qTREZcpBoaT1vdLWQ",
+        "target": "mT36ZKxU6CJ3k_iSvPbE7g",
+        "find_shortest_path": "timeout (408 x3) / error with entity_types",
+        "traversal_path": "grWm -has_director-> Alan Wei Zhaolun -director_of-> Aperia Cloud Services (I) Sdn Bhd -has_officer-> Tan Shi Yun / Lee Chia Nee -> Speedmatrix",
+        "length": 4,
+        "weak_link": true
+      }
+    },
+    "other_observed": "Speedmatrix has_shareholder 'MEGASPEED INTERNATIONAL PTE. LTD.' under a separate Sayari ID o06JeseLmNEtp0kTG-N4xg (typed person), distinct from FN6-5HO_izVKgXRmQfy1jg."
+  },
+  "task3_vfo": {
+    "records": {
+      "LyYXU2ecOOolgzwBz2qPyw": {
+        "sources": [
+          "Indonesia Imports & Exports",
+          "South Korea Imports & Exports",
+          "Malaysia Imports & Exports (Jan 2025-Feb 2026)"
+        ],
+        "countries": [
+          "CHN",
+          "HKG",
+          "KOR",
+          "SGP"
+        ],
+        "addresses": [
+          "ROOM 401 4F WANCHAI TOWER 89 LOCKHART ROAD WANCHAI HONGKONG HONG KONG",
+          "4630 18 XIANFENG RD BAIMA SHEQU NANCHENG/DSNA CHINA",
+          "#N/A Singapore",
+          "#N/A Hong Kong",
+          "Hong Kong"
+        ],
+        "identifiers": [],
+        "risk": [
+          "mass_address_usage",
+          "basel_aml",
+          "cpi_score",
+          "exports_ilab_*",
+          "forced_labor_*_subtier_product_blueprint"
+        ],
+        "trade_count": {
+          "sent": 105,
+          "received": 13
+        }
+      },
+      "ANNMV9jcD7dEoJP1A7SVsw": {
+        "sources": [
+          "China Company Directory (Aiqicha)(Web Crawled Data)"
+        ],
+        "countries": [
+          "CHN"
+        ],
+        "addresses": [],
+        "identifiers": [],
+        "trade_count": {
+          "sent": 0,
+          "received": 0
+        }
+      },
+      "8fgTVUrZcJ28-owJOdsikg": {
+        "sources": [
+          "Hong Kong Companies Registry"
+        ],
+        "countries": [
+          "HKG"
+        ],
+        "addresses": [
+          "香港 灣仔駱克道89號灣仔中匯大廈4樓401室"
+        ],
+        "identifiers": [
+          {
+            "cn_hk_br_number": "69950490"
+          }
+        ],
+        "registration_date": "2018-10-09",
+        "trade_count": {
+          "sent": 0,
+          "received": 0
+        }
+      },
+      "fMaxryqpY51G1rOJe4BVEA": {
+        "sources": [
+          "Hong Kong Company Incorporation & Name Change Lists"
+        ],
+        "countries": [
+          "HKG"
+        ],
+        "addresses": [],
+        "identifiers": [],
+        "trade_count": {
+          "sent": 0,
+          "received": 0
+        }
+      }
+    },
+    "shipper_to_speedmatrix": {
+      "id": "LyYXU2ecOOolgzwBz2qPyw",
+      "rows": 10,
+      "dates": "9 rows arrival-dated 2025-06-06 to 2025-08-12; 1 row departure-dated 2025-06-06 (KOR->MYS, HS 852380)",
+      "latest": "2025-08-12 (BF3 NETWORK CARD 900-9D3B6-00CV-AA0, CHN->MYS, HS 851762)",
+      "discrepancy": "Research note says latest 6 Jun 2025; Sayari shows later rows on 2025-06-18, 2025-07-02 and 2025-08-12."
+    },
+    "trade_with_pt_megaspeed_indonesia": {
+      "id": "LyYXU2ecOOolgzwBz2qPyw",
+      "vfo_to_megaspeed_rows": 90,
+      "vfo_to_megaspeed_dates": "arrival 2024-05-18 to 2026-02-09 (HKG/CHN/SGP->IDN)",
+      "megaspeed_to_vfo_rows": 13,
+      "megaspeed_to_vfo_dates": "departure 2024-08-28 to 2026-06-15 (IDN->HKG)"
+    },
+    "other_vfo_buyers": {
+      "PT. KIRANA NIAGA INDONESIA W3OKG8SmKr3I5zectr_n3Q": 3,
+      "PT. KAN NARA JAYA ZzQvyyzzuQaW4B6xHlTfNw": 2
+    },
+    "check": "90+10+3+2=105 = trade_count.sent; 13 = trade_count.received. All VFO trade sits on LyYX; the other three records have zero trade.",
+    "address_comparison": "Trade record LyYX: 'ROOM 401 4F WANCHAI TOWER 89 LOCKHART ROAD WANCHAI'. Registry record 8fgTV: '灣仔駱克道89號灣仔中匯大廈4樓401室' (Wan Chai, 89 Lockhart Road, Wanchai [中匯大廈] building, 4/F, Room 401). Both literally give 89 Lockhart Road, 4/F, Room 401. Sayari does not link the two records, and LyYX carries a mass_address_usage flag.",
+    "recommended_sayari_link": "LyYXU2ecOOolgzwBz2qPyw",
+    "recommendation_reason": "It is the only record that holds the shipments shown on the site (to Speedmatrix and PT Megaspeed Indonesia). Caveat: it is a trade-derived record without a registry identifier; it is mass_address_usage-flagged and spans 4 countries. The HK registry record (BR 69950490) has a matching street address but Sayari has not merged them, so do not label the trade record as the registered company."
+  }
+}

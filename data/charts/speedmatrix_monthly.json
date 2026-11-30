@@ -1,0 +1,140 @@
+{
+ "title": "Shipments into Speedmatrix ran at 200–330 records a month from April to August 2025, then fell by nearly 90% in September",
+ "source": "Sayari shipment records with buyer Speedmatrix Sdn Bhd (mT36ZKxU6CJ3k_iSvPbE7g), all 2,033 rows paged on 30 Nov 2026",
+ "source_url": "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g",
+ "caveat": "Record counts, not units or dollars, and only arrivals in Malaysia. Each record is assigned to the month of its first arrival date; 303 rows (15%) belong to grouped records that span two months, and 35 rows with no arrival date are placed by departure date. Malaysia's July 2025 permit rule governs exports out of Malaysia, not imports, so the timing is a coincidence in the data, not evidence of cause. The series starts in Jan 2025 because Sayari's records for this buyer do.",
+ "months": [
+  {
+   "m": "2025-01",
+   "total": 40,
+   "aivres": 22,
+   "giga": 11,
+   "servers": 25,
+   "cross_month": 21,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-02",
+   "total": 43,
+   "aivres": 0,
+   "giga": 0,
+   "servers": 0,
+   "cross_month": 0,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-03",
+   "total": 110,
+   "aivres": 72,
+   "giga": 0,
+   "servers": 72,
+   "cross_month": 74,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-04",
+   "total": 311,
+   "aivres": 248,
+   "giga": 34,
+   "servers": 53,
+   "cross_month": 73,
+   "departure_dated": 5
+  },
+  {
+   "m": "2025-05",
+   "total": 288,
+   "aivres": 245,
+   "giga": 10,
+   "servers": 30,
+   "cross_month": 0,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-06",
+   "total": 196,
+   "aivres": 152,
+   "giga": 30,
+   "servers": 4,
+   "cross_month": 47,
+   "departure_dated": 5
+  },
+  {
+   "m": "2025-07",
+   "total": 333,
+   "aivres": 270,
+   "giga": 29,
+   "servers": 8,
+   "cross_month": 15,
+   "departure_dated": 25
+  },
+  {
+   "m": "2025-08",
+   "total": 295,
+   "aivres": 270,
+   "giga": 2,
+   "servers": 6,
+   "cross_month": 24,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-09",
+   "total": 36,
+   "aivres": 11,
+   "giga": 1,
+   "servers": 6,
+   "cross_month": 0,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-10",
+   "total": 38,
+   "aivres": 0,
+   "giga": 2,
+   "servers": 24,
+   "cross_month": 0,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-11",
+   "total": 136,
+   "aivres": 63,
+   "giga": 23,
+   "servers": 100,
+   "cross_month": 42,
+   "departure_dated": 0
+  },
+  {
+   "m": "2025-12",
+   "total": 121,
+   "aivres": 69,
+   "giga": 11,
+   "servers": 0,
+   "cross_month": 0,
+   "departure_dated": 0
+  },
+  {
+   "m": "2026-01",
+   "total": 68,
+   "aivres": 0,
+   "giga": 12,
+   "servers": 24,
+   "cross_month": 7,
+   "departure_dated": 0
+  },
+  {
+   "m": "2026-02",
+   "total": 18,
+   "aivres": 0,
+   "giga": 16,
+   "servers": 1,
+   "cross_month": 0,
+   "departure_dated": 0
+  }
+ ],
+ "markers": [
+  {
+   "m": "2025-07",
+   "label": "Jul 2025: Malaysia permit rule"
+  }
+ ]
+}

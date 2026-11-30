@@ -67,7 +67,8 @@
  {
   "id": "Q14",
   "q": "Did any Aperia-sold server reach a Megaspeed entity? No Sayari path was checked",
-  "resolve": "Sayari shortest-path; Singapore court filings"
+  "resolve": "Sayari shortest-path; Singapore court filings",
+  "update": "v3 check: Sayari's shortest-path search timed out. Partial network searches found no direct ownership or trade link between the Aperia entities and the Megaspeed group, only a four-hop route through two Malaysian company-secretary officers who serve 50+ unrelated firms. That is not evidence of common control."
  },
  {
   "id": "Q15",
@@ -77,7 +78,8 @@
  {
   "id": "Q16",
   "q": "Monthly Speedmatrix shipment series; Giga↔Megaspeed pair counts",
-  "resolve": "Sayari shipment exports by entity ID"
+  "resolve": "Sayari shipment exports by entity ID",
+  "update": "v3: the monthly Speedmatrix series is now charted (see The numbers). Giga↔Megaspeed pair counts are still open."
  },
  {
   "id": "Q17",

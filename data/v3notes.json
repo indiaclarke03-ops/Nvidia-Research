@@ -1,0 +1,24 @@
+[
+ {
+  "title": "Monthly shipments into Speedmatrix",
+  "text": "All 2,033 inbound records were paged one by one (date filters are ignored by the API) and bucketed by arrival month. The totals match the research exactly: Aivres 1,422, Giga Computing 181. See the monthly chart.",
+  "sources": [
+   "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
+  ]
+ },
+ {
+  "title": "Any link between Aperia and Megaspeed? (Q14)",
+  "text": "Shortest-path searches between Aperia Cloud Services / Aperia International and Megaspeed or Speedmatrix timed out repeatedly. Partial network searches found no direct link. The only route found runs through Aperia's Malaysian affiliate and two officers, Tan Shi Yun and Lee Chia Nee, who also appear on Speedmatrix's records; Sayari flags both as mass company-secretary registrations covering 50+ unrelated firms. We treat this as no evidence of a connection.",
+  "sources": [
+   "https://graph.sayari.com/resource/entity/grWm2qTREZcpBoaT1vdLWQ",
+   "https://graph.sayari.com/resource/entity/Uf3RTBonGaT7lP2Z89IQYQ"
+  ]
+ },
+ {
+  "title": "VFO International resolved",
+  "text": "Of four same-name Sayari records, only one (LyYXU2…) holds trade. It is now the node's Sayari link. Its latest shipment to Speedmatrix is 12 Aug 2025, later than the 6 Jun 2025 given in the research file, and the map now shows the Sayari date.",
+  "sources": [
+   "https://graph.sayari.com/resource/entity/LyYXU2ecOOolgzwBz2qPyw"
+  ]
+ }
+]

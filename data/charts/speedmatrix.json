@@ -2,7 +2,7 @@
  "title": "One Inspur-descended supplier accounts for about 70% of Speedmatrix's inbound records",
  "source": "Sayari shipment records, receiver ~ \"Speedmatrix\", 2 Jan 2025–26 Feb 2026 (2,063 records; 2,033 to the Speedmatrix Sdn Bhd entity)",
  "source_url": "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g",
- "caveat": "Record counts, not units or dollars. They show arrivals in Malaysia only, not onward movement to China. One name variant is fuzzy-matched; no monthly series was possible.",
+ "caveat": "Record counts, not units or dollars. They show arrivals in Malaysia only, not onward movement to China. One Aivres name variant is fuzzy-matched. See the monthly chart for timing.",
  "total": 2033,
  "suppliers": [
   {

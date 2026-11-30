@@ -168,6 +168,13 @@
     "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
     "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/",
     "https://gpusmith.com/articles/en/kaytus-inspur-aivres-entity-list"
+   ],
+   "names": [
+    {
+     "until": "2023-05-01",
+     "short": "Inspur Systems",
+     "label": "Inspur Systems, Inc. (renamed Aivres on 1 May 2023)"
+    }
    ]
   },
   {
@@ -260,15 +267,21 @@
    "group": "intermediary",
    "cluster": "supply",
    "key": false,
-   "identifiers": [],
-   "sayari": [],
+   "identifiers": [
+    "HK BR 69950490 (registry record, unlinked in Sayari)"
+   ],
+   "sayari": [
+    "LyYXU2ecOOolgzwBz2qPyw"
+   ],
    "status": [
     "not listed",
     "not charged"
    ],
-   "note": "HK01 reports it is Huang Le's Hong Kong company. Ships to Speedmatrix (10 Sayari records, latest 6 Jun 2025) and trades with PT Megaspeed Indonesia. Not listed or charged. Sayari ID not set: four same-name records exist and could not be told apart.",
+   "note": "HK01 reports it is Huang Le's Hong Kong company. All of its Sayari trade sits on one trade-derived record (LyYXU2…): 10 shipments to Speedmatrix (June–Aug 2025, latest 12 Aug 2025), 90 to PT Megaspeed International Indonesia (May 2024–Feb 2026) and 13 received from it. That record gives Room 401, 4/F, Wanchai Tower, 89 Lockhart Road, the same address as the Hong Kong Companies Registry record (BR 69950490, registered 9 Oct 2018), but Sayari has not linked the two. Not listed or charged.",
    "sources": [
-    "https://global.hk01.com/01%E4%BE%A6%E6%9F%A5/60410841/"
+    "https://global.hk01.com/01%E4%BE%A6%E6%9F%A5/60410841/",
+    "https://graph.sayari.com/resource/entity/LyYXU2ecOOolgzwBz2qPyw",
+    "https://graph.sayari.com/resource/entity/8fgTVUrZcJ28-owJOdsikg"
    ]
   },
   {
@@ -394,7 +407,8 @@
     "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
     "https://marketplace.nvidia.com/en-us/enterprise/partners/ricloud-ai-inc/",
     "https://www.sec.gov/Archives/edgar/data/2060016/000121390026015831/ea0277008-6k_agencia.htm"
-   ]
+   ],
+   "since": "2025-11-04"
   },
   {
    "id": "agcc",
@@ -466,6 +480,14 @@
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
     "https://www.businesstimes.com.sg/singapore/megaspeed-has-hired-us-law-firm-review-export-control-compliance-says-singaporean-director",
     "https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025"
+   ],
+   "since": "2015-09-28",
+   "names": [
+    {
+     "until": "2023-03",
+     "short": "7Road Intl (SG)",
+     "label": "7Road International Pte Ltd (renamed Megaspeed in Mar 2023)"
+    }
    ]
   },
   {
@@ -494,7 +516,8 @@
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
     "https://www.koreatimes.co.kr/world/20261113/malaysia-probes-megaspeed-subsidiary-over-possible-ai-chip-diversion",
     "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
-   ]
+   ],
+   "since": "2024-02-07"
   },
   {
    "id": "megaspeed_my",
@@ -520,7 +543,8 @@
    "sources": [
     "https://graph.sayari.com/resource/entity/URvHx-DKHorck1VqtP1WTg",
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2024-07-03"
   },
   {
    "id": "pt_megaspeed_id",
@@ -570,7 +594,8 @@
     "https://www.edgeprop.my/content/1917373/crescendo-receives-balance-payment-rm263m-johor-data-centre-land-sale",
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
     "https://www.mingtiandi.com/real-estate/data-centres/damac-digital-dumps-johor-data-centre-project-forfeits-deposit-on-49m-site"
-   ]
+   ],
+   "since": "2024-03-07"
   },
   {
    "id": "swiftdata",
@@ -597,7 +622,8 @@
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
     "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf",
     "https://www.businesstimes.com.sg/companies-markets/swiftdata-owner-nvidia-linked-megaspeed-lists-address-occupied-interior-design-firm"
-   ]
+   ],
+   "since": "2023-10-31"
   },
   {
    "id": "apex",
@@ -625,7 +651,8 @@
     "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions",
     "https://www.the-independent.com/asia/china/profile-megaspeed-ai-nvidia-scandal-b3091114.html",
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2023-07-19"
   },
   {
    "id": "cloud_intel_cayman",
@@ -719,7 +746,8 @@
    "note": "100% owned by Megaspeed SG; director Kai Kang. Not listed.",
    "sources": [
     "https://graph.sayari.com/resource/entity/9N2Dh4EYOE2zTmNTiWU5Dg"
-   ]
+   ],
+   "since": "2024-12-04"
   },
   {
    "id": "wfct_cayman",
@@ -925,7 +953,8 @@
    "sources": [
     "https://graph.sayari.com/resource/entity/6Pr8yRdrOHr7K9y1PlNxGQ",
     "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
-   ]
+   ],
+   "since": "2021-08-11"
   },
   {
    "id": "kezhan",
@@ -949,7 +978,8 @@
    "sources": [
     "https://graph.sayari.com/resource/entity/iorEBBwVFX6tIxYfNxUJpQ",
     "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
-   ]
+   ],
+   "since": "2023-02-20"
   },
   {
    "id": "nexpower_jp",
@@ -1029,7 +1059,8 @@
    "sources": [
     "https://graph.sayari.com/resource/entity/kJYBZY8uLEttQCKUYU93pA",
     "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html"
-   ]
+   ],
+   "since": "2016-02-15"
   },
   {
    "id": "longjie_yaoteng",
@@ -1418,7 +1449,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1427,7 +1459,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150) — listed as \"Pt Megaspeed International\"",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1436,7 +1469,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1445,7 +1479,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1454,7 +1489,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1463,7 +1499,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1472,7 +1509,8 @@
    "label": "Entity List, eff. 23 Nov 2026 (91 FR 76150)",
    "sources": [
     "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
-   ]
+   ],
+   "since": "2026-11-23"
   },
   {
    "from": "bis_el",
@@ -1481,7 +1519,8 @@
    "label": "Entity List, Mar 2023; six more Inspur subsidiaries Mar 2025",
    "sources": [
     "https://asiatimes.com/2026/09/nvidia-chip-export-loophole-clouds-us-china-ai-summit-talks/"
-   ]
+   ],
+   "since": "2023-03"
   },
   {
    "from": "tan_yong_pong",
@@ -1490,7 +1529,8 @@
    "label": "director + 100% shareholder",
    "sources": [
     "https://graph.sayari.com/resource/entity/suMpm_3sU-j4OqC5_21HYA"
-   ]
+   ],
+   "since": "2023-10-31"
   },
   {
    "from": "swiftdata",
@@ -1499,7 +1539,8 @@
    "label": "owns 100% (10M shares), since late 2023",
    "sources": [
     "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg"
-   ]
+   ],
+   "since": "2023-11"
   },
   {
    "from": "7road_hk",
@@ -1583,7 +1624,8 @@
    "label": "director",
    "sources": [
     "https://graph.sayari.com/resource/entity/UgBjqNy6EV40_Aq5bF6rng"
-   ]
+   ],
+   "since": "2023-11"
   },
   {
    "from": "tan_yong_pong",
@@ -1667,7 +1709,8 @@
    "sources": [
     "https://graph.sayari.com/resource/entity/kJYBZY8uLEttQCKUYU93pA"
    ],
-   "former": true
+   "former": true,
+   "until": "2026-01"
   },
   {
    "from": "huang_yu",
@@ -1785,7 +1828,8 @@
    "label": "land SPA RM263.21m, Kota Tinggi (Bursa filing)",
    "sources": [
     "https://www.edgeprop.my/content/1917373/crescendo-receives-balance-payment-rm263m-johor-data-centre-land-sale"
-   ]
+   ],
+   "since": "2025-08"
   },
   {
    "from": "aivres",
@@ -1795,7 +1839,8 @@
    "sources": [
     "https://graph.sayari.com/resource/entity/AyIzhROGRdxVhVGRWL0WnQ",
     "https://graph.sayari.com/resource/entity/p9aA1h4SjcNJk2MekYFu_g"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "aivres",
@@ -1804,7 +1849,8 @@
    "label": "8 records, latest 14 Oct 2025",
    "sources": [
     "https://graph.sayari.com/resource/entity/d2Eq0U_-bvicAjYkNLRPwA"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "giga_computing",
@@ -1813,7 +1859,8 @@
    "label": "181 records, incl. H200 GPU modules (some RMA), latest Feb 2026",
    "sources": [
     "https://graph.sayari.com/resource/entity/uS70FSscYjnSmIHjz_I0rA"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "megaspeed_sg",
@@ -1822,7 +1869,8 @@
    "label": "50 shipment records",
    "sources": [
     "https://graph.sayari.com/resource/entity/FN6-5HO_izVKgXRmQfy1jg"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "xiamen_yuanchou",
@@ -1831,7 +1879,8 @@
    "label": "110 records, servers (HS 847150)",
    "sources": [
     "https://graph.sayari.com/resource/entity/6iQfmoYweZee137YJkw4UQ"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "h3c",
@@ -1840,7 +1889,8 @@
    "label": "80 records, networking (HS 851762)",
    "sources": [
     "https://graph.sayari.com/resource/entity/9KViECJu7rCSg7ZNIYDtmg"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "kaytus",
@@ -1849,16 +1899,19 @@
    "label": "supplier (count not pulled)",
    "sources": [
     "https://graph.sayari.com/resource/entity/q158R1cgWtlBAwff5ewTKw"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "vfo_intl",
    "to": "speedmatrix",
    "type": "trade",
-   "label": "10 records, latest 6 Jun 2025",
+   "label": "10 records, 6 Jun–12 Aug 2025 (Sayari re-check, 30 Nov 2026; the research file gave the latest as 6 Jun 2025)",
    "sources": [
-    "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
-   ]
+    "https://graph.sayari.com/resource/entity/LyYXU2ecOOolgzwBz2qPyw"
+   ],
+   "since": "2025-06-06",
+   "until": "2025-08-12"
   },
   {
    "from": "speedmatrix",
@@ -1867,7 +1920,8 @@
    "label": "outbound shipments",
    "sources": [
     "https://graph.sayari.com/resource/entity/mT36ZKxU6CJ3k_iSvPbE7g"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "speedmatrix",
@@ -1876,7 +1930,8 @@
    "label": "outbound to NVIDIA International Inc (likely returns)",
    "sources": [
     "https://graph.sayari.com/resource/entity/iJawlPiLiOXM3i57Q5wQpw"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "giga_computing",
@@ -1885,16 +1940,18 @@
    "label": "bidirectional; PT Indonesia 256 records in / 57 out overall",
    "sources": [
     "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "vfo_intl",
    "to": "pt_megaspeed_id",
    "type": "trade",
-   "label": "bidirectional",
+   "label": "both ways: 90 records VFO → PT Megaspeed (May 2024–Feb 2026), 13 back",
    "sources": [
-    "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA"
-   ]
+    "https://graph.sayari.com/resource/entity/LyYXU2ecOOolgzwBz2qPyw"
+   ],
+   "since": "2024-05"
   },
   {
    "from": "pt_megaspeed_id",
@@ -1903,7 +1960,8 @@
    "label": "shipments",
    "sources": [
     "https://graph.sayari.com/resource/entity/PYinpvTxlr74auP7vyhhYA"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "alibaba",
@@ -1921,7 +1979,8 @@
    "label": "security interest over IT equipment/IP, 18 Jun 2024; unsatisfied as of 11 Nov 2026 (SSM, via Business Times)",
    "sources": [
     "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/alibaba-megaspeed-financing-link-traced-singapore-malaysia-units-amid-nvidia-chip-scrutiny"
-   ]
+   ],
+   "since": "2024-06-18"
   },
   {
    "from": "apex",
@@ -1958,6 +2017,21 @@
    "sources": [
     "https://c4ads.org/wp-content/uploads/2026/09/Covert-Compute-C4ADS.pdf",
     "https://kathmandupost.com/world/2026/11/16/megaspeed-says-alice-huang-left-the-company-in-august-2025"
+   ],
+   "since": "2023-03",
+   "history": [
+    {
+     "date": "2023-03",
+     "label": "controlling shareholder (C4ADS)"
+    },
+    {
+     "date": "2023-11",
+     "label": "all 10M shares transferred to Swiftdata for US$10M; C4ADS says she \"may have retained practical control\""
+    },
+    {
+     "date": "2025-08-30",
+     "label": "Megaspeed says she \"officially left\" the company"
+    }
    ]
   },
   {
@@ -2040,7 +2114,8 @@
    "sources": [
     "https://www.bannedbook.org/bnews/taiwannews/20261113/2380662.html",
     "https://en.sedaily.com/world/2026/11/29/nvidia-blackwell-servers-pledged-as-loan-collateral-in-china"
-   ]
+   ],
+   "since": "2025-01"
   },
   {
    "from": "longteng_group",
@@ -2067,7 +2142,8 @@
    "label": "used the project's rendering in a 2024 investor deck; Bloomberg: no evidence Megaspeed diverted hardware there",
    "sources": [
     "https://www.postguam.com/news/world/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang/article_4c98edf3-1830-4240-b8ce-1548ad7da6c6.html"
-   ]
+   ],
+   "since": "2024"
   },
   {
    "from": "gigabyte",
@@ -2094,7 +2170,8 @@
    "label": "sold 22 H800 servers; cut off Feb 2025",
    "sources": [
     "https://www.communicationstoday.co.in/firm-linked-to-alice-huang-procured-restricted-nvidia-chips-in-china/"
-   ]
+   ],
+   "until": "2025-02"
   },
   {
    "from": "aperia_cloud",
@@ -2140,7 +2217,9 @@
    "label": "part of 917 servers in 41 transactions, May 2024–Feb 2025 (SPF charges)",
    "sources": [
     "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud"
-   ]
+   ],
+   "since": "2024-05",
+   "until": "2025-02"
   },
   {
    "from": "aperia_intl",
@@ -2149,7 +2228,9 @@
    "label": "part of 917 servers in 41 transactions, May 2024–Feb 2025 (SPF charges)",
    "sources": [
     "https://news.theonlinecitizen.com/2026/11/13/fifth-person-charged-in-singapore-probe-into-alleged-nvidia-server-fraud"
-   ]
+   ],
+   "since": "2024-05",
+   "until": "2025-02"
   },
   {
    "from": "shi_bingzhe",
@@ -2186,7 +2267,8 @@
    "label": "part of ≥$5.6B of Aivres exports to SE Asia, Apr 2024–Feb 2026 (NYT)",
    "sources": [
     "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
-   ]
+   ],
+   "since": "2024-04"
   },
   {
    "from": "aivres",
@@ -2205,6 +2287,17 @@
    "sources": [
     "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
     "https://live.euronext.com/en/financial-news/what-we-know-about-megaspeed-singapore-based-customer-nvidia"
+   ],
+   "since": "2023-11",
+   "history": [
+    {
+     "date": "2023-11",
+     "label": "becomes an Nvidia Cloud Partner"
+    },
+    {
+     "date": "2025-06",
+     "label": "Nvidia puts Megaspeed on its \"no sell\" list"
+    }
    ]
   },
   {
@@ -2215,7 +2308,9 @@
    "sources": [
     "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
     "https://marketplace.nvidia.com/en-us/enterprise/partners/ricloud-ai-inc/"
-   ]
+   ],
+   "since": "2026-01",
+   "approx": true
   },
   {
    "from": "nvidia",
@@ -2252,7 +2347,8 @@
    "sources": [
     "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
     "https://chipsmugglingtracker.org/cases/CS-004"
-   ]
+   ],
+   "since": "2024"
   },
   {
    "from": "company_1",
@@ -2261,7 +2357,9 @@
    "label": "≥$510M allegedly diverted to China (indictment)",
    "sources": [
     "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
-   ]
+   ],
+   "since": "2024",
+   "until": "2025"
   },
   {
    "from": "hao_global",
@@ -2270,7 +2368,9 @@
    "label": "≥$160M of H100/H200 exported or attempted (guilty plea)",
    "sources": [
     "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
-   ]
+   ],
+   "since": "2024-10",
+   "until": "2025-05"
   },
   {
    "from": "janford",
@@ -2279,7 +2379,9 @@
    "label": "400 A100s via Malaysia/Thailand (alleged; Ho pleaded guilty)",
    "sources": [
     "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence"
-   ]
+   ],
+   "since": "2023-09",
+   "until": "2025-11"
   },
   {
    "from": "earthmade",
@@ -2288,7 +2390,9 @@
    "label": ">$300M of servers via Malaysia/Singapore (alleged)",
    "sources": [
     "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china"
-   ]
+   ],
+   "since": "2024-01",
+   "until": "2024-10"
   },
   {
    "from": "alx",
@@ -2298,7 +2402,9 @@
    "sources": [
     "https://www.justice.gov/opa/pr/two-chinese-nationals-arrested-complaint-alleging-they-illegally-shipped-china-sensitive",
     "https://chipsmugglingtracker.org/cases/CS-001"
-   ]
+   ],
+   "since": "2022-10",
+   "until": "2025-07"
   }
  ]
 }
