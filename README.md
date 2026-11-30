@@ -34,6 +34,10 @@ The core argument is that the most solid evidence is ordinary corporate plumbing
   - VFO International resolved to its trading record, with its latest Speedmatrix shipment corrected to 12 Aug 2025.
 - **Visual timeline** (four swimlanes, milestones by default), a **court-progress tracker** per defendant, and **glossary pop-ups** for jargon.
 
+## Visual identity (v3)
+
+The site uses a "case file / border checkpoint" look: near-black and white with a signal-yellow accent (`#ffd60a`), hazard stripes wherever the paper trail stops, condensed DIN-style headlines, and monospace labels for dates, tags and data. Cards and charts have hard 2px edges with offset shadows. Everything uses system font stacks, so nothing loads from outside and the page still works from `file://`. The evidence-line palette (registry `#2f6bff`, filing `#0f9d8a`, customs `#d97706`, list `#e5383b`, reported grey dashed) was checked for colour-vision separation and contrast. Reading aids include a progress bar, a chapter index, a highlighted one-line bottom line for each chapter, and dashed "Unknown" boxes.
+
 ## Features
 
 - **Network map**: 64 nodes in six clusters (OEMs & Nvidia partners; suppliers, partners & RiCloud layer; the listed Megaspeed group; DOJ fronts; the Shanghai YRD site; Singapore Aperia prosecutions). It has five evidence types, a simplified key-node view with *Show all nodes*, search, a cluster filter, an evidence filter, and a detail panel with identifiers, status, notes, sources, connections and Sayari links. Deep links work: `#map=all`, `#node=speedmatrix`.
